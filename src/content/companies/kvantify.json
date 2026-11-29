@@ -57,6 +57,12 @@
       "type": "url",
       "url": "https://lundbeckfonden.com/news/lundbeckfonden-biocapital-invests-in-danish-quantum-start-up-kvantify",
       "title": "Lundbeckfonden BioCapital invests in Danish quantum start-up Kvantify"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2610.40886",
+      "title": "Clifford synthesis is NP-complete (arXiv:2610.40886) — S. F. Jørgensen, Kvantify",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -87,6 +93,13 @@
       "url": "https://thequantuminsider.com/2026/03/16/kvantify-atom-computing-and-aarhus-university-launch-quantum-drug-discovery-project/",
       "source": "The Quantum Insider",
       "date": "2026-03-16"
+    },
+    {
+      "title": "Kvantify researcher proves optimal Clifford circuit synthesis is NP-complete",
+      "excerpt": "Kvantify researcher Søren Fuglede Jørgensen published a proof that deciding whether an N-qubit Clifford operator can be synthesized within a given CNOT budget is NP-complete, even with full connectivity, free single-qubit gates and no ancillas. The result also holds when any two-qubit Clifford gate is counted, when SWAPs are free, and when single-qubit gates carry a cost.",
+      "url": "https://quantumcomputingreport.com/kvantify-research-proves-optimal-clifford-quantum-circuit-synthesis-is-np-complete/",
+      "source": "Quantum Computing Report",
+      "date": "2026-11-27"
     }
   ]
 }

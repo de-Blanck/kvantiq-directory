@@ -103,6 +103,18 @@
       "title": "Error-Corrected Quantum Optimization via Rydberg Atom Array Embeddings",
       "datePublished": "2026-10-29",
       "dateAccessed": "2026-11-22"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing/",
+      "title": "Pasqal Leads European Defence Fund Project on Fault-Tolerant Quantum Computing",
+      "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/university-of-innsbruck-parityqc-and-quera-turn-rydberg-array-embeddings-into-intrinsic-error-correcting-codes/",
+      "title": "University of Innsbruck, ParityQC, and QuEra Turn Rydberg Array Embeddings into Intrinsic Error-Correcting Codes",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -168,6 +180,20 @@
       "url": "https://thequantuminsider.com/2026/07/15/classiq-parityqc-quantum-circuit-optimization/",
       "source": "The Quantum Insider",
       "date": "2026-07-15"
+    },
+    {
+      "title": "ParityQC joins Pasqal-led European Defence Fund project CoPaNA on fault-tolerant quantum computing",
+      "excerpt": "ParityQC is one of three partners in CoPaNA (Concatenated Parity codes on Neutral Atoms), a three-year European Defence Fund 2025 project coordinated by Pasqal with Thales Nederland. ParityQC contributes quantum error-correcting codes and architectures; the project was presented on 24 November 2026 at a defence and security event in Innsbruck.",
+      "url": "https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing/",
+      "source": "The Quantum Insider",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "University of Innsbruck, ParityQC and QuEra turn Rydberg array embeddings into intrinsic error-correcting codes",
+      "excerpt": "Researchers from the University of Innsbruck, ParityQC and QuEra showed that the ancillary atoms in the Rydberg-Parity embedding form a classical error-correcting code and introduced a Cluster decoder with thresholds of about 26-27.5% under bit-flip noise. On QuEra's Aquila processor, the decoder recovered exact optimal solutions at an average success rate above 8% for layouts of up to 107 atoms where raw readout and greedy post-processing found none.",
+      "url": "https://quantumcomputingreport.com/university-of-innsbruck-parityqc-and-quera-turn-rydberg-array-embeddings-into-intrinsic-error-correcting-codes/",
+      "source": "Quantum Computing Report",
+      "date": "2026-11-21"
     }
   ]
 }

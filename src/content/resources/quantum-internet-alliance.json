@@ -59,6 +59,12 @@
       "url": "https://www.intelligentcio.com/eu/?p=171471",
       "title": "Europe backs QIA with €47.5m to build full-stack quantum Internet",
       "dateAccessed": "2026-10-18"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/qutech-coordinates-e47-5-million-52-million-usd-european-quantum-internet-alliance-phase-to-build-full-stack-prototype/",
+      "title": "QuTech Coordinates €47.5 Million European Quantum Internet Alliance Phase to Build Full-Stack Prototype",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -75,6 +81,13 @@
       "url": "https://quantuminternetalliance.org/",
       "source": "Quantum Internet Alliance",
       "date": "2026-06-20"
+    },
+    {
+      "title": "QuTech coordinates €47.5M Quantum Internet Alliance phase to build full-stack prototype",
+      "excerpt": "QuTech coordinates the next 3.5-year phase of the Quantum Internet Alliance, a consortium of more than 50 organisations across 12 European member states, funded with €47.5 million by the European Commission. The phase aims to connect two metropolitan-scale quantum networks over a long-distance fibre link, led by QIA Director Stephanie Wehner.",
+      "url": "https://quantumcomputingreport.com/qutech-coordinates-e47-5-million-52-million-usd-european-quantum-internet-alliance-phase-to-build-full-stack-prototype/",
+      "source": "Quantum Computing Report",
+      "date": "2026-11-27"
     }
   ]
 }

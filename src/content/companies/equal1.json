@@ -47,6 +47,18 @@
       "url": "https://siliconangle.com/2026/01/15/irish-startup-equal1-receives-60m-start-deploying-scalable-quantum-computing-tech/",
       "title": "Irish startup Equal1 receives $60M to deploy scalable quantum computing tech (SiliconAngle, January 2026)",
       "dateAccessed": "2026-03-21"
+    },
+    {
+      "type": "url",
+      "url": "https://eic.ec.europa.eu/news/eic-step-scale-new-companies-selected-investment-support-2026-11-26_en",
+      "title": "EIC STEP Scale Up: new companies selected for investment support — European Innovation Council",
+      "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/11/27/equal1-selected-to-advance-in-eic-step-scale-up-program-for-potential-equity-investment-of-up-to-e30-million/",
+      "title": "Equal1 Selected to Advance in EIC STEP Scale Up Program — The Quantum Insider",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -63,6 +75,13 @@
       "url": "https://siliconangle.com/2026/01/15/irish-startup-equal1-receives-60m-start-deploying-scalable-quantum-computing-tech/",
       "source": "SiliconANGLE",
       "date": "2026-01-15"
+    },
+    {
+      "title": "Equal1 selected for EIC STEP Scale Up due diligence for up to €30M equity investment",
+      "excerpt": "Equal1 was selected to advance to the due-diligence phase with the European Innovation Council Fund under the STEP Scale Up program, opening the path to a potential equity investment of up to €30 million. Equal1 is one of seven companies chosen from 24 applicants for a combined allocation of up to €113 million.",
+      "url": "https://thequantuminsider.com/2026/11/27/equal1-selected-to-advance-in-eic-step-scale-up-program-for-potential-equity-investment-of-up-to-e30-million/",
+      "source": "The Quantum Insider",
+      "date": "2026-11-27"
     }
   ]
 }

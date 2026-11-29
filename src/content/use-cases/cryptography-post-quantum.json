@@ -53,6 +53,18 @@
       "title": "Securities Regulators Warn That Slow Progress on Quantum Security is a Mistake",
       "datePublished": "2026-11-19",
       "dateAccessed": "2026-11-22"
+    },
+    {
+      "type": "url",
+      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "title": "Bank of England — Financial Stability Report, November 2026",
+      "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/qutac-and-vdma-release-practical-guide-on-post-quantum-cryptography-for-industrial-systems/",
+      "title": "QUTAC and VDMA Release Practical Guide on Post-Quantum Cryptography for Industrial Systems",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -62,6 +74,20 @@
       "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
       "source": "NIST Post-Quantum Cryptography Project",
       "date": "2024-01-01"
+    },
+    {
+      "title": "Bank of England Urges Systemically Important Firms to Move Faster on Post-Quantum Cryptography",
+      "excerpt": "In its November 2026 Financial Stability Report, the Bank of England's Financial Policy Committee made an orderly migration to post-quantum cryptography an immediate priority and urged the firms most important to UK financial stability to get ahead of the NCSC milestones (migration plan by end-2028, priority upgrades by end-2031, full transition by end-2035). It warned that delays at a single technology provider could disrupt several firms at once.",
+      "url": "https://thequantuminsider.com/2026/11/27/bank-of-england-urges-firms-to-move-faster-on-quantum-security/",
+      "source": "The Quantum Insider",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "QUTAC and VDMA Publish Guide on Introducing Post-Quantum Cryptography to Industrial Systems",
+      "excerpt": "QUTAC and the German engineering association VDMA published a 16-page guide, 'Introducing Post-Quantum Cryptography (PQC) to Industrial Systems', co-authored by specialists from TRUMPF, Lufthansa Industry Solutions, BMW Group, Volkswagen Group, Deutsche Telekom and VDMA. It sets out a five-step migration framework for operational technology with 10- to 30-year lifespans, including a Cryptography Bill of Materials, crypto-agility and hybrid classical/PQC schemes, referencing the EU 2030 and BSI 2031 targets.",
+      "url": "https://quantumcomputingreport.com/qutac-and-vdma-release-practical-guide-on-post-quantum-cryptography-for-industrial-systems/",
+      "source": "Quantum Computing Report",
+      "date": "2026-11-27"
     }
   ]
 }

@@ -141,6 +141,12 @@
       "url": "https://business.maryland.gov/news/quantum-leader-selects-maryland-for-u-s-headquarters/",
       "title": "Quantum Leader Selects Maryland for U.S. Headquarters — Maryland Department of Commerce",
       "dateAccessed": "2026-09-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/riverlane-and-nature-research-intelligence-release-2026-quantum-error-correction-report-highlighting-shift-to-full-stack-engineering/",
+      "title": "Riverlane and Nature Research Intelligence Release 2026 Quantum Error Correction Report - Quantum Computing Report",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -213,6 +219,13 @@
       "url": "https://thequantuminsider.com/2026/07/28/riverlane-unitary-foundation-deltakit-community-fund/",
       "source": "The Quantum Insider",
       "date": "2026-07-28"
+    },
+    {
+      "title": "Riverlane and Nature Research Intelligence Release 2026 Quantum Error Correction Report",
+      "excerpt": "Riverlane and Nature Research Intelligence (Springer Nature) published The Quantum Error Correction Report 2026, the third annual edition. It found QEC publications grew at a 36.4% CAGR from 2021 to 2025 and qLDPC code papers grew 127% year over year. Published QEC patent families rose from 27 in 2021 to 169 in 2025, and about $2.5 billion in QEC research grants have been tracked since 2021.",
+      "url": "https://quantumcomputingreport.com/riverlane-and-nature-research-intelligence-release-2026-quantum-error-correction-report-highlighting-shift-to-full-stack-engineering/",
+      "source": "Quantum Computing Report",
+      "date": "2026-11-25"
     }
   ]
 }

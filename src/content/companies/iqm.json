@@ -175,6 +175,12 @@
       "url": "https://quantumcomputingreport.com/iqm-announces-zero-downtime-upgrade-program-for-halocene-product-line-scaling-past-1000-qubits/",
       "title": "IQM Announces Zero-Downtime Upgrade Program for Halocene Product Line Scaling Past 1,000 Qubits - Quantum Computing Report",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/11/25/iqm-deploy-54-qubit-quantum-computer-south-korea-data-centre/",
+      "title": "IQM to Deploy 54-Qubit Quantum Computer at South Korean Data Centre — The Quantum Insider",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -359,6 +365,13 @@
       "url": "https://www.globenewswire.com/news-release/2026/08/04/3338027/0/en/iqm-quantum-computers-reports-first-earnings-as-public-company-reporting-first-half-and-second-quarter-2026-results-and-initiates-fy-2026-guidance-supported-by-over-eur-102-million.html",
       "source": "GlobeNewswire",
       "date": "2026-08-04"
+    },
+    {
+      "title": "IQM to deliver 54-qubit Radiance R3 to South Korean quantum-AI firm QAI",
+      "excerpt": "IQM Quantum Computers received an order from South Korean company QAI for an on-premises IQM Radiance R3 54-qubit system to be installed at QAI's data centre in Seoul by the end of 2027. It will be the first IQM quantum computer deployed in a private data centre in Asia; QAI plans to offer access through its Quantum-as-a-Service platform alongside GPU infrastructure.",
+      "url": "https://thequantuminsider.com/2026/11/25/iqm-deploy-54-qubit-quantum-computer-south-korea-data-centre/",
+      "source": "The Quantum Insider",
+      "date": "2026-11-25"
     }
   ]
 }

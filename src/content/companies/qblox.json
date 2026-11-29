@@ -82,6 +82,12 @@
       "url": "https://www.hpcwire.com/off-the-wire/qblox-collaborates-with-hpe-to-advance-hybrid-classical-quantum-computing/",
       "title": "Qblox Collaborates with HPE to Advance Hybrid Classical-Quantum Computing - HPCwire",
       "dateAccessed": "2026-08-02"
+    },
+    {
+      "type": "url",
+      "url": "https://eic.ec.europa.eu/news/eic-step-scale-new-companies-selected-investment-support-2026-11-26_en",
+      "title": "EIC STEP Scale Up: new companies selected for investment support",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -126,6 +132,13 @@
       "url": "https://thequantuminsider.com/2026/07/03/south-korea-expands-quantum-cooperation-with-canada-u-k-and-eu-at-quantum-korea-2026/",
       "source": "The Quantum Insider",
       "date": "2026-07-03"
+    },
+    {
+      "title": "Qblox selected for EIC STEP Scale Up equity investment",
+      "excerpt": "The European Innovation Council selected Qblox as one of seven companies, out of 24 applicants, to be put forward to the EIC Fund for equity investments of EUR 10-30 million each (up to EUR 113 million in total), subject to due diligence. The selected companies also receive the STEP Seal.",
+      "url": "https://eic.ec.europa.eu/news/eic-step-scale-new-companies-selected-investment-support-2026-11-26_en",
+      "source": "European Innovation Council",
+      "date": "2026-11-26"
     }
   ]
 }
