@@ -14,7 +14,7 @@
   "founded": 2019,
   "description": "Molecular Quantum Solutions (MQS) is a Danish quantum chemistry software company providing computational platforms that combine HPC and quantum methods to predict molecular properties for pharmaceutical, biotech, materials, and chemical R&D customers. Its Cebule Dashboard targets formulation chemistry rather than primary drug discovery, complementing traditional quantum chemistry tooling. MQS is backed by Scale Capital, Stokbro Invest, Rockstart, and Rockstart Emerging Tech, and co-organized the 2025 Quantum Innovation Challenge with the BioInnovation Institute.",
   "website": "https://mqs.dk",
-  "headquarters": "Soborg, Denmark",
+  "headquarters": "Copenhagen, Denmark",
   "funding": "Backed by Scale Capital, Stokbro Invest, Rockstart, and Rockstart Emerging Tech",
   "accessModel": "SaaS platform (Cebule Dashboard)",
   "products": [
@@ -52,6 +52,12 @@
       "url": "https://quantumcomputingreport.com/qedma-and-european-partners-launch-eureka-project-for-scalable-quantum-chemistry-simulations/",
       "title": "QEDMA and European Partners Launch Eureka Project for Scalable Quantum Chemistry Simulations - Quantum Computing Report",
       "dateAccessed": "2026-05-01"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2022/04/28/5-companies-from-denmark-contributing-to-quantum-techs-future/",
+      "title": "5 Companies From Denmark Contributing To Quantum Tech's Future - The Quantum Insider",
+      "dateAccessed": "2026-12-03"
     }
   ],
   "news": [
