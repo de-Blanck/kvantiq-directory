@@ -16,7 +16,7 @@
   "free": true,
   "language": "Python",
   "provider": "QuTech",
-  "lastUpdated": "2025",
+  "lastUpdated": "2026-10-19",
   "maturity": "stable",
   "sources": [
     {
@@ -40,6 +40,12 @@
       "type": "url",
       "url": "https://spectrum.ieee.org/quantum-inspire-launches",
       "title": "Q&A: Architect of New \"Inspire\"; Quantum-Computing Platform on Spin Qubits and Programming Quantum Chips - IEEE Spectrum"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/tu-delft-demonstrates-first-hybrid-hpc-quantum-workflow-linking-delftblue-supercomputer-and-tuna-17-processor/",
+      "title": "TU Delft Demonstrates First Hybrid HPC-Quantum Workflow Linking DelftBlue Supercomputer and Tuna-17 Processor",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -49,6 +55,20 @@
       "url": "https://qutech.nl/research-engineering/quantum-computing/quantum-inspire/",
       "source": "QuTech",
       "date": "2020-05-01"
+    },
+    {
+      "title": "TU Delft and QuTech run first user benchmark linking DelftBlue supercomputer to Quantum Inspire's Tuna-17",
+      "excerpt": "TU Delft and QuTech completed the first user benchmark on the hybrid infrastructure connecting TU Delft's DelftBlue HPC system with QuTech's Quantum Inspire platform. A QAOA power-flow calculation was dispatched to the 17-qubit Tuna-17 processor at 1,024 shots per run. The four-qubit encoding recovered the optimal candidate state in 21% of measurements.",
+      "url": "https://quantumcomputingreport.com/tu-delft-demonstrates-first-hybrid-hpc-quantum-workflow-linking-delftblue-supercomputer-and-tuna-17-processor/",
+      "source": "Quantum Computing Report",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "QuTech to extend Quantum Inspire for citizen participation under €7.4M NWO-funded HAIQ consortium",
+      "excerpt": "A 28-partner Dutch consortium led by Leiden University received €7.4 million from NWO's NWA-ORC programme for the HAIQ project, which combines human input and AI for quantum control and circuit optimisation. QuTech's contribution includes upgrading its cloud-based Quantum Inspire platform so participants can design circuits and run experiments on quantum hardware.",
+      "url": "https://quantumcomputingreport.com/dutch-haiq-consortium-awarded-e7-4-million-8-1-million-usd-nwo-grant-to-combine-human-intuition-and-ai-for-quantum-control-and-circuit-optimization/",
+      "source": "Quantum Computing Report",
+      "date": "2026-11-27"
     }
   ]
 }

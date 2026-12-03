@@ -80,6 +80,12 @@
       "url": "https://quantumcomputingreport.com/kipu-quantum-launches-rimay-quantum-feature-extraction-in-ibm-quantum-functions-catalog/",
       "title": "Kipu Quantum Launches Rimay Quantum Feature Extraction in IBM Quantum Functions Catalog - Quantum Computing Report",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2611.34429",
+      "title": "Native higher-order optimization with entropy quantum computing (arXiv:2611.34429)",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -96,6 +102,13 @@
       "url": "https://thequantuminsider.com/2026/05/20/kipu-quantum-makes-quantum-enhanced-ai-deployable-in-production/",
       "source": "The Quantum Insider",
       "date": "2026-05-20"
+    },
+    {
+      "title": "Kipu Quantum and QCi run higher-order industrial optimization natively on Dirac-3S entropy quantum computer",
+      "excerpt": "Researchers from Kipu Quantum and Quantum Computing Inc. formulated four industrial use cases (including portfolio optimization with skewness and kurtosis, and marketing-channel synergies) as six cubic and quartic problem instances. They solved them natively on QCi's hybrid photonic-electronic Dirac-3S system, which accepts polynomials up to degree five without quadratization or circuit compilation.",
+      "url": "https://arxiv.org/abs/2611.34429",
+      "source": "arXiv",
+      "date": "2026-11-25"
     }
   ]
 }

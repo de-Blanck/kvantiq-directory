@@ -62,6 +62,18 @@
       "url": "https://quantumcomputingreport.com/germany-advances-key-consortia-in-e640-million-717-2-million-usd-fault-tolerant-quantum-computing-competition",
       "title": "Germany Advances Key Consortia in €640 Million Fault-Tolerant Quantum Computing Competition - Quantum Computing Report",
       "dateAccessed": "2026-11-15"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/planqc-expands-into-the-uk-with-double-digit-million-euro-cambridge-optical-lattice-facility/",
+      "title": "planqc Expands into the UK with Double-Digit Million-Euro Cambridge Optical-Lattice Facility",
+      "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/11/23/planqc-expands-into-the-uk-with-new-cambridge-site/",
+      "title": "planqc Expands Into the UK With New Cambridge Site",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -85,6 +97,21 @@
       "url": "https://www.planqc.eu",
       "source": "planqc.eu",
       "date": "2026-03-19"
+    },
+    {
+      "title": "planqc expands into the UK with new Cambridge site",
+      "excerpt": "planqc has established planqc UK Ltd and a neutral-atom assembly, integration and commissioning laboratory in Cambridge, with an investment in the double-digit millions of euros and a medium-term target of around 20 staff. The site will develop next-generation optical-lattice technology with Professor Ulrich Schneider's group at the University of Cambridge's Cavendish Laboratory.",
+      "url": "https://thequantuminsider.com/2026/11/23/planqc-expands-into-the-uk-with-new-cambridge-site/",
+      "source": "The Quantum Insider",
+      "date": "2026-11-23"
+    },
+    {
+      "title": "SAP and planqc expand quantum computing partnership, plan hardware tests in 2027",
+      "excerpt": "At SAP's Quantum Day Munich in Garching, SAP and planqc demonstrated a cloud interface connecting SAP applications to planqc's quantum computing stack, running a delivery-truck loading (bin-packing) optimisation end to end on planqc's quantum simulator. The companies plan to test business workloads on planqc's neutral-atom hardware from 2027.",
+      "url": "https://thequantuminsider.com/2026/11/26/sap-and-planqc-expand-quantum-computing-partnership-plan-hardware-tests-in-2027/",
+      "source": "The Quantum Insider",
+      "date": "2026-11-26"
     }
-  ]
+  ],
+  "employees": "130+"
 }

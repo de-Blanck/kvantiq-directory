@@ -15,7 +15,7 @@
   "free": true,
   "language": "Python",
   "provider": "IBM",
-  "lastUpdated": "2026-08-13",
+  "lastUpdated": "2026-11-05",
   "maturity": "mature",
   "communitySize": "~5,300 GitHub stars",
   "sources": [
@@ -69,6 +69,13 @@
       "url": "https://github.com/Qiskit/qiskit/releases/tag/2.5.2",
       "source": "GitHub",
       "date": "2026-08-13"
+    },
+    {
+      "title": "Qiskit 2.6.2 released",
+      "excerpt": "Qiskit 2.6.2 was published on 5 November 2026 as a patch release of the 2.6 series, with fixes including QPY deserialization and OpenQASM 3 export. It follows Qiskit 2.6.0 (16 October 2026) and 2.6.1 (22 October 2026).",
+      "url": "https://github.com/Qiskit/qiskit/releases/tag/2.6.2",
+      "source": "GitHub",
+      "date": "2026-11-05"
     }
   ]
 }

@@ -51,6 +51,12 @@
       "type": "url",
       "url": "https://www.eurekalert.org/news-releases/1126479",
       "title": "Qubit Pharmaceuticals announces strategic collaboration with Singapore's Centre for Quantum Technologies to advance quantum algorithms for drug discovery | EurekAlert!"
+    },
+    {
+      "type": "url",
+      "url": "https://www.nature.com/articles/s42005-026-02879-y",
+      "title": "An optimized construction of lie algebra generator pools for variational quantum eigensolvers in chemistry - Communications Physics",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -67,6 +73,13 @@
       "url": "https://quantumcomputingreport.com/qubit-pharmaceuticals-announces-dual-breakthroughs-quantum-speedup-and-2028-utility-path-for-drug-discovery/",
       "source": "Quantum Computing Report",
       "date": "2026-06-01"
+    },
+    {
+      "title": "Qubit Pharmaceuticals and Sorbonne Université Develop Polynomial-Time Lie Algebra Generator Pool Construction for Quantum Chemistry",
+      "excerpt": "Qubit Pharmaceuticals and Sorbonne Université (CNRS LCT) published a peer-reviewed paper in Communications Physics on building Minimal Complete Pools for variational quantum eigensolvers, with Lie-algebraic completeness certified by matrix rank in O(N^3) time. For a 26-qubit H2O system, the pool falls from 15,275 QEB operators to 48 (MCP) or 667 (augmented). The paired MB-ADAPT-VQE method was benchmarked on the Jean Zay supercomputer.",
+      "url": "https://quantumcomputingreport.com/qubit-pharmaceuticals-and-sorbonne-universite-develop-polynomial-time-lie-algebra-generator-pool-construction-for-quantum-chemistry/",
+      "source": "Quantum Computing Report",
+      "date": "2026-11-21"
     }
   ]
 }

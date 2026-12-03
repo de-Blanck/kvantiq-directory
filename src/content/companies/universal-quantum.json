@@ -59,6 +59,18 @@
       "url": "https://thequantuminsider.com/2026/10/08/universal-quantum-raises-over-100-million-series-a/",
       "title": "Universal Quantum Raises Over $100 Million Series A - The Quantum Insider",
       "dateAccessed": "2026-11-15"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2611.31534",
+      "title": "All-electronic geometric phase gate on Doppler-cooled trapped ions using an axial mode (arXiv:2611.31534)",
+      "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/university-of-sussex-and-universal-quantum-demonstrate-laser-free-axial-mode-entangling-gate-on-doppler-cooled-trapped-ions/",
+      "title": "University of Sussex and Universal Quantum Demonstrate Laser-Free Axial-Mode Entangling Gate - Quantum Computing Report",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -75,6 +87,13 @@
       "url": "https://www.sussex.ac.uk/broadcast/read/59206",
       "source": "University of Sussex",
       "date": "2022-11-02"
+    },
+    {
+      "title": "University of Sussex and Universal Quantum Demonstrate Laser-Free Axial-Mode Entangling Gate",
+      "excerpt": "Researchers from the University of Sussex and Universal Quantum demonstrated an all-electronic two-qubit gate on the axial stretch mode of Doppler-cooled 171Yb+ ions in a micro-fabricated surface trap, without ground-state cooling. The gate is driven by an oscillating current in buried wires and global microwave pulses; the arXiv preprint (2611.31534) reports Bell-state fidelities above the fault-tolerant threshold at a mean thermal occupation of about 50 phonons.",
+      "url": "https://quantumcomputingreport.com/university-of-sussex-and-universal-quantum-demonstrate-laser-free-axial-mode-entangling-gate-on-doppler-cooled-trapped-ions/",
+      "source": "Quantum Computing Report",
+      "date": "2026-11-25"
     }
   ]
 }

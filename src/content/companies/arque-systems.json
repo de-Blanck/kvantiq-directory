@@ -52,6 +52,18 @@
       "url": "https://ml4q.de/2025/07/arque-story/",
       "title": "Inside ARQUE - ML4Q Cluster of Excellence",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+      "title": "35 million euros for next-generation scalable quantum computer — Forschungszentrum Jülich",
+      "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/forschungszentrum-julich-and-arque-systems-secure-e35-million-38-4-million-usd-to-build-200-qubit-silicon-spin-quantum-computer/",
+      "title": "Forschungszentrum Jülich and ARQUE Systems Secure €35 Million to Build 200-Qubit Silicon Spin Quantum Computer — Quantum Computing Report",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -61,6 +73,13 @@
       "url": "https://thequantuminsider.com/2025/09/18/julich-supercomputing-centre-to-deploy-nvidia-dgx-quantum-system-with-arque-systems-and-quantum-machines/",
       "source": "The Quantum Insider",
       "date": "2025-09-18"
+    },
+    {
+      "title": "ARQUE Systems and Forschungszentrum Jülich launch €35M Q-STAR.NRW project for a 200-qubit silicon spin quantum computer",
+      "excerpt": "Forschungszentrum Jülich and its spin-off ARQUE Systems will develop a semiconductor quantum computer with up to 200 electron-spin qubits under the €35 million Q-STAR.NRW project, running until the end of 2029. Funding is 90% federal (Coal Regions Investment Act) and 10% from North Rhine-Westphalia; the system will be integrated into the JUNIQ infrastructure at the Jülich Supercomputing Centre, building on ARQUE's earlier five-qubit prototype.",
+      "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer",
+      "source": "Forschungszentrum Jülich",
+      "date": "2026-11-24"
     }
   ]
 }

@@ -136,6 +136,12 @@
       "url": "https://quantumcomputingreport.com/pasqal-demonstrates-hybrid-gpu-to-qpu-workflows-using-slurm-26-11-hierarchical-resources-qrmi-and-cuda-q/",
       "title": "Pasqal Demonstrates Hybrid GPU-to-QPU Workflows Using Slurm 26.11 Hierarchical Resources, QRMI, and CUDA-Q - Quantum Computing Report",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing/",
+      "title": "Pasqal Leads European Defence Fund Project on Fault-Tolerant Quantum Computing",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -299,6 +305,13 @@
       "url": "https://thequantuminsider.com/2026/08/29/pasqal-shares-nearly-double-in-nasdaq-debut/",
       "source": "The Quantum Insider",
       "date": "2026-08-29"
+    },
+    {
+      "title": "Pasqal leads European Defence Fund project on fault-tolerant quantum computing",
+      "excerpt": "Pasqal coordinates CoPaNA (Concatenated Parity codes on Neutral Atoms), a three-year project selected under the European Defence Fund 2025 call with ParityQC and Thales Nederland. Pasqal leads the neutral-atom hardware and experimental work, ParityQC contributes error-correcting codes and architectures, and Thales Nederland identifies defence applications and their resource requirements.",
+      "url": "https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing/",
+      "source": "The Quantum Insider",
+      "date": "2026-11-24"
     }
   ]
 }

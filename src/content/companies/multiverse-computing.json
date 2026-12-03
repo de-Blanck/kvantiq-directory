@@ -77,6 +77,12 @@
       "url": "https://thequantuminsider.com/2026/07/27/multiverse-computing-announces-series-c-fundraising-targeting-up-to-570-million/",
       "title": "Multiverse Computing Announces Series C Fundraising Targeting up to $570 Million - The Quantum Insider",
       "dateAccessed": "2026-08-16"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2611.15250",
+      "title": "Multi-head Quantum Neural Networks: Replacing Transformer Blocks with NISQ Modules inside a 30-Billion-Parameter LLM",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -128,6 +134,13 @@
       "url": "https://thequantuminsider.com/2026/07/27/multiverse-computing-announces-series-c-fundraising-targeting-up-to-570-million/",
       "source": "The Quantum Insider",
       "date": "2026-07-27"
+    },
+    {
+      "title": "Multiverse Computing researchers replace transformer blocks in a 30-billion-parameter LLM with a quantum module",
+      "excerpt": "Researchers from Multiverse Computing and the University of Toronto replaced eight consecutive blocks of the 30.5-billion-parameter Qwen3 model, about 5 billion parameters, with a single module of 145,281 trainable parameters designed to run on a quantum processor, cutting the parameter count by about 16% with little change in simulated text prediction. A classical replacement of similar size generally performed better, and the quantum processor took roughly 90 seconds per token.",
+      "url": "https://thequantuminsider.com/2026/11/24/researchers-fit-quantum-circuits-into-a-30-billion-parameter-ai-model/",
+      "source": "The Quantum Insider",
+      "date": "2026-11-24"
     }
   ]
 }

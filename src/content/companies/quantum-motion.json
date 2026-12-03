@@ -78,6 +78,12 @@
       "url": "https://quantumcomputingreport.com/quantum-motion-finalizes-second-close-of-series-c-funding-round-for-silicon-qpu-scaling/",
       "title": "Quantum Motion Finalizes Second Close of Series C Funding Round for Silicon QPU Scaling - Quantum Computing Report",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/quantum-motion-and-nvidia-integrate-cuda-q-backend-into-quiche-for-end-to-end-quantum-chemistry-workflows/",
+      "title": "Quantum Motion and NVIDIA Integrate CUDA-Q Backend into QUICHE - Quantum Computing Report",
+      "dateAccessed": "2026-11-29"
     }
   ],
   "news": [
@@ -122,6 +128,13 @@
       "url": "https://sifted.eu/articles/quantum-motion-series-c",
       "source": "Sifted",
       "date": "2026-05-07"
+    },
+    {
+      "title": "Quantum Motion and NVIDIA Integrate CUDA-Q Backend into QUICHE for Quantum Chemistry Workflows",
+      "excerpt": "Quantum Motion and NVIDIA added NVIDIA CUDA-Q as a prototype backend to QUICHE, the open-source interface that Quantum Motion, FACCTs and Riverlane co-developed to connect quantum algorithms with the ORCA quantum chemistry package. The pipeline runs GPU-accelerated quantum phase estimation from ORCA active-space integrals. It was validated on the Fe(SH)4- iron-sulfur complex in a five-electron, five-orbital active space on a single GPU.",
+      "url": "https://quantumcomputingreport.com/quantum-motion-and-nvidia-integrate-cuda-q-backend-into-quiche-for-end-to-end-quantum-chemistry-workflows/",
+      "source": "Quantum Computing Report",
+      "date": "2026-11-20"
     }
   ]
 }
