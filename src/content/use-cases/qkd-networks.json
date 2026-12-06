@@ -62,6 +62,36 @@
       "title": "Fully integrated continuous-variable quantum key distribution with composable security over 100 km",
       "datePublished": "2026-08-29",
       "dateAccessed": "2026-11-22"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/falqon-systems-leads-e7-45-million-8-05-million-usd-eu-funded-empress-q-consortium-to-industrialize-qkd-for-telecom-networks/",
+      "title": "Falqon Systems Leads €7.45 Million ($8.05 Million USD) EU-Funded EMPRESS-Q Consortium to Industrialize QKD for Telecom Networks — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-03"
+    },
+    {
+      "type": "press-release",
+      "url": "https://thequantuminsider.com/2026/12/01/falqon-systems-leads-7-5-million-european-qkd-project/",
+      "title": "Falqon Systems to Lead €7.5 Million European QKD Project — The Quantum Insider (press release)",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-01"
+    },
+    {
+      "type": "website",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/43152860/101304955",
+      "title": "EMPRESS-Q (Grant Agreement 101304955) — EU Funding & Tenders Portal",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-01"
+    }
+  ],
+  "news": [
+    {
+      "title": "Falqon Systems coordinates €7.45 million EU-funded EMPRESS-Q project to industrialise QKD for telecom networks",
+      "excerpt": "Falqon Systems announced the start of EMPRESS-Q, a three-year project (October 2026 to September 2029) with an overall budget of €7,452,073.50, including €5,011,615 in European Commission Digital Europe co-funding. The five-partner consortium from the Netherlands, Austria and Malta (Falqon Systems, Demcon, AIT, XBC-Digital, Merqury Cybersecurity) aims to deliver market-ready, security-certified terrestrial QKD systems for existing telecom and data-centre networks.",
+      "url": "https://quantumcomputingreport.com/falqon-systems-leads-e7-45-million-8-05-million-usd-eu-funded-empress-q-consortium-to-industrialize-qkd-for-telecom-networks/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-01"
     }
   ]
 }

@@ -78,6 +78,27 @@
       "title": "Phasecraft Establishes U.S. Headquarters in Arlington, Virginia",
       "datePublished": "2026-09-21",
       "dateAccessed": "2026-11-22"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/oxford-quantum-circuits-selected-for-uk-proqure-program-to-deploy-dual-rail-superconducting-testbed-at-nqcc/",
+      "title": "Oxford Quantum Circuits Selected for UK ProQure Program to Deploy Dual-Rail Superconducting Testbed at NQCC — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
+    },
+    {
+      "type": "press-release",
+      "url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+      "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms — The Quantum Insider (OQC release)",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
+      "title": "UK Government Awards Over £140 Million ($181.8 Million USD) Across 11 Quantum Computing Firms Under ProQure Phase 1 — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
     }
   ],
   "news": [
@@ -94,6 +115,13 @@
       "url": "https://www.uktech.news/deep-tech/phasecraft-quantum-computing-20230816",
       "source": "UKTech News",
       "date": "2023-08-16"
+    },
+    {
+      "title": "Phasecraft joins three UK ProQure Phase 1 testbed consortia led by OQC, Rigetti and Quantum Motion",
+      "excerpt": "Phasecraft is a consortium partner in three of the 11 UK ProQure Phase 1 quantum computing contracts announced on December 5, 2026. In OQC's testbed at the National Quantum Computing Centre, Phasecraft will run materials-modelling algorithms on OQC's dual-rail superconducting hardware alongside Riverlane's error correction; it is also a partner in Rigetti's 108-qubit chiplet testbed and Quantum Motion's silicon spin-qubit deployment at the NQCC.",
+      "url": "https://quantumcomputingreport.com/oxford-quantum-circuits-selected-for-uk-proqure-program-to-deploy-dual-rail-superconducting-testbed-at-nqcc/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-05"
     }
   ]
 }
