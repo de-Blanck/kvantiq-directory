@@ -73,6 +73,20 @@
       "url": "https://quantumcomputingreport.com/german-government-selects-qudora-led-consortium-for-e122-million-138-8-usd-nfqc-1k-trapped-ion-quantum-computer-project/",
       "title": "German Government Selects QUDORA-Led Consortium for €122 Million NFQC-1k Trapped-Ion Quantum Computer Project - Quantum Computing Report",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "press-release",
+      "url": "https://thequantuminsider.com/2026/12/02/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+      "title": "Austria's Universities Get Access to a Trapped-Ion Quantum Computer — The Quantum Insider (University of Innsbruck release)",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-02"
+    },
+    {
+      "type": "url",
+      "url": "https://www.news.at/technik/innsbrucker-spin-off-aqt-mit-quantencomputer-fur-ganz-osterreich",
+      "title": "Innsbrucker Spin-off AQT mit Quantencomputer für ganz Österreich — news.at (APA)",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-11-30"
     }
   ],
   "news": [
@@ -117,6 +131,13 @@
       "url": "https://thequantuminsider.com/2026/05/06/aqt-high-performing-quantum-computer-europe-32768-qv/",
       "source": "The Quantum Insider",
       "date": "2026-05-06"
+    },
+    {
+      "title": "University of Innsbruck puts AQT's 20-qubit trapped-ion quantum computer into operation for all Austrian universities",
+      "excerpt": "On November 30, 2026 the University of Innsbruck officially put into operation a commercial trapped-ion quantum computer, the 20-qubit OTTER system developed by its spin-off AQT. The system is connected to the university's LEO5 high-performance computer and is part of the Austria-wide supercomputer MUSICA, making it available to researchers and students at all Austrian universities.",
+      "url": "https://thequantuminsider.com/2026/12/02/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-02"
     }
   ]
 }

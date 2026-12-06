@@ -65,6 +65,41 @@
       "url": "https://quantumcomputingreport.com/qutac-and-vdma-release-practical-guide-on-post-quantum-cryptography-for-industrial-systems/",
       "title": "QUTAC and VDMA Release Practical Guide on Post-Quantum Cryptography for Industrial Systems",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/11/30/anthropic-finds-theoretical-quantum-attack-on-math-behind-u-s-security-standards/",
+      "title": "Anthropic Finds Theoretical Quantum Attack on Math Behind U.S. Security Standards — The Quantum Insider",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-11-30"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/",
+      "title": "Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum Algorithm for Structured Lattices — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-11-30"
+    },
+    {
+      "type": "website",
+      "url": "https://cirg.org/statements/1/",
+      "title": "Statement on Anthropic's lattice cryptography results — Cryptography Incident Review Group",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-11-30"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/nsa-advises-immediate-acceleration-of-post-quantum-cryptography-transition-ahead-of-2027-cnsa-2-0-procurement-mandate/",
+      "title": "NSA Advises Immediate Acceleration of Post-Quantum Cryptography Transition Ahead of 2027 CNSA 2.0 Procurement Mandate — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-02"
+    },
+    {
+      "type": "press-release",
+      "url": "https://thequantuminsider.com/2026/12/02/nsa-faster-post-quantum-cryptography-migration/",
+      "title": "NSA Urges National Security Systems to Accelerate Post-Quantum Cryptography Migration — The Quantum Insider (NSA press release)",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-02"
     }
   ],
   "news": [
@@ -88,6 +123,20 @@
       "url": "https://quantumcomputingreport.com/qutac-and-vdma-release-practical-guide-on-post-quantum-cryptography-for-industrial-systems/",
       "source": "Quantum Computing Report",
       "date": "2026-11-27"
+    },
+    {
+      "title": "Cryptographers assess AI-discovered quantum algorithm against module lattices underlying ML-KEM and ML-DSA",
+      "excerpt": "Anthropic published research describing a quasi-polynomial quantum algorithm for certain module-lattice problems, the family underlying NIST's ML-KEM and ML-DSA standards. The Cryptography Incident Review Group assessed that, at standardised parameters, the attack requires vastly more computation than the best previously known attacks and poses no practical threat, and recommended continuing the transition to post-quantum cryptography.",
+      "url": "https://thequantuminsider.com/2026/11/30/anthropic-finds-theoretical-quantum-attack-on-math-behind-u-s-security-standards/",
+      "source": "The Quantum Insider",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "NSA advises National Security Systems to immediately accelerate transition to post-quantum cryptography",
+      "excerpt": "The U.S. National Security Agency issued an advisory urging National Security Systems owners, operators and vendors to accelerate migration to post-quantum cryptography, prioritising CNSA 2.0, inventorying quantum-vulnerable cryptography and addressing firmware signatures and hardware roots of trust. CNSA 2.0 compliance is required for new NSS acquisitions from 1 January 2027.",
+      "url": "https://quantumcomputingreport.com/nsa-advises-immediate-acceleration-of-post-quantum-cryptography-transition-ahead-of-2027-cnsa-2-0-procurement-mandate/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-02"
     }
   ]
 }

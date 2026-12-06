@@ -71,6 +71,27 @@
       "url": "https://sparrowquantum.com/post/enough-light-at-last-sparrow-quantum-breaks-through-a-longstanding-photon-bottleneck-in-quantum-computing",
       "title": "Enough light, at last: Sparrow Quantum breaks through a longstanding photon bottleneck — Sparrow Quantum",
       "dateAccessed": "2026-09-20"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2611.40634",
+      "title": "Deterministic Multiphoton Entanglement Towards Fault Tolerance — arXiv",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-11-30"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/sparrow-quantum-demonstrates-deterministic-spin-photon-entanglement-above-90-fidelity-across-all-key-device-metrics/",
+      "title": "Sparrow Quantum Demonstrates Deterministic Spin–Photon Entanglement Above 90% Fidelity Across All Key Device Metrics — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-02"
+    },
+    {
+      "type": "press-release",
+      "url": "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers",
+      "title": "Sparrow Quantum demonstrates high-fidelity spin-photon entanglement on demand — Sparrow Quantum",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-02"
     }
   ],
   "news": [
@@ -94,6 +115,13 @@
       "url": "https://www.hpcwire.com/off-the-wire/sparrow-quantum-selected-for-eurohpc-quantum-grand-challenge-funding/",
       "source": "HPCwire",
       "date": "2026-08-26"
+    },
+    {
+      "title": "Sparrow Quantum demonstrates deterministic spin-photon entanglement above 90% fidelity",
+      "excerpt": "Sparrow Quantum, with the Niels Bohr Institute and Ruhr-Universität Bochum, reported a semiconductor spin-photon interface in which all key spin-control and optical metrics exceed 90% in a single device. The quantum-dot device produced a Bell-state fidelity of 90.03% and multi-photon GHZ entanglement, as described in an arXiv preprint posted on 30 November 2026.",
+      "url": "https://quantumcomputingreport.com/sparrow-quantum-demonstrates-deterministic-spin-photon-entanglement-above-90-fidelity-across-all-key-device-metrics/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-02"
     }
   ]
 }

@@ -74,6 +74,34 @@
       "url": "https://thequantuminsider.com/2026/11/23/planqc-expands-into-the-uk-with-new-cambridge-site/",
       "title": "planqc Expands Into the UK With New Cambridge Site",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/planqc-announces-first-stage-of-series-b-financing-co-led-by-scaleup-europe-fund-artal-group-and-firgun-ventures/",
+      "title": "planqc Announces First Stage of Series B Financing Co-Led by Scaleup Europe Fund, Artal Group, and Firgun Ventures — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/03/eqt-managed-fund-co-leads-planqcs-series-b-as-it-pushes-toward-industrial-scale/",
+      "title": "EQT-Managed Fund Co-Leads planqc's Series B as it Pushes Toward Industrial Scale — The Quantum Insider",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-03"
+    },
+    {
+      "type": "website",
+      "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+      "title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation — GOV.UK (DBIST)",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
+      "title": "UK Government Awards Over £140 Million ($181.8 Million USD) Across 11 Quantum Computing Firms Under ProQure Phase 1 — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
     }
   ],
   "news": [
@@ -111,6 +139,20 @@
       "url": "https://thequantuminsider.com/2026/11/26/sap-and-planqc-expand-quantum-computing-partnership-plan-hardware-tests-in-2027/",
       "source": "The Quantum Insider",
       "date": "2026-11-26"
+    },
+    {
+      "title": "planqc announces first close of Series B co-led by EQT-managed Scaleup Europe Fund, Artal Group and Firgun Ventures",
+      "excerpt": "Munich-based planqc announced the first close of its Series B round, co-led by the EQT-managed Scaleup Europe Fund, Artal Group (advised by Invus) and Firgun Ventures. No amount was disclosed; further details are expected at the final close, scheduled for the first half of 2027. The capital is to fund manufacturing capacity and expansion into North America and Asia.",
+      "url": "https://quantumcomputingreport.com/planqc-announces-first-stage-of-series-b-financing-co-led-by-scaleup-europe-fund-artal-group-and-firgun-ventures/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "planqc selected for Phase 1 of UK ProQure quantum computing procurement programme",
+      "excerpt": "planqc is one of eleven companies sharing more than £140 million under Phase 1 of the UK government's ProQure programme, delivered by Innovate UK with the NQCC and NPL. planqc will assemble and operate a neutral-atom testbed at its UK facility, focusing on industrially relevant materials-science applications and a pathway towards large fault-tolerant systems. All awards are subject to final contracts.",
+      "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+      "source": "GOV.UK",
+      "date": "2026-12-05"
     }
   ],
   "employees": "130+"

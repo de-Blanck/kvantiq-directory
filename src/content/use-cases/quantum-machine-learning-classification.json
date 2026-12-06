@@ -60,6 +60,36 @@
       "title": "BMO Reports Quantum Utility in Machine Learning Application Using IBM Quantum Computers",
       "datePublished": "2026-11-19",
       "dateAccessed": "2026-11-22"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/allianz-cxtt-multiverse-computing-and-iqm-benchmark-unsupervised-quantum-kernels-on-real-malware-traffic/",
+      "title": "Allianz CXTT, Multiverse Computing, and IQM Benchmark Unsupervised Quantum Kernels on Real Malware Traffic — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-01"
+    },
+    {
+      "type": "press-release",
+      "url": "https://thequantuminsider.com/2026/12/02/allianz-multiverse-computing-iqm-quantum-ai-cyber-threat-detection/",
+      "title": "Allianz, Multiverse Computing and IQM Test Quantum Machine Learning for Cybersecurity — The Quantum Insider",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-02"
+    },
+    {
+      "type": "press-release",
+      "url": "https://iqm.tech/press-releases/cybersecurity-allianz-cxtt-multiverse-computing-and-iqm-set-a-first-benchmark-for-quantum-ai-based-malware-detection/",
+      "title": "Cybersecurity: Allianz CXTT, Multiverse Computing and IQM set a first benchmark for quantum AI-based malware detection — IQM",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-01"
+    }
+  ],
+  "news": [
+    {
+      "title": "Allianz CXTT, Multiverse Computing and IQM benchmark quantum kernels for malware beaconing detection",
+      "excerpt": "Allianz's Cybersecurity and NextGen IT Think Tank, Multiverse Computing and IQM reported results of the AQACYB project, which tested unsupervised quantum kernel and quantum autoencoder models for detecting command-and-control beaconing in network traffic, in simulation and on IQM's 20-qubit Garnet processor. Some quantum configurations performed on par with classical baselines on smaller datasets; the partners report no quantum advantage.",
+      "url": "https://quantumcomputingreport.com/allianz-cxtt-multiverse-computing-and-iqm-benchmark-unsupervised-quantum-kernels-on-real-malware-traffic/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-01"
     }
   ]
 }
