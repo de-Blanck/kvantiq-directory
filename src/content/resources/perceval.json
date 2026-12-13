@@ -40,6 +40,12 @@
       "type": "website",
       "url": "https://www.quandela.com/products-and-services/perceval/",
       "title": "Perceval - Quantum Software - Open Source Solutions"
+    },
+    {
+      "type": "url",
+      "url": "https://github.com/Quandela/Perceval/releases/tag/v1.3.2",
+      "title": "Release v1.3.2 Sir Galaad · Quandela/Perceval",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -49,6 +55,13 @@
       "url": "https://github.com/Quandela/Perceval/releases/tag/v1.2.4",
       "source": "Perceval GitHub Releases",
       "date": "2026-07-02"
+    },
+    {
+      "title": "Perceval 1.3.2 released",
+      "excerpt": "Quandela published Perceval v1.3.2 ('Sir Galaad'), a bug-fix release in the 1.3 series of its photonic quantum computing framework. The release notes list bug fixes without itemising them.",
+      "url": "https://github.com/Quandela/Perceval/releases/tag/v1.3.2",
+      "source": "GitHub",
+      "date": "2026-12-02"
     }
   ]
 }

@@ -57,6 +57,13 @@
       "url": "https://quantumcomputingreport.com/university-of-amsterdam-awards-e800000-across-four-quantum-simulation-projects-for-chemistry-and-materials-design/",
       "title": "University of Amsterdam Awards €800,000 Across Four Quantum Simulation Projects for Chemistry and Materials Design - Quantum Computing Report",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/iqm-and-amd-demonstrate-hybrid-quantum-selected-configuration-interaction-workflow-linking-garnet-qpu-and-instinct-mi300x-gpu/",
+      "title": "IQM and AMD Demonstrate Hybrid Quantum-Selected Configuration Interaction Workflow Linking Garnet QPU and Instinct MI300X GPU - Quantum Computing Report",
+      "datePublished": "2026-12-08",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -66,6 +73,13 @@
       "url": "https://pme.uchicago.edu/news/researchers-use-quantum-computers-simulate-quantum-materials",
       "source": "UChicago Pritzker School of Molecular Engineering",
       "date": "2022-05-26"
+    },
+    {
+      "title": "IQM and AMD Demonstrate Hybrid Quantum-Selected Configuration Interaction Workflow",
+      "excerpt": "IQM and AMD ran a cloud-connected QSCI workflow pairing IQM's 20-qubit Garnet processor with an AMD Instinct MI300X GPU to estimate ground-state electronic energies, validated on stretched H2 and benchmarked on a 10-atom hydrogen chain. Reaching chemical accuracy for the chain required about 6% of the configuration space at 1.0 Å spacing and about 35% at 2.0 Å.",
+      "url": "https://quantumcomputingreport.com/iqm-and-amd-demonstrate-hybrid-quantum-selected-configuration-interaction-workflow-linking-garnet-qpu-and-instinct-mi300x-gpu/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-08"
     }
   ]
 }

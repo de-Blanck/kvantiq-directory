@@ -40,6 +40,12 @@
       "type": "url",
       "url": "https://quantum-journal.org/papers/q-2020-06-04-279/",
       "title": "Graph-theoretic Simplification of Quantum Circuits with the ZX-calculus"
+    },
+    {
+      "type": "url",
+      "url": "https://github.com/zxcalc/pyzx/releases/tag/v0.10.9",
+      "title": "Release v0.10.9 · zxcalc/pyzx",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -49,6 +55,13 @@
       "url": "https://github.com/Quantomatic/pyzx/releases/tag/v0.10.4",
       "source": "PyZX GitHub Releases",
       "date": "2026-07-01"
+    },
+    {
+      "title": "PyZX 0.10.9 released with PauliExponential gate and simplification fixes",
+      "excerpt": "PyZX 0.10.9 adds a PauliExponential circuit gate for Pauli rotations and fixes several correctness bugs, including a dropped Hadamard on input-to-output wires in to_graph_like, OpenQASM 3 π-phase parsing in Circuit.from_qasm, and sign loss in teleport_reduce for non-Clifford phases such as π/8. It also removes a 2–3x full_reduce slowdown from the graph-like check.",
+      "url": "https://github.com/zxcalc/pyzx/releases/tag/v0.10.9",
+      "source": "GitHub",
+      "date": "2026-12-02"
     }
   ]
 }

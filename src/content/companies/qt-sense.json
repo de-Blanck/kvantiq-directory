@@ -54,6 +54,24 @@
       "url": "https://www.kvk.nl/en/press/kvk-innovation-top-100-qt-sense-wins-with-quantum-microscope-for-faster-diagnoses/",
       "title": "KVK Innovation Top 100: QT Sense wins with quantum microscope for faster diagnoses - KVK",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/08/deepcyte-and-qt-sense-partner-to-detect-drug-toxicity-earlier/",
+      "title": "DeepCyte and QT Sense Partner to Detect Drug Toxicity Earlier — The Quantum Insider",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/qt-sense-and-deepcyte-partner-to-combine-nanodiamond-quantum-sensing-and-single-cell-metabolomics-for-drug-toxicity-screening/",
+      "title": "QT Sense and DeepCyte Partner to Combine Nanodiamond Quantum Sensing and Single-Cell Metabolomics for Drug Toxicity Screening — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "press-release",
+      "url": "https://qtsense.com/event/qt-sense-deepcyte-drug-safety-collaboration",
+      "title": "QT Sense and DeepCyte drug safety collaboration — QT Sense",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -70,6 +88,13 @@
       "url": "https://thequantuminsider.com/2026/02/04/qt-sense-raises-e4-million-for-quantum-tech-that-analyzes-living-cells-in-real-time/",
       "source": "The Quantum Insider",
       "date": "2026-02-03"
+    },
+    {
+      "title": "DeepCyte and QT Sense partner to detect drug toxicity earlier",
+      "excerpt": "QT Sense and US-based DeepCyte announced a collaboration combining QT Sense's Quantum Nuova nanodiamond free-radical sensing platform with DeepCyte's DeeTox single-cell metabolomics and AI platform for preclinical drug toxicity studies. The partners plan to publish joint results.",
+      "url": "https://thequantuminsider.com/2026/12/08/deepcyte-and-qt-sense-partner-to-detect-drug-toxicity-earlier/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-08"
     }
   ]
 }

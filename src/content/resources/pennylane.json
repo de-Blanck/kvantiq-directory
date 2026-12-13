@@ -46,6 +46,18 @@
       "url": "https://pypi.org/project/pennylane/",
       "title": "PennyLane - Python Package Index (PyPI)",
       "dateAccessed": "2026-05-17"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/xanadu-rolls-royce-and-amd-simulate-40-qubit-aerospace-fluid-dynamics-block-encoding-on-ornls-lux-supercomputer/",
+      "title": "Xanadu, Rolls-Royce, and AMD Simulate 40-Qubit Aerospace Fluid Dynamics Block Encoding on ORNL's Lux Supercomputer — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "press-release",
+      "url": "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+      "title": "Throttling up aerospace applications with Rolls-Royce, AMD, and PennyLane on Lux — PennyLane Blog",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -55,6 +67,13 @@
       "url": "https://pennylane.ai/blog/2026/05/pennylane-release-0.45",
       "source": "PennyLane Blog",
       "date": "2026-05-13"
+    },
+    {
+      "title": "Xanadu, Rolls-Royce and AMD run 40-qubit CFD block-encoding simulation with PennyLane and Catalyst on ORNL's Lux",
+      "excerpt": "Xanadu, Rolls-Royce and AMD simulated a 40-qubit block encoding of a 2,048 × 2,048 lid-driven cavity fluid-dynamics matrix on 64 AMD Instinct MI355X GPUs across 8 nodes of the Lux supercomputer at Oak Ridge National Laboratory. The workflow used PennyLane, the Catalyst compiler (which compiled the circuit in 5 seconds) and the MPI-enabled lightning.amdgpu simulator.",
+      "url": "https://quantumcomputingreport.com/xanadu-rolls-royce-and-amd-simulate-40-qubit-aerospace-fluid-dynamics-block-encoding-on-ornls-lux-supercomputer/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-04"
     }
   ]
 }

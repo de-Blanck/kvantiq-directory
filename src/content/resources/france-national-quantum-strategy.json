@@ -51,6 +51,18 @@
       "url": "https://quantumcomputingreport.com/emmanuel-macron-announces-an-additional-e1-billion-1-16b-usd-in-funding-for-frances-quantum-plan/",
       "title": "Emmanuel Macron Announces an Additional €1 Billion in Funding for France's Quantum Plan - Quantum Computing Report",
       "dateAccessed": "2026-05-31"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-proqcima-sovereign-quantum-computing-programme/",
+      "title": "Alice & Bob, Quandela, and Quobly Advance to Phase 2 of France's PROQCIMA Sovereign Quantum Computing Programme — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "press-release",
+      "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/",
+      "title": "Alice & Bob Selected for Phase 2 of France's PROQCIMA Programme — The Quantum Insider (Alice & Bob press release)",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -74,6 +86,13 @@
       "url": "https://thequantuminsider.com/2026/05/25/emmanuel-macron-announces-1-55-billion-euros-more-for-quantum-and-semiconductors/",
       "source": "The Quantum Insider",
       "date": "2026-05-25"
+    },
+    {
+      "title": "Alice & Bob, Quandela and Quobly advance to Phase 2 of the PROQCIMA programme",
+      "excerpt": "Alice & Bob, Quandela and Quobly were selected for Phase 2 of PROQCIMA, the France 2030-funded programme run by the DGA and the Defence Innovation Agency (AID) of the French Ministry of Armed Forces. Phase 2 focuses on quantum error correction; the programme targets two prototype universal quantum computers ready for industrialisation by 2032, with two teams continuing beyond year eight.",
+      "url": "https://quantumcomputingreport.com/alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-proqcima-sovereign-quantum-computing-programme/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-11"
     }
   ]
 }

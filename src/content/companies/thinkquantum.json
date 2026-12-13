@@ -49,6 +49,12 @@
       "url": "https://qsnp.eu/inside-thinkquantums-vision-for-secure-communication/",
       "title": "Inside ThinkQuantum's vision for secure communication (QSNP project blog, January 2026)",
       "dateAccessed": "2026-03-21"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/nine-european-qkd-developers-issue-joint-statement-urging-hybrid-qkd-and-pqc-deployment-for-digital-sovereignty/",
+      "title": "Nine European QKD Developers Issue Joint Statement Urging Hybrid QKD and PQC Deployment for Digital Sovereignty — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -58,6 +64,13 @@
       "url": "https://qsnp.eu/inside-thinkquantums-vision-for-secure-communication/",
       "source": "QSNP",
       "date": "2025-07-02"
+    },
+    {
+      "title": "ThinkQuantum among nine European QKD developers urging hybrid QKD and PQC deployment",
+      "excerpt": "ThinkQuantum co-signed a joint statement with eight other European QKD companies calling on public authorities and critical infrastructure operators to deploy quantum key distribution alongside post-quantum cryptography. The statement also asks for faster European Common Criteria certification of QKD hardware and long-term public procurement.",
+      "url": "https://quantumcomputingreport.com/nine-european-qkd-developers-issue-joint-statement-urging-hybrid-qkd-and-pqc-deployment-for-digital-sovereignty/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-07"
     }
   ]
 }

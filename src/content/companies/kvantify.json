@@ -63,6 +63,12 @@
       "url": "https://arxiv.org/abs/2610.40886",
       "title": "Clifford synthesis is NP-complete (arXiv:2610.40886) — S. F. Jørgensen, Kvantify",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/kvantify-cuts-active-orbitals-by-nearly-80-for-biomolecular-dispersion-simulations-on-quantinuum-h2/",
+      "title": "Kvantify Cuts Active Orbitals by Nearly 80% for Biomolecular Dispersion Simulations on Quantinuum H2 — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -100,6 +106,13 @@
       "url": "https://quantumcomputingreport.com/kvantify-research-proves-optimal-clifford-quantum-circuit-synthesis-is-np-complete/",
       "source": "Quantum Computing Report",
       "date": "2026-11-27"
+    },
+    {
+      "title": "Kvantify reduces active orbitals by about 78% for biomolecular dispersion simulations, with runs on Quantinuum H2",
+      "excerpt": "Kvantify reported that its orbital-optimized BEAST-VQE method with second-order perturbation theory (OO-BEAST-PT2) reduced the active space for a stacked-thymine dispersion model from 236 to 53 orbitals while reproducing the CCSD(T) interaction-energy minimum in noiseless simulation. Hardware runs at two geometries used Quantinuum's 56-qubit System Model H2.",
+      "url": "https://quantumcomputingreport.com/kvantify-cuts-active-orbitals-by-nearly-80-for-biomolecular-dispersion-simulations-on-quantinuum-h2/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-01"
     }
   ]
 }
