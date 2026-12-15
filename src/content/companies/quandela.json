@@ -112,6 +112,30 @@
       "url": "https://thequantuminsider.com/2026/11/19/quandela-hermes-epitek-mou-photonic-quantum-technology/",
       "title": "Quandela and Hermes-Epitek Join Forces to Advance Photonic Quantum Technologies - The Quantum Insider",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-proqcima-sovereign-quantum-computing-programme/",
+      "title": "Alice & Bob, Quandela, and Quobly Advance to Phase 2 of France's PROQCIMA Sovereign Quantum Computing Programme — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "press-release",
+      "url": "https://www.quandela.com/about-us/newsroom/quandela-proqcima-phase-1-milestone/",
+      "title": "PROQCIMA: Quandela Reaches a Key Milestone Toward Fault-Tolerant Quantum Computing with Its Spin-Photonic Architecture — Quandela",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+      "title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing — The Quantum Insider",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://www.eurohpc-ju.europa.eu/16-european-startups-selected-quantum-grand-challenge-advance-european-quantum-computing-2026-11-30_en",
+      "title": "16 European Startups Selected for the Quantum Grand Challenge to Advance European Quantum Computing — EuroHPC Joint Undertaking",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -170,6 +194,20 @@
       "url": "https://thequantuminsider.com/2026/06/16/darpa-selects-quandela-for-stage-a-of-the-quantum-benchmarking-initiative/",
       "source": "The Quantum Insider",
       "date": "2026-06-16"
+    },
+    {
+      "title": "Quandela advances to Phase 2 of France's PROQCIMA programme",
+      "excerpt": "Quandela is one of three companies, with Alice & Bob and Quobly, advancing to Phase 2 of the French defence-led PROQCIMA programme after completing Phase 1 (2024-2026). Phase 1 results reported by Quandela include an integrated spin-photonic QPU demonstration and a spin coherence increase from 20 ns to about 1 microsecond; Phase 2 focuses on logical error control and HPC hybridisation.",
+      "url": "https://quantumcomputingreport.com/alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-proqcima-sovereign-quantum-computing-programme/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Quandela selected for Phase 1 of the EuroHPC Quantum Grand Challenge",
+      "excerpt": "The EuroHPC Joint Undertaking selected Quandela's EUROSPOQC project, on a scalable fault-tolerant hybrid spin-optical quantum computer, as one of 16 startup projects in Phase 1 of the Quantum Grand Challenge. Each selected company may receive up to EUR 300,000 over four months.",
+      "url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-01"
     }
   ]
 }

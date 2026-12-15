@@ -88,6 +88,30 @@
       "url": "https://eic.ec.europa.eu/news/eic-step-scale-new-companies-selected-investment-support-2026-11-26_en",
       "title": "EIC STEP Scale Up: new companies selected for investment support",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/qblox-reports-6-1-microsecond-gpu-round-trip-latency-with-nvidia-nvqlink-and-dgx-spark/",
+      "title": "Qblox Reports 6.1 Microsecond GPU Round-Trip Latency With NVIDIA NVQLink and DGX Spark — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/qblox-and-amd-demonstrate-direct-to-memory-quantum-feedback-loop-with-vendor-neutral-runtime/",
+      "title": "Qblox and AMD Demonstrate Direct-to-Memory Quantum Feedback Loop With Vendor-Neutral Runtime — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/composable-runtime-qblox-and-amd.html",
+      "title": "Composable runtime: Qblox and AMD — AMD technical article",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "press-release",
+      "url": "https://qblox.com/newsroom/qblox-demonstrates-hybrid-quantum-classical-computing-using-nvidia-nvqlink-and-dgx-spark",
+      "title": "Qblox demonstrates hybrid quantum-classical computing using NVIDIA NVQLink and DGX Spark — Qblox",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -139,6 +163,20 @@
       "url": "https://eic.ec.europa.eu/news/eic-step-scale-new-companies-selected-investment-support-2026-11-26_en",
       "source": "European Innovation Council",
       "date": "2026-11-26"
+    },
+    {
+      "title": "Qblox reports 6.1 microsecond GPU round-trip latency with NVIDIA NVQLink and DGX Spark",
+      "excerpt": "Qblox reported a 6.1-microsecond median round-trip latency between its Cluster control system and an NVIDIA DGX Spark over NVQLink, measured with the unmodified CUDA-Q Realtime validation benchmark. CPU-only mode measured 3.1 microseconds.",
+      "url": "https://quantumcomputingreport.com/qblox-reports-6-1-microsecond-gpu-round-trip-latency-with-nvidia-nvqlink-and-dgx-spark/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Qblox and AMD demonstrate direct-to-memory quantum feedback loop",
+      "excerpt": "Qblox and AMD linked the Qblox Cluster to AMD Instinct GPUs, EPYC CPUs and Versal adaptive SoCs through an AMD Alveo link card writing directly into accelerator memory, with an open device runtime. Reported median round trips were 2.7 microseconds to an EPYC 9015 CPU and 4.05 microseconds to an Instinct MI210 GPU.",
+      "url": "https://quantumcomputingreport.com/qblox-and-amd-demonstrate-direct-to-memory-quantum-feedback-loop-with-vendor-neutral-runtime/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-12"
     }
   ]
 }

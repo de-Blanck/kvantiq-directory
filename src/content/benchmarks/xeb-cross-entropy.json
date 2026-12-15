@@ -67,6 +67,34 @@
       "url": "https://news.uchicago.edu/story/ibm-uchicago-demonstrate-quantum-advantage-outperforming-traditional-computers-quantum",
       "title": "IBM, UChicago demonstrate quantum advantage, outperforming traditional computers - UChicago News",
       "dateAccessed": "2026-08-02"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.00268",
+      "title": "Raising the Bar for IQP-based Experimental Quantum Advantage (arXiv:2612.00268)",
+      "authors": "Ponce, Basheer, Leib, Krüger, Mauerer, Hirviniemi, Cope",
+      "datePublished": "2026-11-30",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.14493",
+      "title": "Logical IQP circuits with in-place entangling gates on a neutral atom quantum processor (arXiv:2612.14493)",
+      "authors": "Cole et al. (Infleqtion, JPMorganChase)",
+      "datePublished": "2026-12-09",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem/",
+      "title": "JPMorganChase and Infleqtion Test 30 Logical Qubits on a Mortgage Pooling Problem",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+      "title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -83,6 +111,20 @@
       "url": "https://arxiv.org/abs/2607.25941",
       "source": "arXiv",
       "date": "2026-07-30"
+    },
+    {
+      "title": "Raising the Bar for IQP-based Experimental Quantum Advantage",
+      "excerpt": "Ponce, Basheer, Leib, Krüger, Mauerer, Hirviniemi and Cope show that the linear XEB for sparse IQP circuits can be spoofed efficiently by classical methods, computing 54-qubit anti-concentrated IQP amplitudes in about 10 seconds on four GPUs, and argue that beating the spoofer would require fidelities beyond current hardware.",
+      "url": "https://arxiv.org/abs/2612.00268",
+      "source": "arXiv",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "JPMorganChase and Infleqtion Test 30 Logical Qubits on a Mortgage Pooling Problem",
+      "excerpt": "Infleqtion and JPMorganChase ran logical IQP circuits on 30 logical qubits encoded in 80 atoms ([[8,3,2]] code blocks) on Infleqtion's Sqale neutral-atom processor, reporting a normalized linear XEB fidelity of 20.5% for a 30-logical-qubit hypergraph state under postselection.",
+      "url": "https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-12"
     }
   ]
 }

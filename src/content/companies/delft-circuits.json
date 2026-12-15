@@ -50,6 +50,12 @@
       "type": "press-release",
       "url": "https://thequantuminsider.com/2025/12/03/delft-circuits-new-ceo-financing/",
       "title": "Delft Circuits Names Martin Danoesastro CEO and Extends Funding Round"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/nwo-and-holland-high-tech-commit-over-e15-5-million-16-7-million-usd-across-seven-quantum-and-semiconductor-projects/",
+      "title": "NWO and Holland High Tech Commit Over €15.5 Million ($16.7 Million USD) Across Seven Quantum and Semiconductor Projects",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -66,6 +72,13 @@
       "url": "https://thequantuminsider.com/2025/12/03/delft-circuits-new-ceo-financing/",
       "source": "The Quantum Insider",
       "date": "2025-12-03"
+    },
+    {
+      "title": "Delft Circuits partner in NWO-funded Q-Bridge project",
+      "excerpt": "Delft Circuits is a partner, with QuantumMatter, in Q-Bridge, a QuTech-led project that is one of seven quantum and semiconductor projects sharing more than €15.5 million from NWO and Holland High Tech under the 2026 KIC call.",
+      "url": "https://quantumcomputingreport.com/nwo-and-holland-high-tech-commit-over-e15-5-million-16-7-million-usd-across-seven-quantum-and-semiconductor-projects/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-12"
     }
   ]
 }

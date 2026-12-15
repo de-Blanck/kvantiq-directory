@@ -41,6 +41,22 @@
       "type": "doi",
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9570750/",
       "title": "Multi-Objective Routing Optimization for 6G Communication Networks Using a Quantum Approximate Optimization Algorithm"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/10/gsma-foundry-qcentroid-quantum-computing-mobile-operators/",
+      "title": "BT, Telefónica Germany and Vodafone Explore Quantum Computing with GSMA Foundry and QCentroid - The Quantum Insider",
+      "datePublished": "2026-12-10",
+      "dateAccessed": "2026-12-13"
+    }
+  ],
+  "news": [
+    {
+      "title": "BT, Telefónica Germany and Vodafone Test Quantum Computing for Network Operations via GSMA Foundry and QCentroid",
+      "excerpt": "GSMA Foundry and QCentroid launched a Quantum Computing Implementation Playbook and an eight-week Discovery Sandbox for mobile operators. BT and Vodafone are assessing quantum methods for scheduling network equipment sleep modes to cut energy use, and Telefónica Germany is assessing site placement and network-expansion planning; no results have been reported yet.",
+      "url": "https://thequantuminsider.com/2026/12/10/gsma-foundry-qcentroid-quantum-computing-mobile-operators/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-10"
     }
   ]
 }

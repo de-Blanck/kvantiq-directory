@@ -53,6 +53,12 @@
       "type": "url",
       "url": "https://thequantuminsider.com/2025/10/07/aqoras-new-datasets-hub-is-building-the-infrastructure-for-quantum-adoption/",
       "title": "Aqora's New Datasets Hub Is Building the Infrastructure for Quantum Adoption"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/qtensor-wins-quantinuum-2026-singapore-grand-challenge-with-1-million-amplitude-state-preparation-on-helios/",
+      "title": "QTensor Wins Quantinuum 2026 Singapore Grand Challenge With 1-Million-Amplitude State Preparation on Helios",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -69,6 +75,13 @@
       "url": "https://thequantuminsider.com/2025/10/07/aqoras-new-datasets-hub-is-building-the-infrastructure-for-quantum-adoption/",
       "source": "The Quantum Insider",
       "date": "2025-10-07"
+    },
+    {
+      "title": "Quantinuum 2026 Singapore Grand Challenge, co-organised with Aqora, announces results",
+      "excerpt": "Quantinuum announced the results of its 2026 Singapore Grand Challenge, organised with Singapore's National Quantum Office and Aqora, which drew over 400 registrants. Team QTensor (University of Western Australia and PEACCEL) won with a state-preparation method run on Quantinuum's Helios processor.",
+      "url": "https://quantumcomputingreport.com/qtensor-wins-quantinuum-2026-singapore-grand-challenge-with-1-million-amplitude-state-preparation-on-helios/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-09"
     }
   ]
 }
