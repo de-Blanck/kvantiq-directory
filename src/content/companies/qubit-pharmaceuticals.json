@@ -57,6 +57,20 @@
       "url": "https://www.nature.com/articles/s42005-026-02879-y",
       "title": "An optimized construction of lie algebra generator pools for variational quantum eigensolvers in chemistry - Communications Physics",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+      "title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery — The Quantum Insider",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-02"
+    },
+    {
+      "type": "url",
+      "url": "https://www.biospectator.com/news/view/30613",
+      "title": "'양자컴퓨팅∙AI 신약개발' 큐비트, 설립 6년만에 \"폐업\" — BioSpectator",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-04"
     }
   ],
   "news": [
@@ -80,6 +94,13 @@
       "url": "https://quantumcomputingreport.com/qubit-pharmaceuticals-and-sorbonne-universite-develop-polynomial-time-lie-algebra-generator-pool-construction-for-quantum-chemistry/",
       "source": "Quantum Computing Report",
       "date": "2026-11-21"
+    },
+    {
+      "title": "Qubit Pharmaceuticals announces it is closing after six years",
+      "excerpt": "Qubit Pharmaceuticals announced on 2 December 2026 that it is closing after six years of work on quantum simulation and AI for drug discovery. No reason was given for the closure.",
+      "url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-02"
     }
   ]
 }

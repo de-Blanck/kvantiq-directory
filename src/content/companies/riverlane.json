@@ -16,7 +16,7 @@
   "featured": false,
   "headquarters": "Cambridge, United Kingdom",
   "employees": "170+",
-  "funding": "USD 125M+",
+  "funding": "USD 250M+ (incl. USD 140M Series D, Nov 2026, at >USD 1.2B valuation)",
   "accessModel": "Software licensing + partnerships",
   "products": [
     {
@@ -147,6 +147,55 @@
       "url": "https://quantumcomputingreport.com/riverlane-and-nature-research-intelligence-release-2026-quantum-error-correction-report-highlighting-shift-to-full-stack-engineering/",
       "title": "Riverlane and Nature Research Intelligence Release 2026 Quantum Error Correction Report - Quantum Computing Report",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/riverlane-raises-140-million-series-d-at-over-1-2-billion-valuation-to-scale-real-time-quantum-error-correction/",
+      "title": "Riverlane Raises $140 Million Series D at Over $1.2 Billion Valuation to Scale Real-Time Quantum Error Correction — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-11-30"
+    },
+    {
+      "type": "url",
+      "url": "https://www.uktech.news/news/riverlane-hits-1-2bn-valuation-with-140m-series-d-backed-by-nvidia-and-amd-20261130",
+      "title": "Riverlane hits $1.2bn valuation with $140m Series D backed by NVIDIA and AMD — UKTN",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-11-30"
+    },
+    {
+      "type": "press-release",
+      "url": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
+      "title": "Riverlane Raises $140 Million in Series D Funding — The Quantum Insider (press release)",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-11-30"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
+      "title": "UK Government Awards Over £140 Million Across 11 Quantum Computing Firms Under ProQure Phase 1 — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+      "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms — The Quantum Insider",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+      "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing — The Quantum Insider",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-06"
+    },
+    {
+      "type": "url",
+      "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+      "title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation — GOV.UK",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
     }
   ],
   "news": [
@@ -226,6 +275,20 @@
       "url": "https://quantumcomputingreport.com/riverlane-and-nature-research-intelligence-release-2026-quantum-error-correction-report-highlighting-shift-to-full-stack-engineering/",
       "source": "Quantum Computing Report",
       "date": "2026-11-25"
+    },
+    {
+      "title": "Riverlane raises $140M Series D at a valuation above $1.2B",
+      "excerpt": "Riverlane raised $140 million in a Series D round led by Planet First Partners, with participation from NVIDIA, AMD Ventures and Rigetti Computing, at a valuation of more than $1.2 billion. The round takes Riverlane's total private funding since 2016 to more than $250 million.",
+      "url": "https://quantumcomputingreport.com/riverlane-raises-140-million-series-d-at-over-1-2-billion-valuation-to-scale-real-time-quantum-error-correction/",
+      "source": "Quantum Computing Report",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Riverlane named QEC partner in several UK ProQure Phase 1 testbeds",
+      "excerpt": "Riverlane is the quantum error correction partner in several UK ProQure Phase 1 testbed contracts announced on 5 December 2026, including those led by Quantinuum, Oxford Quantum Circuits, Rigetti and Diraq. The UK government awarded more than £140 million across 11 companies in the programme's first phase.",
+      "url": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-05"
     }
   ]
 }

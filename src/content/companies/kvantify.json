@@ -63,6 +63,20 @@
       "url": "https://arxiv.org/abs/2610.40886",
       "title": "Clifford synthesis is NP-complete (arXiv:2610.40886) — S. F. Jørgensen, Kvantify",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/kvantify-launches-qrunch-2-with-adaptive-sqdrift-bayesian-qpe-and-multi-gpu-simulation-for-drug-discovery/",
+      "title": "Kvantify Launches Qrunch 2 with Adaptive SqDRIFT, Bayesian QPE, and Multi-GPU Simulation for Drug Discovery — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-01"
+    },
+    {
+      "type": "press-release",
+      "url": "https://thequantuminsider.com/2026/12/02/kvantify-launches-qrunch-2-nvidia-gpu-acceleration/",
+      "title": "Kvantify Launches Qrunch 2 to Advance Quantum-Enabled Applications for Drug Discovery — The Quantum Insider (press release)",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-02"
     }
   ],
   "news": [
@@ -100,6 +114,13 @@
       "url": "https://quantumcomputingreport.com/kvantify-research-proves-optimal-clifford-quantum-circuit-synthesis-is-np-complete/",
       "source": "Quantum Computing Report",
       "date": "2026-11-27"
+    },
+    {
+      "title": "Kvantify launches Qrunch 2 with GPU acceleration and a Servier collaboration",
+      "excerpt": "Kvantify launched Qrunch 2, a new version of its quantum chemistry software that adds GPU acceleration through NVIDIA's cuQuantum SDK. Kvantify and the French pharmaceutical group Servier will use Qrunch 2 to explore quantum methods for modelling the chemistry of drug metabolism. The company also reported a 180-qubit simulation of penicillin V on the Gefion supercomputer, scaled across up to 64 NVIDIA H100 GPUs.",
+      "url": "https://quantumcomputingreport.com/kvantify-launches-qrunch-2-with-adaptive-sqdrift-bayesian-qpe-and-multi-gpu-simulation-for-drug-discovery/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-01"
     }
   ]
 }

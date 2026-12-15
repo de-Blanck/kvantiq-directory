@@ -51,6 +51,27 @@
       "url": "https://thequantuminsider.com/2026/02/10/nu-quantum-opens-state-of-the-art-trapped-ion-qubit-networking-lab-in-cambridge-to-accelerate-distributed-quantum-computing/",
       "title": "Nu Quantum Opens State-of-the-Art Trapped-Ion Qubit Networking Lab in Cambridge",
       "dateAccessed": "2026-03-19"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane/",
+      "title": "Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
+    },
+    {
+      "type": "press-release",
+      "url": "https://www.quantinuum.com/press-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
+      "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing — Quantinuum",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
+    },
+    {
+      "type": "website",
+      "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+      "title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation — GOV.UK (DBIST)",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
     }
   ],
   "news": [
@@ -67,6 +88,13 @@
       "url": "https://www.hpcwire.com/off-the-wire/atom-computing-and-nu-quantum-partner-to-unlock-utility-scale-quantum-computing/",
       "source": "HPCwire",
       "date": "2026-06-17"
+    },
+    {
+      "title": "Nu Quantum to provide networking for Quantinuum's UK ProQure trapped-ion testbed",
+      "excerpt": "Nu Quantum is a partner in the trapped-ion development testbed Quantinuum was contracted to build under Phase 1 of the UK government's ProQure programme, alongside Riverlane. According to Quantum Computing Report, Nu Quantum will contribute its Entanglement Fabric networking technology to evaluate photonic interconnects for scaling across multiple processors.",
+      "url": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-05"
     }
   ]
 }

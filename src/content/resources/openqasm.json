@@ -15,7 +15,7 @@
   "free": true,
   "language": "QASM",
   "provider": "OpenQASM Contributors",
-  "lastUpdated": "2025",
+  "lastUpdated": "2026",
   "maturity": "mature",
   "communitySize": "~1,800 GitHub stars",
   "sources": [
@@ -41,5 +41,6 @@
       "url": "https://research.ibm.com/publications/openqasm-3-a-broader-and-deeper-quantum-assembly-language",
       "title": "OpenQASM 3: A Broader and Deeper Quantum Assembly Language"
     }
-  ]
+  ],
+  "news": []
 }
