@@ -65,6 +65,36 @@
       "url": "https://quantumcomputingreport.com/qutac-and-vdma-release-practical-guide-on-post-quantum-cryptography-for-industrial-systems/",
       "title": "QUTAC and VDMA Release Practical Guide on Post-Quantum Cryptography for Industrial Systems",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/",
+      "title": "Microsoft Accelerates Post-Quantum Cryptography Transition to End of 2027, Citing AI-Driven Cryptographic Threats",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+      "title": "CyberScoop: Microsoft accelerates post-quantum cryptography timeline to 2027, joins Linux Foundation alliance",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "press-release",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "title": "Microsoft Security Blog: Accelerating the transition to stronger cryptography",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/14/bt-quantum-safe-encryption-510km-uk-fibre-route/",
+      "title": "BT and Ciena Deploy Quantum-Safe Connection Between Manchester and Croydon",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://lightreading.com/security/bt-taps-ciena-for-quantum-safe-intercity-data-route",
+      "title": "Light Reading: BT taps Ciena for quantum-safe intercity data route",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -88,6 +118,20 @@
       "url": "https://quantumcomputingreport.com/qutac-and-vdma-release-practical-guide-on-post-quantum-cryptography-for-industrial-systems/",
       "source": "Quantum Computing Report",
       "date": "2026-11-27"
+    },
+    {
+      "title": "Microsoft Brings Forward Hybrid Post-Quantum Cryptography Target for Critical Products to End of 2027",
+      "excerpt": "Microsoft moved its target for transitioning critical products and services to hybrid classical/post-quantum cryptography from 2029 to the end of 2027, citing findings that AI may uncover new attacks on classical cryptography. It also joined the Linux Foundation's Post-Quantum Cryptography Alliance and said a detailed migration roadmap will follow in late January 2027.",
+      "url": "https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "BT and Ciena Trial Post-Quantum-Secured Link on 510 km Manchester–Croydon Fibre Route",
+      "excerpt": "BT and Ciena trialled what BT describes as the UK's first intercity quantum-safe connection, a 510 km fibre route between Manchester and Croydon. The link uses Ciena Waveserver Layer 1 encryption with keys established via the NIST-standardised ML-KEM (FIPS 203) algorithm, without quantum key distribution.",
+      "url": "https://thequantuminsider.com/2026/12/14/bt-quantum-safe-encryption-510km-uk-fibre-route/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-14"
     }
   ]
 }

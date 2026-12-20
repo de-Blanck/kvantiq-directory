@@ -63,6 +63,24 @@
       "url": "https://quantumcomputingreport.com/germany-advances-key-consortia-in-e640-million-717-2-million-usd-fault-tolerant-quantum-computing-competition/",
       "title": "Germany Advances Key Consortia in EUR 640 Million Fault-Tolerant Quantum Computing Competition - Quantum Computing Report",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/germany-launches-e9-08-million-9-7-million-usd-orqa-consortium-to-accelerate-quantum-communication-technology-transfer/",
+      "title": "Germany Launches €9.08 Million OrQa Consortium to Accelerate Quantum Communication Technology Transfer",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://www.forschung-it-sicherheit-kommunikationssysteme.de/projekte/orqa",
+      "title": "BMFTR project brief: OrQa",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://www.isi.fraunhofer.de/en/competence-center/neue-technologien/projekte/orqa.html",
+      "title": "Fraunhofer ISI: OrQa project profile",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -79,6 +97,13 @@
       "url": "https://www.deutschland.de/en/topic/knowledge/quantum-technology-research-promotion-of-young-scientists-quantum-future-science",
       "source": "Deutschland.de",
       "date": "2024-12-23"
+    },
+    {
+      "title": "BMFTR funds €9.1M OrQa umbrella project for German quantum communication transfer",
+      "excerpt": "The BMFTR is funding OrQa, an umbrella project for Germany's quantum communication ecosystem, with about €9.1 million under its 'Transfer and Network Integration of Quantum Communication' guideline (reference 16KIS2791). The project runs from October 2026 to December 2030 and is coordinated by PTB and Fraunhofer IOF, with 11 full partners. It succeeds the SQuaD umbrella project (2022–2025).",
+      "url": "https://quantumcomputingreport.com/germany-launches-e9-08-million-9-7-million-usd-orqa-consortium-to-accelerate-quantum-communication-technology-transfer/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-19"
     }
   ]
 }

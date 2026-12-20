@@ -39,6 +39,27 @@
       "type": "url",
       "url": "https://cordis.europa.eu/project/id/820405",
       "title": "QRANGE: Quantum Random Number Generators: cheaper, faster and more secure"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/16/sonicium-quantum-lab-technical-paper-quantum-randomness-service/",
+      "title": "Sonicium Publishes Technical Paper on Its Cloud Quantum Randomness Service",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.06168",
+      "title": "From Qubit Readout to DRBG Seed: A Per-Backend, Held-Out Entropy Account of a Cloud Quantum Randomness Service on Superconducting Hardware",
+      "dateAccessed": "2026-12-20"
+    }
+  ],
+  "news": [
+    {
+      "title": "Sonicium Publishes Entropy Assessment of Cloud Quantum Randomness Service Run on IBM Heron Processors",
+      "excerpt": "Dhaka-based Sonicium Quantum Lab released an arXiv preprint (2612.06168) documenting its Sonicium Entropy service, which seeds NIST SP 800-90A random bit generators from qubit readouts on cloud superconducting hardware. A pre-registered NIST SP 800-90B assessment measured 0.853 bits of min-entropy per sample on ibm_marrakesh and a median 0.839 across 135 channels on ibm_fez; each 384-bit seed is credited with at least 383.7 bits of min-entropy.",
+      "url": "https://thequantuminsider.com/2026/12/16/sonicium-quantum-lab-technical-paper-quantum-randomness-service/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-16"
     }
   ]
 }

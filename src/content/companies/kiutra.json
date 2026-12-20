@@ -54,6 +54,18 @@
       "type": "url",
       "url": "https://thequantuminsider.com/2025/10/02/kiutra-secures-e13-million-to-strengthen-quantum-supply-chains-with-helium-3-free-cooling/",
       "title": "Kiutra Secures €13 Million to Strengthen Quantum Supply Chains With Helium-3-free Cooling"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/17/kiutra-appoints-peter-kraemer-chief-commercial-officer/",
+      "title": "Kiutra Appoints Peter Kraemer as Chief Commercial Officer (The Quantum Insider)",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "press-release",
+      "url": "https://kiutra.com/news/kiutra-appoints-peter-kraemer-as-chief-commercial-officer",
+      "title": "kiutra appoints Peter Kraemer as Chief Commercial Officer (kiutra press release, 2026-12-16)",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -70,6 +82,13 @@
       "url": "https://thequantuminsider.com/2025/10/02/kiutra-secures-e13-million-to-strengthen-quantum-supply-chains-with-helium-3-free-cooling/",
       "source": "The Quantum Insider",
       "date": "2025-10-02"
+    },
+    {
+      "title": "kiutra appoints former attocube CEO Peter Kraemer as Chief Commercial Officer",
+      "excerpt": "Munich-based kiutra appointed Peter Kraemer, formerly CEO of attocube systems, as Chief Commercial Officer to lead global sales, marketing and partnerships. He will oversee commercialisation of the modular X-Type cooling platform, which is in beta testing with several quantum hardware providers, with first installations planned for 2027.",
+      "url": "https://thequantuminsider.com/2026/12/17/kiutra-appoints-peter-kraemer-chief-commercial-officer/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-17"
     }
   ]
 }

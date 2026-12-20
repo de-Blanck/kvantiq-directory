@@ -78,6 +78,24 @@
       "title": "Phasecraft Establishes U.S. Headquarters in Arlington, Virginia",
       "datePublished": "2026-09-21",
       "dateAccessed": "2026-11-22"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/07/phasecraft-algorithms-partner-six-proqure-companies/",
+      "title": "Phasecraft Selected as Algorithms Partner for Six ProQure Companies",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/phasecraft-contracted-as-quantum-algorithms-partner-across-six-hardware-teams-in-uk-proqure-phase-1/",
+      "title": "Phasecraft Contracted as Quantum Algorithms Partner Across Six Hardware Teams in UK ProQure Phase 1",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://itbrief.co.uk/story/phasecraft-wins-role-in-six-uk-quantum-computing-projects",
+      "title": "Phasecraft wins role in six UK quantum computing projects",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -94,6 +112,13 @@
       "url": "https://www.uktech.news/deep-tech/phasecraft-quantum-computing-20230816",
       "source": "UKTech News",
       "date": "2023-08-16"
+    },
+    {
+      "title": "Phasecraft named algorithms partner by six UK ProQure Phase 1 hardware teams",
+      "excerpt": "Phasecraft said it has been contracted as quantum algorithms partner by six of the 11 hardware primes in Phase 1 of the UK ProQure programme: Infleqtion, ORCA Computing, OQC, planqc, Quantum Motion and Rigetti. It will build hardware-adaptive algorithm demonstrators, resource estimates and fault-tolerant roadmaps across neutral-atom, photonic, superconducting and silicon-spin platforms.",
+      "url": "https://thequantuminsider.com/2026/12/07/phasecraft-algorithms-partner-six-proqure-companies/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-07"
     }
   ]
 }

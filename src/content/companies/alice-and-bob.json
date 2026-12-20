@@ -137,6 +137,42 @@
       "title": "Shor's algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days (IACR ePrint 2026/2665)",
       "datePublished": "2026-10-29",
       "dateAccessed": "2026-11-22"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/",
+      "title": "Alice & Bob Reduces Logical Qubit Requirements for RSA-2048 Factoring (The Quantum Insider)",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.28634",
+      "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots (arXiv:2612.28634)",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048/",
+      "title": "Alice & Bob's 'Shor Cuts' Paper Trims Logical Qubits, Toffoli Gates, and Shots for Factoring RSA-2048 (Quantum Computing Report)",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/14/cat-qubits-could-reduce-hardware-needs-for-quantum-chemistry-calculations-by-up-to-39-times/",
+      "title": "Cat Qubits Could Reduce Hardware Needs for Quantum Chemistry Calculations by Up to 39 Times (The Quantum Insider)",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2610.37840",
+      "title": "Ground-state energy estimation compiled on cat qubits: 6 808 qubits for FeMoco-54 in 23.6 hours (arXiv:2610.37840)",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/alice-bob-estimates-6808-physical-cat-qubits-can-compute-femoco-54-ground-state-energy-in-under-a-day/",
+      "title": "Alice & Bob Estimates 6,808 Physical Cat Qubits Can Compute FeMoco-54 Ground-State Energy in Under a Day (Quantum Computing Report)",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -258,6 +294,20 @@
       "url": "https://thequantuminsider.com/2026/08/12/alice-bob-partners-europe-first-doctoral-network-quantum-error-correction/",
       "source": "The Quantum Insider",
       "date": "2026-08-12"
+    },
+    {
+      "title": "Alice & Bob paper 'Shor Cuts' lowers logical-qubit and Toffoli counts for factoring RSA-2048",
+      "excerpt": "Researchers from Alice & Bob, with Antoine Joux (CISPA), posted 'Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots' (arXiv:2612.28634). The paper reports a time-efficient variant needing about 1,388 logical qubits and 690 million Toffoli gates per run, and a space-efficient variant needing about 1,200 logical qubits and 540 million Toffoli gates per run.",
+      "url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Alice & Bob estimates 6,808 physical cat qubits to compute the FeMoco-54 ground-state energy in about 23.6 hours",
+      "excerpt": "An Alice & Bob resource estimate (arXiv:2610.37840) finds that an LDPC-cat-code processor could compute the FeMoco-54 ground-state energy with 6,808 physical qubits in about 23.6 hours, and FeMoco-76 with 7,462 qubits in about 3.3 days. The authors report 15 to 39 times fewer physical qubits than surface-code baselines across the configurations studied.",
+      "url": "https://thequantuminsider.com/2026/12/14/cat-qubits-could-reduce-hardware-needs-for-quantum-chemistry-calculations-by-up-to-39-times/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-14"
     }
   ]
 }

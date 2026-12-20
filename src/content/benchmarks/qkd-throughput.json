@@ -52,6 +52,34 @@
       "type": "arxiv",
       "url": "https://arxiv.org/abs/2605.29513",
       "title": "Performance Analysis of Underwater Quantum Key Distribution Protocols: BB84, SARG04, and BBM92"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.15380",
+      "title": "Tight error tolerance thresholds for quantum key distribution",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.24964",
+      "title": "Tight Analytical Bounds for Decoy-State Quantum Key Distribution",
+      "dateAccessed": "2026-12-20"
+    }
+  ],
+  "news": [
+    {
+      "title": "Proof sets the BB84 error-tolerance threshold under two-way classical post-processing at exactly 20%",
+      "excerpt": "Shi, Ling, Gu, Du and Ma prove that, for equal error rates in the X and Z bases, BB84 can still yield a secret key up to an error rate of exactly 1/5 under general classical post-processing such as advantage distillation, a question open for more than 20 years. The same proof gives the six-state threshold as (5-√5)/10 ≈ 27.64%. These thresholds sit above the ~11% one-way limit quoted for standard BB84.",
+      "url": "https://arxiv.org/abs/2612.15380",
+      "source": "arXiv",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Tight analytical decoy-state bounds more than halve the minimum block size for BB84 satellite links",
+      "excerpt": "Mannalath, Zapatero, Sixto and Curty derive tight analytical bounds on the single-photon phase-error rate in decoy-state BB84. For typical satellite links, the bounds cut the minimum block size for positive key generation by more than half and raise the key rate more than 2.5-fold at a representative block size, at the same security level.",
+      "url": "https://arxiv.org/abs/2612.24964",
+      "source": "arXiv",
+      "date": "2026-12-15"
     }
   ]
 }
