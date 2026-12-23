@@ -14,7 +14,7 @@
   "website": "https://www.quandela.com",
   "featured": true,
   "headquarters": "Massy, France",
-  "funding": "EUR 50M+",
+  "funding": "EUR 180M+ (EUR 130M round Dec 2026; EUR 50M round 2023)",
   "accessModel": "Cloud API + on-premise hardware sales",
   "products": [
     {
@@ -112,6 +112,27 @@
       "url": "https://thequantuminsider.com/2026/11/19/quandela-hermes-epitek-mou-photonic-quantum-technology/",
       "title": "Quandela and Hermes-Epitek Join Forces to Advance Photonic Quantum Technologies - The Quantum Insider",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://tech.eu/2026/12/01/french-quantum-computing-company-quandela-raises-eur130m/",
+      "title": "French quantum computing scaleup Quandela raises €130M — Tech.eu",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-01"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/quandela-raises-e130-million-141-1-million-usd-to-scale-modular-spin-photon-architecture-toward-fault-tolerant-quantum-computing/",
+      "title": "Quandela Raises €130 Million ($141.1 Million USD) to Scale Modular Spin-Photon Architecture Toward Fault-Tolerant Quantum Computing — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-01"
+    },
+    {
+      "type": "press-release",
+      "url": "https://www.quandela.com/about-us/newsroom/quandela-raises-130m-fault-tolerant-quantum-computing/",
+      "title": "Quandela raises €130m to accelerate its roadmap to fault-tolerant quantum computing — Quandela",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-01"
     }
   ],
   "news": [
@@ -170,6 +191,13 @@
       "url": "https://thequantuminsider.com/2026/06/16/darpa-selects-quandela-for-stage-a-of-the-quantum-benchmarking-initiative/",
       "source": "The Quantum Insider",
       "date": "2026-06-16"
+    },
+    {
+      "title": "Quandela raises €130M to pursue fault-tolerant photonic quantum computing",
+      "excerpt": "Quandela raised €130 million from new investors including ALC Capital, Firgun Ventures, Equans, Habert Dassault Finance, King William Street and 574 Invest, alongside existing backers Bpifrance, the EIC Fund, Crédit Mutuel Innovation and Omnes Capital. The company said the funds will support its fault-tolerance roadmap, expanded manufacturing (including a wafer cleanroom in Munich) and international deployments. The valuation was not disclosed.",
+      "url": "https://tech.eu/2026/12/01/french-quantum-computing-company-quandela-raises-eur130m/",
+      "source": "Tech.eu",
+      "date": "2026-12-01"
     }
   ]
 }
