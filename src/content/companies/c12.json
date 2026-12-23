@@ -44,6 +44,18 @@
       "type": "url",
       "url": "https://www.datacenterdynamics.com/en/news/french-startup-c12-quantum-electronics-raises-194m-in-pre-series-a-funding-round/",
       "title": "French startup C12 Quantum Electronics raises $19.4m in pre-Series A funding round"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/c12-and-isentroniq-launch-e3-7-million-4-01-million-usd-spinscale-project-to-cut-cryogenic-wiring-heat-load-100x/",
+      "title": "C12 and Isentroniq Launch €3.7 Million ($4.01 Million USD) SPINSCALE Project to Cut Cryogenic Wiring Heat Load 100x",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "press-release",
+      "url": "https://www.c12qe.com/news/une-voie-differente-vers-le-calcul-quantique-a-grande-echelle",
+      "title": "Une voie différente vers le calcul quantique à grande échelle (C12 blog)",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -53,6 +65,20 @@
       "url": "https://www.c12qe.com",
       "source": "c12qe.com",
       "date": "2026-04-17"
+    },
+    {
+      "title": "C12 and Isentroniq launch €3.7 million SPINSCALE cryogenic interconnect project",
+      "excerpt": "C12 and Isentroniq started SPINSCALE, a three-year project (October 2026 to September 2029) with a €3.7 million budget, including €1.99 million from Région Île-de-France, to reduce cryogenic wiring heat load. C12 will benchmark the interconnects on its 16-qubit Aïdos carbon-nanotube spin processor and scale to a ~30-qubit demonstrator.",
+      "url": "https://quantumcomputingreport.com/c12-and-isentroniq-launch-e3-7-million-4-01-million-usd-spinscale-project-to-cut-cryogenic-wiring-heat-load-100x/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "C12 states it will continue development outside the PROQCIMA programme",
+      "excerpt": "In a blog post, C12 said it is continuing development outside France's PROQCIMA programme because its roadmap does not match the programme's deadlines. It reported coupling four carbon-nanotube devices to a shared resonator on one chip and a simulated two-qubit gate fidelity of 87%.",
+      "url": "https://www.c12qe.com/news/une-voie-differente-vers-le-calcul-quantique-a-grande-echelle",
+      "source": "c12qe.com",
+      "date": "2026-12-10"
     }
   ]
 }

@@ -63,6 +63,23 @@
       "url": "https://www.hpcwire.com/off-the-wire/ionq-and-partners-report-ai-method-for-scaling-hybrid-quantum-optimization/",
       "title": "IonQ and Partners Report AI Method for Scaling Hybrid Quantum Optimization",
       "dateAccessed": "2026-09-20"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.06404",
+      "title": "Classical Local Algorithms Beat QAOA on the Ring of Disagrees (arXiv:2612.06404)",
+      "authors": "V. Vijendran, D. E. Koh, S. M. Assad",
+      "datePublished": "2026-12-03",
+      "dateAccessed": "2026-12-13"
+    }
+  ],
+  "news": [
+    {
+      "title": "Classical Local Algorithms Beat QAOA on the Ring of Disagrees",
+      "excerpt": "Vijendran, Koh and Assad study MaxCut on cycles (2-regular graphs), where level-p QAOA achieves an expected cut fraction of (2p+1)/(2p+2). They construct explicit classical local rules that exceed this value at every radius, e.g. 97/128 versus 3/4 at radius one, and by Θ(p^-2) for p≥2.",
+      "url": "https://arxiv.org/abs/2612.06404",
+      "source": "arXiv",
+      "date": "2026-12-03"
     }
   ]
 }

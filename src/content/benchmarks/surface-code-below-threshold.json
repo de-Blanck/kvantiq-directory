@@ -100,6 +100,14 @@
       "url": "https://quantumcomputingreport.com/usc-and-quantum-elements-demonstrate-surface-code-scaling-on-ibm-heavy-hex-processors/",
       "title": "USC and Quantum Elements Demonstrate Surface Code Scaling on IBM Heavy-Hex Processors",
       "dateAccessed": "2026-09-20"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.09243",
+      "title": "Quantum chip seismology: Locating and classifying correlated errors from error-correction syndromes (arXiv:2612.09243)",
+      "authors": "Saroj Baral, Manoj Khatri",
+      "datePublished": "2026-12-05",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -116,6 +124,13 @@
       "url": "https://arxiv.org/abs/2607.25941",
       "source": "arXiv",
       "date": "2026-07-30"
+    },
+    {
+      "title": "Quantum chip seismology: Locating and classifying correlated errors from error-correction syndromes",
+      "excerpt": "Baral and Khatri analyse Google's public Willow error-correction data and report that extended error bursts are about 210 times rarer per cycle in the Willow distance-29 repetition code than in Google's 2022 codes. In that code the syndromes isolate correlated events occurring about once per hour, the population implicated in its error floor.",
+      "url": "https://arxiv.org/abs/2612.09243",
+      "source": "arXiv",
+      "date": "2026-12-05"
     }
   ]
 }

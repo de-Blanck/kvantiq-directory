@@ -40,6 +40,21 @@
       "type": "doi",
       "url": "https://quantum-journal.org/papers/q-2022-01-24-629/",
       "title": "Pulser: An open-source package for the design of pulse sequences in programmable neutral-atom arrays"
+    },
+    {
+      "type": "url",
+      "url": "https://github.com/pasqal-io/Pulser/releases/tag/v1.10.2",
+      "title": "Release Pulser v1.10.2 · pasqal-io/Pulser",
+      "dateAccessed": "2026-12-13"
+    }
+  ],
+  "news": [
+    {
+      "title": "Pulser 1.10.2 released",
+      "excerpt": "Pasqal published Pulser v1.10.2, a bug-fix release of its open-source neutral-atom SDK. Fixes include with_new_device() for sequences using an SLM mask, Waveform.modulated_samples accounting for EOM buffers and rise time, rejection of repeated labels in Register.from_coordinates, and JSON serialisation support for NumPy scalars.",
+      "url": "https://github.com/pasqal-io/Pulser/releases/tag/v1.10.2",
+      "source": "GitHub",
+      "date": "2026-12-09"
     }
   ]
 }

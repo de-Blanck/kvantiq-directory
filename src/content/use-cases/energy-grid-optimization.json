@@ -45,6 +45,22 @@
       "authors": "Dalyac, Henriet, Jeandel, Lechner et al.",
       "datePublished": "2021-05-17",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/epb-secures-4-2-million-nist-grant-to-expand-quantum-computing-fellowship-and-grid-optimization-program/",
+      "title": "EPB Secures $4.2 Million NIST Grant to Expand Quantum Computing Fellowship and Grid Optimization Program - Quantum Computing Report",
+      "datePublished": "2026-12-07",
+      "dateAccessed": "2026-12-13"
+    }
+  ],
+  "news": [
+    {
+      "title": "EPB Secures $4.2 Million NIST Grant for Quantum Fellowship Targeting Grid Optimisation",
+      "excerpt": "Chattanooga utility EPB received a $4.2 million NIST grant to fund a second cohort of its Quantum Computing Fellowship, in which fellows will develop hybrid quantum-classical algorithms for its automated electric grid, targeting transmission losses, power routing, load forecasting and outage reduction. No results have been reported yet.",
+      "url": "https://quantumcomputingreport.com/epb-secures-4-2-million-nist-grant-to-expand-quantum-computing-fellowship-and-grid-optimization-program/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-07"
     }
   ]
 }
