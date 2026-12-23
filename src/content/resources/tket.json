@@ -15,7 +15,7 @@
   "free": true,
   "language": "Python",
   "provider": "Quantinuum",
-  "lastUpdated": "2026",
+  "lastUpdated": "2026-12-16",
   "maturity": "mature",
   "communitySize": "~500 GitHub stars",
   "sources": [
@@ -35,6 +35,27 @@
       "type": "website",
       "url": "https://www.quantinuum.com/blog/just-the-tket-quantum-software-tool-now-open-source",
       "title": "Just the TKET: Quantum software tool now open source"
+    },
+    {
+      "type": "url",
+      "url": "https://github.com/CQCL/tket/releases/tag/v2.18.6",
+      "title": "tket v2.18.6 release notes",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://pypi.org/project/pytket/2.18.6/",
+      "title": "pytket 2.18.6 on PyPI",
+      "dateAccessed": "2026-12-20"
+    }
+  ],
+  "news": [
+    {
+      "title": "pytket 2.18.6 released with compiler-pass and QASM parser fixes",
+      "excerpt": "TKET/pytket 2.18.6 was released on 16 December 2026, the first release since 2.18.5 in October. It is a bug-fix release that corrects qubit mapping in CliffordPushThroughMeasures(), stops DelayMeasures() before gates that depend on a measurement result, fixes register broadcasting and parameterised gate matching in the QASM parser, and adds deserialization of Clifford compiler passes.",
+      "url": "https://github.com/CQCL/tket/releases/tag/v2.18.6",
+      "source": "GitHub (Quantinuum/tket)",
+      "date": "2026-12-16"
     }
   ]
 }

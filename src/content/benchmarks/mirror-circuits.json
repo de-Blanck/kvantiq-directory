@@ -53,6 +53,21 @@
       "type": "doi",
       "url": "https://www.osti.gov/biblio/1891657",
       "title": "Scalable Randomized Benchmarking of Quantum Computers Using Mirror Circuits"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.29350",
+      "title": "Certified mirror randomized benchmarking without assuming exponential decay",
+      "dateAccessed": "2026-12-20"
+    }
+  ],
+  "news": [
+    {
+      "title": "Certified confidence intervals for mirror randomized benchmarking without the exponential-decay assumption",
+      "excerpt": "The preprint derives confidence intervals for mirror-RB process polarization, the quantity behind layer fidelity and error-per-layered-gate metrics, that stay valid for a finite number of circuits and under device drift, without assuming exponential decay. Runs on Rigetti and IBM processors rejected exponential decay in every case.",
+      "url": "https://arxiv.org/abs/2612.29350",
+      "source": "arXiv",
+      "date": "2026-12-17"
     }
   ]
 }

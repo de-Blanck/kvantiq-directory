@@ -15,7 +15,7 @@
   "free": true,
   "language": "Python",
   "provider": "Google",
-  "lastUpdated": "2026",
+  "lastUpdated": "2026-12-15",
   "maturity": "mature",
   "communitySize": "~4,200 GitHub stars",
   "sources": [
@@ -40,6 +40,18 @@
       "type": "arxiv",
       "url": "https://arxiv.org/abs/2111.02396",
       "title": "Simulations of Quantum Circuits with Approximate Noise using qsim and Cirq"
+    },
+    {
+      "type": "url",
+      "url": "https://github.com/quantumlib/Cirq/releases/tag/v1.8.0",
+      "title": "Cirq v1.8.0 release notes",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://pypi.org/project/cirq-core/1.8.0/",
+      "title": "cirq-core 1.8.0 on PyPI",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -56,6 +68,13 @@
       "url": "https://github.com/quantumlib/Cirq/releases/tag/v1.7.0",
       "source": "Cirq GitHub Releases",
       "date": "2026-06-29"
+    },
+    {
+      "title": "Cirq 1.8.0 released, dropping Python 3.11 and adding Willow105 device definition",
+      "excerpt": "Cirq 1.8.0 was published to PyPI on 15 December 2026 and requires Python 3.12 or later, dropping support for Python 3.11 and NumPy 2.2. The release adds the Willow105 device to the built-in Google device definitions, an optional cirq[contrib] install extra and experimental Cirq-2.0 prototypes for dynamic circuits, and deprecates the cirq-web subproject and Engine.run.",
+      "url": "https://github.com/quantumlib/Cirq/releases/tag/v1.8.0",
+      "source": "GitHub (quantumlib/Cirq)",
+      "date": "2026-12-16"
     }
   ]
 }

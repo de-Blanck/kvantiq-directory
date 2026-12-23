@@ -52,6 +52,34 @@
       "type": "arxiv",
       "url": "https://arxiv.org/abs/1410.2338",
       "title": "Quantifying the quantum gate fidelity of single-atom spin qubits in silicon by randomized benchmarking"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.29350",
+      "title": "Certified mirror randomized benchmarking without assuming exponential decay",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.26147",
+      "title": "Experimental Demonstration of Control-Assisted Interleaved Randomized Benchmarking in a Superconducting Circuit",
+      "dateAccessed": "2026-12-20"
+    }
+  ],
+  "news": [
+    {
+      "title": "Certified confidence intervals for mirror randomized benchmarking without the exponential-decay assumption",
+      "excerpt": "The preprint uses a testing-by-betting statistical method to derive confidence intervals for mirror-RB process polarization that hold for a finite number of circuits without assuming exponential decay with depth. Runs on Rigetti and IBM superconducting processors rejected the exponential-decay hypothesis in every case.",
+      "url": "https://arxiv.org/abs/2612.29350",
+      "source": "arXiv",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Control-assisted interleaved randomized benchmarking demonstrated on a superconducting circuit",
+      "excerpt": "Researchers propose an interleaved RB variant that can characterize non-Clifford gates, which standard interleaved RB cannot reliably handle. They demonstrate it on non-Clifford single-qubit gates and a two-qubit CZ gate, where the result agreed with the conventional protocol, and extend it to single-qutrit gates.",
+      "url": "https://arxiv.org/abs/2612.26147",
+      "source": "arXiv",
+      "date": "2026-12-16"
     }
   ]
 }

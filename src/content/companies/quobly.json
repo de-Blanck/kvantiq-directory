@@ -86,6 +86,18 @@
       "url": "https://quantumcomputingreport.com/quobly-and-cea-leti-strengthen-collaboration-via-fames-pilot-line-to-scale-300-mm-silicon-spin-qubit-platform/",
       "title": "Quobly and CEA-Leti Strengthen Collaboration via FAMES Pilot Line to Scale 300 mm Silicon Spin-Qubit Platform - Quantum Computing Report",
       "dateAccessed": "2026-10-04"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/",
+      "title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors — The Quantum Insider",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumzeitgeist.com/stmicroelectronics-silicon-quantum-processors-quobly-details/",
+      "title": "Quobly details a full CMOS platform for silicon quantum processors — Quantum Zeitgeist",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -116,6 +128,13 @@
       "url": "https://www.hpcwire.com/off-the-wire/sealsq-and-quobly-sign-5m-deal-to-secure-silicon-quantum-computing-platforms/",
       "source": "HPCwire",
       "date": "2026-07-10"
+    },
+    {
+      "title": "Quobly and STMicroelectronics present 28nm FD-SOI qubit/CMOS co-integration paper at IEDM 2026",
+      "excerpt": "Quobly and STMicroelectronics, with CEA-Leti and CROMA, presented an invited IEDM 2026 paper, '28FDSOI-Based Qubit/Logic Architecture for Quantum Chip Compatible with 300mm-Fab'. It describes three process adaptations to ST's 28nm FD-SOI flow that let quantum dots be built alongside CMOS logic on 300mm wafers, plus a cryogenic design kit used to design a QPU circuit with multiplexed qubit control.",
+      "url": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-18"
     }
   ]
 }

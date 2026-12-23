@@ -57,6 +57,24 @@
       "url": "https://quantumcomputingreport.com/university-of-amsterdam-awards-e800000-across-four-quantum-simulation-projects-for-chemistry-and-materials-design/",
       "title": "University of Amsterdam Awards €800,000 Across Four Quantum Simulation Projects for Chemistry and Materials Design - Quantum Computing Report",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/14/cat-qubits-could-reduce-hardware-needs-for-quantum-chemistry-calculations-by-up-to-39-times/",
+      "title": "Cat Qubits Could Reduce Hardware Needs for Quantum Chemistry Calculations by Up to 39 Times",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2610.37840",
+      "title": "Ground-state energy estimation compiled on cat qubits: 6 808 qubits for FeMoco-54 in 23.6 hours",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/alice-bob-estimates-6808-physical-cat-qubits-can-compute-femoco-54-ground-state-energy-in-under-a-day/",
+      "title": "Alice & Bob Estimates 6,808 Physical Cat Qubits Can Compute FeMoco-54 Ground-State Energy in Under a Day",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -66,6 +84,13 @@
       "url": "https://pme.uchicago.edu/news/researchers-use-quantum-computers-simulate-quantum-materials",
       "source": "UChicago Pritzker School of Molecular Engineering",
       "date": "2022-05-26"
+    },
+    {
+      "title": "Alice & Bob Estimates 6,808 Cat Qubits Could Compute FeMoco-54 Ground-State Energy in 23.6 Hours",
+      "excerpt": "A full-stack compilation study by Alice & Bob with Université Paris-Saclay and the University of Edinburgh estimates that an LDPC-cat-qubit processor could compute the ground-state energy of the nitrogenase cofactor FeMoco-54 with 6,808 physical qubits in about 23.6 hours, and FeMoco-76 with 7,462 qubits in about 3.3 days. The authors report 15–39x fewer physical qubits than surface-code estimates at comparable runtime.",
+      "url": "https://thequantuminsider.com/2026/12/14/cat-qubits-could-reduce-hardware-needs-for-quantum-chemistry-calculations-by-up-to-39-times/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-14"
     }
   ]
 }

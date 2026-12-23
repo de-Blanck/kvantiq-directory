@@ -60,6 +60,18 @@
       "type": "url",
       "url": "https://ggba.swiss/en/ionq-acquires-id-quantique-to-advance-global-quantum-networking/",
       "title": "IonQ acquires ID Quantique to advance global quantum networking"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/swiss-quantum-initiative-commits-chf-30-million-34-57-million-usd-across-four-national-trl-enhancing-quantum-platforms/",
+      "title": "Swiss Quantum Initiative Commits CHF 30 Million Across Four National TRL-Enhancing Quantum Platforms (Quantum Computing Report)",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantum.scnat.ch/en/uuid/i/db040d27-531f-5986-b88f-3b3dd64daca3-Four_national_platforms_to_advance_quantum_technologies_towards_application_in_Switzerland",
+      "title": "Four national platforms to advance quantum technologies towards application in Switzerland (Swiss Quantum Initiative / SCNAT, 14.12.2026)",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -83,6 +95,13 @@
       "url": "https://ggba.swiss/en/ionq-acquires-id-quantique-to-advance-global-quantum-networking/",
       "source": "Greater Geneva Bern Area",
       "date": "2025-03-04"
+    },
+    {
+      "title": "ID Quantique is an industry partner in Swiss Quantum Initiative's AQuaNeT quantum-network platform",
+      "excerpt": "The Swiss Quantum Initiative selected four national platforms with a combined project volume of CHF 30 million, running to the end of 2029. ID Quantique is an industry partner in AQuaNeT (Advancing Quantum Network Technologies), led by the University of Geneva with EPFL, ETH Zurich and METAS. AQuaNeT will package entangled-photon sources and single-photon detectors into rack-mounted systems.",
+      "url": "https://quantumcomputingreport.com/swiss-quantum-initiative-commits-chf-30-million-34-57-million-usd-across-four-national-trl-enhancing-quantum-platforms/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-18"
     }
   ]
 }

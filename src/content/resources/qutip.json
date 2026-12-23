@@ -15,7 +15,7 @@
   "free": true,
   "language": "Python",
   "provider": "QuTiP Community",
-  "lastUpdated": "2026-08-04",
+  "lastUpdated": "2026-12-14",
   "maturity": "mature",
   "communitySize": "~1,700 GitHub stars",
   "sources": [
@@ -40,6 +40,18 @@
       "type": "arxiv",
       "url": "https://arxiv.org/abs/1110.0573",
       "title": "QuTiP: An open-source Python framework for the dynamics of open quantum systems"
+    },
+    {
+      "type": "url",
+      "url": "https://github.com/qutip/qutip/releases/tag/v5.4.0",
+      "title": "QuTiP v5.4.0 release notes",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://pypi.org/project/qutip/5.4.0/",
+      "title": "qutip 5.4.0 on PyPI",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -56,6 +68,13 @@
       "url": "https://qutip.org",
       "source": "qutip.org",
       "date": "2026-05-22"
+    },
+    {
+      "title": "QuTiP 5.4.0 released with Universal Lindblad master equation solver",
+      "excerpt": "QuTiP 5.4.0 was released on 14 December 2026. It adds a Universal Lindblad master equation solver, moves the Dysolve solver for fast-driven systems out of experimental status, and adds Python 3.15 support while raising the minimum to Python 3.12, SciPy 1.13 and NumPy 1.23.2.",
+      "url": "https://github.com/qutip/qutip/releases/tag/v5.4.0",
+      "source": "GitHub (qutip/qutip)",
+      "date": "2026-12-14"
     }
   ]
 }
