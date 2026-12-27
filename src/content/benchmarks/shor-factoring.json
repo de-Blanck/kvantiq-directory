@@ -49,6 +49,22 @@
       "url": "https://arxiv.org/abs/1507.08852",
       "title": "Realization of a scalable Shor algorithm (Monz et al., Science 2016) — factoring 15 on an ion-trap processor",
       "dateAccessed": "2026-09-03"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.22263",
+      "title": "Hybrid qudit-qubit implementation of Shor's algorithm (arXiv, 2026-12-14)",
+      "datePublished": "2026-12-14",
+      "dateAccessed": "2026-12-27"
+    }
+  ],
+  "news": [
+    {
+      "title": "Hybrid qudit-qubit Shor implementation shrinks the control register and inverse-QFT gate count in simulation",
+      "excerpt": "Lichtenstein, Goswami and Schmelcher simulate Shor's algorithm with qudits in the control register and qubits in the target register. Across the instances studied the hybrid scheme gave comparable order-finding probabilities with a smaller control register, and in one instance needed one ninth as many controlled-phase gates in the inverse QFT as the qubit-only version; coherent logical gate errors were also analysed.",
+      "url": "https://arxiv.org/abs/2612.22263",
+      "source": "arXiv",
+      "date": "2026-12-14"
     }
   ]
 }

@@ -88,6 +88,20 @@
       "title": "Extending the Handover-Iterative VQE to Challenging Strongly Correlated Systems: N2 and Fe-S Cluster",
       "datePublished": "2026-01-11",
       "dateAccessed": "2026-11-22"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.37018",
+      "title": "A Minimal Closed-Loop SQD Workflow for Electronic Structure on HPC-QC System (arXiv, 2026-12-22)",
+      "datePublished": "2026-12-22",
+      "dateAccessed": "2026-12-27"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.38221",
+      "title": "PS-SCI: Product-Space Selected Configuration Interaction as the Classical Reference for Sample-based Quantum Diagonalization (arXiv, 2026-12-23)",
+      "datePublished": "2026-12-23",
+      "dateAccessed": "2026-12-27"
     }
   ],
   "news": [
@@ -97,6 +111,20 @@
       "url": "https://arxiv.org/abs/2405.05068",
       "source": "arXiv",
       "date": "2025-07-13"
+    },
+    {
+      "title": "Minimal closed-loop SQD workflow runs on IBM Heron r2 coupled to the CESGA Qmio supercomputer",
+      "excerpt": "A minimal closed-loop sample-based quantum diagonalization workflow was run end to end on the chromium dimer (CAS(12e,12o), 24 qubits) using IBM's Heron r2 QPU ibm_marrakesh via the cloud and MPI+OpenMP Davidson diagonalization on CESGA's Qmio. Energies came within 2.85 ± 0.60 mHa of the exact CASCI reference, 1.6x closer than CCSD(T); classical diagonalization took 71-91% of wall time and QPU queuing drove most run-to-run variability.",
+      "url": "https://arxiv.org/abs/2612.37018",
+      "source": "arXiv",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Classical PS-SCI method undercuts SQD energies for N2, [2Fe-2S] and [4Fe-4S] at equal subspace size",
+      "excerpt": "Product-space selected configuration interaction (PS-SCI), a deterministic classical method, builds the same product-structured subspaces that SQD samples. For [4Fe-4S] it lies 0.22 Eh below SQD at dimension 1.6x10^7, for [2Fe-2S] it reaches 4.4 mEh of DMRG, and for N2 it comes within 0.32 mEh of DMRG, giving a fixed-dimension test of whether quantum samples add value.",
+      "url": "https://arxiv.org/abs/2612.38221",
+      "source": "arXiv",
+      "date": "2026-12-23"
     }
   ]
 }

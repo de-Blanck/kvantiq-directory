@@ -16,7 +16,7 @@
   "free": true,
   "language": "Python/C++",
   "provider": "Technical University of Munich",
-  "lastUpdated": "2026",
+  "lastUpdated": "2026-12-24",
   "maturity": "stable",
   "communitySize": "~500 GitHub stars",
   "sources": [
@@ -41,6 +41,13 @@
       "type": "arxiv",
       "url": "https://arxiv.org/abs/2405.17543",
       "title": "The MQT Handbook: A Summary of Design Automation Tools and Benchmarks for Quantum Computing"
+    },
+    {
+      "type": "url",
+      "url": "https://github.com/munich-quantum-toolkit/core/releases/tag/v4.3.0",
+      "title": "MQT Core v4.3.0 release (GitHub, 2026-12-22)",
+      "datePublished": "2026-12-22",
+      "dateAccessed": "2026-12-27"
     }
   ],
   "news": [
@@ -71,6 +78,13 @@
       "url": "https://pypi.org/org/munich-quantum-toolkit/",
       "source": "PyPI — Munich Quantum Toolkit",
       "date": "2026-07-09"
+    },
+    {
+      "title": "MQT Core 4.3.0 released with MLIR program verification and QDMI device sampling",
+      "excerpt": "The Munich Quantum Toolkit released MQT Core 4.3.0 on 22 December 2026. It adds cross-format program verification via mqt.core.mlir.verify (including an exact ZX checker), OpenQASM 3 subroutines, QIR import from LLVM assembly or bitcode, and sampling on QDMI devices; CMake 3.29+ is now required.",
+      "url": "https://pypi.org/project/mqt.core/4.3.0/",
+      "source": "PyPI",
+      "date": "2026-12-22"
     }
   ]
 }

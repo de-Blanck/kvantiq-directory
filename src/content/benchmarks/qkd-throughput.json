@@ -52,6 +52,22 @@
       "type": "arxiv",
       "url": "https://arxiv.org/abs/2605.29513",
       "title": "Performance Analysis of Underwater Quantum Key Distribution Protocols: BB84, SARG04, and BBM92"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.35733",
+      "title": "Dual-band gigahertz-clocked quantum key distribution with quantum-dot single-photon sources (arXiv, 2026-12-21)",
+      "datePublished": "2026-12-21",
+      "dateAccessed": "2026-12-27"
+    }
+  ],
+  "news": [
+    {
+      "title": "Quantum-dot single-photon BB84 QKD demonstrated at gigahertz clock rates in two wavelength bands",
+      "excerpt": "Kaymazlar, Heindel and co-authors implemented polarization-encoded BB84 with quantum-dot single-photon sources clocked at 1.28 GHz (935 nm) and 2.5 GHz (1557 nm, telecom C-band). Finite-key secure key rates were 16 kbit/s and 51.9 kbit/s respectively (asymptotic 31.1 and 102.9 kbit/s), and the C-band system tolerated 31.9 dB of channel loss, about 160 km of standard fibre.",
+      "url": "https://arxiv.org/abs/2612.35733",
+      "source": "arXiv",
+      "date": "2026-12-21"
     }
   ]
 }

@@ -142,6 +142,20 @@
       "url": "https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing/",
       "title": "Pasqal Leads European Defence Fund Project on Fault-Tolerant Quantum Computing",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/pasqal-and-fpt-corporation-sign-seven-year-agreement-to-deploy-140-qubit-orion-gamma-system-in-vietnam/",
+      "title": "Pasqal and FPT Corporation Sign Seven-Year Agreement to Deploy 140-Qubit Orion Gamma System in Vietnam (Quantum Computing Report, 2026-12-21)",
+      "datePublished": "2026-12-21",
+      "dateAccessed": "2026-12-27"
+    },
+    {
+      "type": "press-release",
+      "url": "https://www.pasqal.com/newsroom/pasqal-and-fpt-to-deploy-vietnams-first-100-qubit-quantum-computer-and-advance-the-quantum-computing-ecosystem-across-asia/",
+      "title": "Pasqal and FPT to deploy Vietnam's first 100+ qubit quantum computer (Pasqal, 2026-12-21)",
+      "datePublished": "2026-12-21",
+      "dateAccessed": "2026-12-27"
     }
   ],
   "news": [
@@ -312,6 +326,13 @@
       "url": "https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing/",
       "source": "The Quantum Insider",
       "date": "2026-11-24"
+    },
+    {
+      "title": "Pasqal and FPT sign seven-year agreement to deploy a 140-qubit Orion Gamma system in Vietnam",
+      "excerpt": "Pasqal and FPT Corporation signed a seven-year agreement for FPT to acquire a 140-qubit Orion Gamma neutral-atom QPU, to be installed at FPT AI Factory in Vietnam and integrated with its GPU infrastructure, with operation expected in 2027. FPT will also distribute quantum computing as a service across Asia; it is Pasqal's first commercial system sale in Asia. Financial terms were not disclosed.",
+      "url": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-21"
     }
   ]
 }

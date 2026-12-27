@@ -44,6 +44,13 @@
       "type": "doi",
       "url": "https://link.springer.com/article/10.1007/s42979-020-00437-z",
       "title": "Efficient Encoding of the Weighted MAX k-CUT on a Quantum Computer Using QAOA"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.28270",
+      "title": "Krylov-based Quantum Sampling for Combinatorial Optimization (arXiv, 2026-12-17)",
+      "datePublished": "2026-12-17",
+      "dateAccessed": "2026-12-27"
     }
   ],
   "news": [
@@ -53,6 +60,13 @@
       "url": "https://arxiv.org/abs/2505.24191",
       "source": "arXiv",
       "date": "2025-05-30"
+    },
+    {
+      "title": "Non-variational Krylov quantum sampling outperforms QAOA baselines on weighted MaxCut using IBM processors up to 154 qubits",
+      "excerpt": "Im and Park introduce Iterative Krylov-based Quantum Sampling (IKQS), which avoids variational parameter training by sampling Krylov states generated with a problem-informed non-diagonal Hamiltonian. Experiments on weighted MaxCut, MIS and Max-2-SAT on IBM quantum processors with up to 154 qubits found IKQS ahead of the evaluated QAOA baselines in most settings.",
+      "url": "https://arxiv.org/abs/2612.28270",
+      "source": "arXiv",
+      "date": "2026-12-17"
     }
   ]
 }

@@ -52,6 +52,20 @@
       "url": "https://thequantuminsider.com/2026/07/30/ibm-qedma-error-mitigated-quantum-simulation-classical-benchmarks/",
       "title": "IBM and Qedma Demonstrate Quantum Advantage for Floquet Ising Simulation - The Quantum Insider",
       "dateAccessed": "2026-08-02"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.39638",
+      "title": "When convergence tests mislead: Truncated simulations of the 127-qubit kicked-Ising circuit graded against exact values through ten steps (arXiv, 2026-12-23)",
+      "datePublished": "2026-12-23",
+      "dateAccessed": "2026-12-27"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumzeitgeist.com/northwestern-university-qubits-simulations-127-qubits/",
+      "title": "Simulations of a famous 127-qubit circuit can agree and still be wrong (Quantum Zeitgeist, 2026-12-24)",
+      "datePublished": "2026-12-24",
+      "dateAccessed": "2026-12-27"
     }
   ],
   "news": [
@@ -61,6 +75,13 @@
       "url": "https://www.hpcwire.com/off-the-wire/qedma-and-ibm-report-error-mitigation-software-extends-quantum-computing-beyond-classical-simulation/",
       "source": "HPCwire",
       "date": "2026-07-30"
+    },
+    {
+      "title": "Exact values show converged truncated simulations of IBM's 127-qubit kicked-Ising circuit can still be wrong",
+      "excerpt": "A Northwestern University study graded truncated Pauli-propagation simulations of the 127-qubit kicked-Ising circuit against numerically exact <Z62> values through ten steps. Three successive runs agreed within 0.02 at every interior angle yet were inaccurate at five of six depths; cross-checking against a belief-propagation tensor network flagged bad estimates but also rejected some accurate ones. Reference grids and code were released.",
+      "url": "https://arxiv.org/abs/2612.39638",
+      "source": "arXiv",
+      "date": "2026-12-23"
     }
   ]
 }

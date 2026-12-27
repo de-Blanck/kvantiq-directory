@@ -44,6 +44,27 @@
       "type": "url",
       "url": "https://www.datacenterdynamics.com/en/news/french-startup-c12-quantum-electronics-raises-194m-in-pre-series-a-funding-round/",
       "title": "French startup C12 Quantum Electronics raises $19.4m in pre-Series A funding round"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/14/c12-three-advances-carbon-nanotube-quantum-computing/",
+      "title": "C12 Reports Three Advances in Carbon Nanotube Quantum Computing (The Quantum Insider, 2026-12-14)",
+      "datePublished": "2026-12-14",
+      "dateAccessed": "2026-12-27"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/c12-reports-three-carbon-nanotube-spin-qubit-milestones-and-exits-frances-proqcima-program/",
+      "title": "C12 Reports Three Carbon Nanotube Spin Qubit Milestones and Exits France's PROQCIMA Program (Quantum Computing Report, 2026-12-14)",
+      "datePublished": "2026-12-14",
+      "dateAccessed": "2026-12-27"
+    },
+    {
+      "type": "press-release",
+      "url": "https://www.c12qe.com/news/c12-announces-new-advances-towards-a-carbon-nanotube-quantum-computer",
+      "title": "C12 announces new advances towards a carbon nanotube quantum computer (C12, 2026-12-14)",
+      "datePublished": "2026-12-14",
+      "dateAccessed": "2026-12-27"
     }
   ],
   "news": [
@@ -53,6 +74,13 @@
       "url": "https://www.c12qe.com",
       "source": "c12qe.com",
       "date": "2026-04-17"
+    },
+    {
+      "title": "C12 reports charge noise near its error-correction threshold and a tunable carbon nanotube charge qubit",
+      "excerpt": "C12 reported a lowest measured charge noise of 0.026 ± 0.002 µeV²/Hz on its chips (measured at University College London), just above its simulated error-correction target of 0.025 µeV²/Hz. It also reported a tunable charge qubit in a suspended carbon nanotube with about ten times the coherence of comparable silicon charge qubits, and four nanotube devices coupled to one superconducting resonator on a single chip. The results are company-reported; publications are in preparation.",
+      "url": "https://thequantuminsider.com/2026/12/14/c12-three-advances-carbon-nanotube-quantum-computing/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-14"
     }
   ]
 }

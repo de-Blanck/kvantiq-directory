@@ -75,6 +75,20 @@
       "url": "https://www.nature.com/articles/s41534-026-01332-w",
       "title": "Experimental implementation of a discrete-time quantum walk on biological networks — npj Quantum Information",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2611.41837",
+      "title": "exa-dmrg: Toward exascale quantum chemistry with open-source DMRG, from a single CPU core to hundreds of GPUs (arXiv, 2026-11-30, v2 2026-12-10)",
+      "datePublished": "2026-11-30",
+      "dateAccessed": "2026-12-27"
+    },
+    {
+      "type": "press-release",
+      "url": "https://algorithmiq.fi/news/from-one-cpu-core-to-europes-first-exascale-supercomputer-algorithmiq-open-sources-exa-dmrg-accelerated-by-nvidia-cuda-x-libraries/",
+      "title": "Algorithmiq open-sources exa-dmrg accelerated by NVIDIA CUDA-X libraries (Algorithmiq, 2026-12-18)",
+      "datePublished": "2026-12-18",
+      "dateAccessed": "2026-12-27"
     }
   ],
   "news": [
@@ -119,6 +133,13 @@
       "url": "https://quantumcomputingreport.com/algorithmiq-and-ibm-quantum-execute-40-qubit-discrete-time-quantum-walks-on-biological-networks/",
       "source": "Quantum Computing Report",
       "date": "2026-11-27"
+    },
+    {
+      "title": "Algorithmiq open-sources exa-dmrg, a GPU-accelerated DMRG quantum chemistry code run on the JUPITER exascale system",
+      "excerpt": "Algorithmiq released exa-dmrg under the Apache-2.0 licence, a density matrix renormalization group code that scales from a single CPU core to hundreds of GPUs. The accompanying arXiv paper reports 12.2 PFLOPS in matrix-vector products and 9.6 PFLOPS over a full sweep on 512 GPUs, which the authors say is 12x and 40x the highest previously reported DMRG throughputs, and an FeMo-cofactor sweep in about one hour on 256 GPUs.",
+      "url": "https://algorithmiq.fi/news/from-one-cpu-core-to-europes-first-exascale-supercomputer-algorithmiq-open-sources-exa-dmrg-accelerated-by-nvidia-cuda-x-libraries/",
+      "source": "Algorithmiq (press release)",
+      "date": "2026-12-18"
     }
   ]
 }
