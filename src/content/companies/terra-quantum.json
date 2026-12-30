@@ -68,6 +68,18 @@
       "url": "https://www.hpcwire.com/off-the-wire/terra-quantum-and-apex-ai-demonstrate-quantum-safe-cloud-communications/",
       "title": "Terra Quantum and Apex.AI Demonstrate Quantum-Safe Cloud Communications - HPCwire",
       "dateAccessed": "2026-08-02"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/",
+      "title": "Terra Quantum Moves Closer to $3.5 Billion Public Listing — The Quantum Insider",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/terra-quantum-submits-confidential-form-f-4-for-3-5-billion-business-combination-with-axiom-intelligence-acquisition-corp-1/",
+      "title": "Terra Quantum Submits Confidential Form F-4 for $3.5 Billion Business Combination — Quantum Computing Report",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -91,6 +103,13 @@
       "url": "https://thequantuminsider.com/2026/07/24/terra-quantum-apex-ai-post-quantum-cryptography/",
       "source": "The Quantum Insider",
       "date": "2026-07-24"
+    },
+    {
+      "title": "Terra Quantum and Axiom Intelligence Acquisition Corp 1 confidentially submit draft Form F-4 for $3.5B SPAC merger",
+      "excerpt": "Terra Quantum and Axiom Intelligence Acquisition Corp 1 confidentially submitted a draft registration statement on Form F-4 to the U.S. SEC and amended their 26 May 2026 business combination agreement to add a dual-class share structure; the implied pro forma enterprise value remains about $3.5 billion, with closing expected in early 2027. Terra Quantum also disclosed a staged acquisition agreement for Massachusetts-based Nano OPS via subsidiary FerroQ AG and the formation of a drug-discovery subsidiary, TQ Tx AG.",
+      "url": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-15"
     }
   ]
 }

@@ -88,6 +88,18 @@
       "url": "https://quantumcomputingreport.com/quix-quantum-and-dutch-photonics-consortium-form-national-mission-for-100-qubit-computer/",
       "title": "QuiX Quantum and Dutch Photonics Consortium Form National Mission for 100-Qubit Computer - Quantum Computing Report",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge/",
+      "title": "QuiX Quantum Selected for EuroHPC Quantum Grand Challenge — The Quantum Insider",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+      "title": "16 European Startups Selected for Quantum Grand Challenge — The Quantum Insider (reproduces EuroHPC JU release)",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -167,6 +179,13 @@
       "url": "https://www.hpcwire.com/off-the-wire/quix-quantum-launches-alquor-2-0-photonic-quantum-processor-platform/",
       "source": "HPCwire",
       "date": "2026-08-04"
+    },
+    {
+      "title": "QuiX Quantum among 16 companies selected for Phase 1 of the EuroHPC Quantum Grand Challenge",
+      "excerpt": "The EuroHPC Joint Undertaking selected QuiX Quantum (project 'QuiX') as one of 16 European quantum computing companies in Phase 1 of its Quantum Grand Challenge; Phase 1 participants may receive up to €300,000 over four months. Successful Phase 1 projects can apply for Phase 2 financing from the European Investment Bank under InvestEU.",
+      "url": "https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-11"
     }
   ]
 }

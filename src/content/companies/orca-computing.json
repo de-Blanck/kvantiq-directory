@@ -17,7 +17,7 @@
   "featured": false,
   "headquarters": "London, United Kingdom",
   "employees": "50+",
-  "funding": "USD 25M+",
+  "funding": "GBP 32M Series B (December 2026); USD 25M+ in earlier rounds",
   "accessModel": "Hardware sales + government contracts",
   "products": [
     {
@@ -54,6 +54,18 @@
       "url": "https://quantumcomputingreport.com/orca-computing-launches-pt-3-photonic-quantum-system-in-london-for-hybrid-ai-and-industrial-optimization/",
       "title": "ORCA Computing Launches PT-3 Photonic Quantum System in London for Hybrid AI and Industrial Optimization - Quantum Computing Report",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/17/orca-computing-raises-32-million-series-b-funding/",
+      "title": "ORCA Computing Raises £32 Million in Series B Funding",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/orca-computing-closes-32-40-9m-usd-million-series-b-appoints-graham-cairns-as-cto-and-advances-proqure-nonlinear-photonic-system/",
+      "title": "ORCA Computing Closes £32 ($40.9M USD) Million Series B, Appoints Graham Cairns as CTO, and Advances ProQure Nonlinear Photonic System",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -63,6 +75,13 @@
       "url": "https://thequantuminsider.com/2025/06/11/orca-computing-delivers-first-photonic-quantum-computing-system-to-uks-national-quantum-computing-centre/",
       "source": "The Quantum Insider",
       "date": "2025-06-11"
+    },
+    {
+      "title": "ORCA Computing closes £32 million Series B and appoints Graham Cairns as CTO",
+      "excerpt": "ORCA Computing closed a £32 million Series B co-led by Quantonation and Moulton Goodies Limited, with participation from NSSIF, Verve Ventures, Paeonia and TISI. It appointed Graham Cairns, formerly Managing Director of Sharp Devices Europe, as CTO. The company reports 12 systems deployed worldwide and says the funds will go toward deploying more PT-3 systems in enterprise data centres.",
+      "url": "https://thequantuminsider.com/2026/12/17/orca-computing-raises-32-million-series-b-funding/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-17"
     }
   ]
 }

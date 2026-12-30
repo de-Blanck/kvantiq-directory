@@ -81,6 +81,30 @@
       "url": "https://quantumcomputingreport.com/whos-news-strategic-appointments-at-semiqon-orangeqs-ionq-haiqu-and-jij/",
       "title": "Who's News: Strategic Appointments at SemiQon, OrangeQS, IonQ, Haiqu and Jij - Quantum Computing Report",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/16/semiqon-exclusive-rights-vtt-chip-scale-cooling-technology/",
+      "title": "SemiQon Secures Exclusive Rights to VTT's Chip-Scale Cooling Technology — The Quantum Insider",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumzeitgeist.com/chip-scale-electrical-coolers-semiqon-commercialize/",
+      "title": "SemiQon to Commercialize Chip-Scale Electrical Coolers — Quantum Zeitgeist",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+      "title": "IQM to Lead £14 Million UK Quantum Computing Consortium — The Quantum Insider",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed/",
+      "title": "IQM Selected to Lead £14 Million UK ProQure Consortium — Quantum Computing Report",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -111,6 +135,20 @@
       "url": "https://quantumcomputingreport.com/postscriptum-executes-strategic-investment-in-semiqon-alongside-e30-million-34-35-million-usd-quantum-fund-commitment/",
       "source": "Quantum Computing Report",
       "date": "2026-07-03"
+    },
+    {
+      "title": "SemiQon secures exclusive commercialisation rights to VTT's chip-scale electrical cooling technology",
+      "excerpt": "SemiQon obtained exclusive rights to commercialise VTT's patented solid-state, chip-scale electrical cooling technology and related know-how; financial terms were not disclosed. The technology, so far demonstrated in the lab, aims to cool directly at the chip to reduce reliance on large multi-stage cryogenic systems and helium-3.",
+      "url": "https://thequantuminsider.com/2026/12/16/semiqon-exclusive-rights-vtt-chip-scale-cooling-technology/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "SemiQon to supply cryogenic electronics in IQM-led FabriQ consortium under UK ProQure Phase 1",
+      "excerpt": "SemiQon is one of nine members of FabriQ, an IQM-led consortium awarded about £14 million (incl. VAT) under Phase 1 of the UK ProQure programme to build a programmable 150-qubit superconducting testbed hosted at EPCC and evaluated by the NQCC. SemiQon contributes cryogenic electronics over the two-year contract.",
+      "url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-15"
     }
   ]
 }

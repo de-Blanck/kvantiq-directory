@@ -49,6 +49,33 @@
       "url": "https://arxiv.org/abs/1507.08852",
       "title": "Realization of a scalable Shor algorithm (Monz et al., Science 2016) — factoring 15 on an ion-trap processor",
       "dateAccessed": "2026-09-03"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/",
+      "title": "Alice & Bob reduces logical qubits for RSA-2048 factoring (The Quantum Insider)",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.28634",
+      "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048/",
+      "title": "Alice & Bob's 'Shor Cuts' Paper Trims Logical Qubits, Toffoli Gates, and Shots for Factoring RSA-2048 (Quantum Computing Report)",
+      "dateAccessed": "2026-12-20"
+    }
+  ],
+  "news": [
+    {
+      "title": "Alice & Bob 'Shor Cuts' paper lowers logical-resource estimate for factoring RSA-2048",
+      "excerpt": "The preprint 'Shor Cuts' (Chailloux, Goudarzi, Joux, de la Vieuville, Pappalardo) proposes one improvement each to pre-processing, the quantum modular exponentiation and the classical post-processing of Shor's algorithm. Its time-efficient variant needs 1,388 logical qubits and about 5.53 billion expected Toffoli gates, against 1,432 qubits and 6.56 billion for Gidney's 2025 estimate. A space-efficient variant needs about 1,200 logical qubits at slightly under four times the Toffoli count.",
+      "url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-18"
     }
   ]
 }

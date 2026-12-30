@@ -58,6 +58,24 @@
       "url": "https://quantumcomputingreport.com/nvision-secures-55m-series-b-to-pivot-from-quantum-sensing-to-computing/",
       "title": "NVision Secures $55M Series B to Pivot from Quantum Sensing to Computing — Quantum Computing Report; $120M total raised, POLARIS 10,000x signal gain, PIQC architecture",
       "dateAccessed": "2026-09-03"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/nvision-quantum-technologies-demonstrates-room-temperature-optical-spin-readout-of-individual-designed-molecules/",
+      "title": "NVision Quantum Technologies Demonstrates Room-Temperature Optical Spin Readout of Individual Designed Molecules",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.22258",
+      "title": "Single-Molecule Optical Spin Detection at Room Temperature",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/15/nvision-room-temperature-quantum-sensing-single-molecule/",
+      "title": "NVision Demonstrates Room-Temperature Quantum Sensing with a Single Molecule",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -81,6 +99,13 @@
       "url": "https://www.globenewswire.com/news-release/2026/05/13/3293782/0/en/nvision-expands-from-quantum-sensing-to-quantum-computing-to-accelerate-discovery-and-validation-of-new-therapies.html",
       "source": "GlobeNewswire",
       "date": "2026-05-13"
+    },
+    {
+      "title": "NVision and Ulm University report room-temperature optical spin readout of single designed molecules",
+      "excerpt": "NVision and Ulm University report room-temperature optically detected magnetic resonance and coherent spin control on individual engineered carbene molecules photoactivated in a crystal host (arXiv:2612.22258). They report single-molecule ODMR contrast of 5–7%, about 12 GHz zero-field splitting, 27% photoluminescence quantum yield and a dark half-life of about 191 days.",
+      "url": "https://quantumcomputingreport.com/nvision-quantum-technologies-demonstrates-room-temperature-optical-spin-readout-of-individual-designed-molecules/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-15"
     }
   ]
 }

@@ -71,6 +71,36 @@
       "url": "https://sparrowquantum.com/post/enough-light-at-last-sparrow-quantum-breaks-through-a-longstanding-photon-bottleneck-in-quantum-computing",
       "title": "Enough light, at last: Sparrow Quantum breaks through a longstanding photon bottleneck — Sparrow Quantum",
       "dateAccessed": "2026-09-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/16/denmark-photonic-quantum-test-centre-copenhagen/",
+      "title": "Sparrow Quantum to Lead New Photonic Quantum Test Centre — The Quantum Insider",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/sparrow-quantum-to-lead-dkk-79-75-million-11-4-million-usd-optic-copenhagen-photonic-quantum-test-centre/",
+      "title": "Sparrow Quantum to Lead DKK 79.75 Million OPTIC Copenhagen Photonic Quantum Test Centre — Quantum Computing Report",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://optics.org/news/sparrow-quantum-to-lead-new-danish-test-center-for-photonic-quantum-tech",
+      "title": "Sparrow Quantum to lead new Danish test center for photonic quantum tech — optics.org",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/08/sparrow-quantum-and-singapores-cqt-team-up-on-quantum-networks/",
+      "title": "Sparrow Quantum and Singapore's CQT Team Up on Quantum Networks — The Quantum Insider",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/sparrow-quantum-completes-first-asian-hardware-installation-at-singapores-centre-for-quantum-technologies/",
+      "title": "Sparrow Quantum Completes First Asian Hardware Installation at Singapore's CQT — Quantum Computing Report",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -94,6 +124,20 @@
       "url": "https://www.hpcwire.com/off-the-wire/sparrow-quantum-selected-for-eurohpc-quantum-grand-challenge-funding/",
       "source": "HPCwire",
       "date": "2026-08-26"
+    },
+    {
+      "title": "Sparrow Quantum to lead DKK 79.75M OPTIC Copenhagen photonic quantum test centre",
+      "excerpt": "Sparrow Quantum will lead a four-member consortium with Single Quantum, SiPhotonIC and Symbion to establish and operate OPTIC Copenhagen (Open Photonic Quantum Test and Integration Centre). The project has a total budget of DKK 79.75 million (€10.7M), including DKK 38.9 million from Innovation Fund Denmark; construction is planned to start in 2027 with opening expected in 2029.",
+      "url": "https://thequantuminsider.com/2026/12/16/denmark-photonic-quantum-test-centre-copenhagen/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Sparrow Quantum installs first Asian system at Singapore's Centre for Quantum Technologies",
+      "excerpt": "Sparrow Quantum installed its Sparrow Core quantum-dot single-photon source, operating at 4 K, at the Centre for Quantum Technologies at the National University of Singapore, for use by Professor Alexander Ling's group. The partners signed an MoU, 'Quantum Dots for Quantum Communication and Networks', at a ceremony on 3 December 2026.",
+      "url": "https://thequantuminsider.com/2026/12/08/sparrow-quantum-and-singapores-cqt-team-up-on-quantum-networks/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-08"
     }
   ]
 }

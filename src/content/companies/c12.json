@@ -44,6 +44,12 @@
       "type": "url",
       "url": "https://www.datacenterdynamics.com/en/news/french-startup-c12-quantum-electronics-raises-194m-in-pre-series-a-funding-round/",
       "title": "French startup C12 Quantum Electronics raises $19.4m in pre-Series A funding round"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/c12-secures-france-2030-innovup-grant-for-automated-cryogenic-chip-screening-and-advances-open-hpc-integration-with-mqsc/",
+      "title": "C12 Secures France 2030 Innov'up Grant for Automated Cryogenic Chip Screening and Advances Open HPC Integration with MQSC (Quantum Computing Report)",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -53,6 +59,13 @@
       "url": "https://www.c12qe.com",
       "source": "c12qe.com",
       "date": "2026-04-17"
+    },
+    {
+      "title": "C12 named France 2030 Innov'up laureate for automated cryogenic chip screening",
+      "excerpt": "Région Île-de-France and Bpifrance named C12 an Innov'up laureate under France 2030 to automate cryogenic screening of its carbon-nanotube processors, with multi-chip parallel testing in one cryostat. C12's QDMI-based HPC integration project with Munich Quantum Software Company was showcased at the Tech Creators Summit in Paris on 2 December 2026.",
+      "url": "https://quantumcomputingreport.com/c12-secures-france-2030-innovup-grant-for-automated-cryogenic-chip-screening-and-advances-open-hpc-integration-with-mqsc/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-14"
     }
   ]
 }

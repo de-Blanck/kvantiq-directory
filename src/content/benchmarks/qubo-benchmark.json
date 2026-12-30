@@ -43,6 +43,21 @@
       "type": "website",
       "url": "https://qubobenchmark.fokus.fraunhofer.de/",
       "title": "QUBO Solver Benchmark"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.13573",
+      "title": "Benchmarking of QUBO Solvers Across Heterogeneous Computing Substrates: Event-based, Classical, and Quantum",
+      "dateAccessed": "2026-12-20"
+    }
+  ],
+  "news": [
+    {
+      "title": "Jülich-led framework benchmarks QUBO solvers across HPC, neuromorphic and D-Wave annealing hardware",
+      "excerpt": "The preprint presents a framework with six MaxCut datasets and a multi-site Apptainer workflow. It compares spiking-neural-network QUBO solvers on an HPC cluster (NEST) and on SpiNNaker2 with quantum annealing on D-Wave Advantage and Advantage2. First results suggest SNN-based solvers suit large dense graphs better than the annealers do.",
+      "url": "https://arxiv.org/abs/2612.13573",
+      "source": "arXiv",
+      "date": "2026-12-08"
     }
   ]
 }

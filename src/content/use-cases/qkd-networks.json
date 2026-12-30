@@ -62,6 +62,52 @@
       "title": "Fully integrated continuous-variable quantum key distribution with composable security over 100 km",
       "datePublished": "2026-08-29",
       "dateAccessed": "2026-11-22"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/germany-commissions-qube-ii-quantum-key-distribution-cubesat-and-launches-2029-qube-iii-follow-on-mission/",
+      "title": "Germany Commissions QUBE II Quantum Key Distribution CubeSat and Launches 2029 QUBE III Follow-On Mission",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://www.dlr.de/de/aktuelles/nachrichten/2026/bundesforschungsministerin-dorothee-baer-nimmt-qube-ii-in-betrieb",
+      "title": "DLR: Bundesforschungsministerin Dorothee Bär nimmt QUBE II in Betrieb",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://www.squad-germany.de/en/qube-ii-officially-commissioned/",
+      "title": "SQuaD: QUBE II officially commissioned",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/german-industry-association-divqsec-publishes-position-paper-advocating-phased-hybrid-pqc-and-qkd-deployment/",
+      "title": "German Industry Association DIVQSec Publishes Position Paper Advocating Phased Hybrid PQC and QKD Deployment",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "press-release",
+      "url": "https://divqsec.de/2026/12/08/divqsec-veroffentlicht-positionspapier-zum-hybriden-einsatz-von-pqc-und-qkd/",
+      "title": "DIVQSec veröffentlicht Positionspapier zum hybriden Einsatz von PQC und QKD",
+      "dateAccessed": "2026-12-20"
+    }
+  ],
+  "news": [
+    {
+      "title": "Germany Commissions QUBE II QKD CubeSat and Funds QUBE III Follow-On Mission for 2029",
+      "excerpt": "German research minister Dorothee Bär commissioned the roughly 10 kg QUBE II CubeSat on 30 November 2026, starting its in-orbit phase to demonstrate full satellite-to-ground quantum key distribution with DLR's optical ground stations in Oberpfaffenhofen. The OHB-led, BMFTR-funded consortium includes DLR, FAU, LMU and ZfT; funding certificates were also handed over for QUBE III, planned for launch in 2029.",
+      "url": "https://quantumcomputingreport.com/germany-commissions-qube-ii-quantum-key-distribution-cubesat-and-launches-2029-qube-iii-follow-on-mission/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "German Industry Association DIVQSec Recommends Phased Hybrid PQC and QKD Deployment",
+      "excerpt": "The German Industry Association for Quantum Security (DIVQSec) published a 12-page position paper, 'PQC und QKD im hybriden Verbund', recommending immediate crypto-agile migration to post-quantum cryptography, with QKD as a complementary layer for high-assurance links carrying long-lived confidential data. The paper advises always pairing QKD with PQC authentication and hybrid key derivation.",
+      "url": "https://quantumcomputingreport.com/german-industry-association-divqsec-publishes-position-paper-advocating-phased-hybrid-pqc-and-qkd-deployment/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-19"
     }
   ]
 }

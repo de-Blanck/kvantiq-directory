@@ -45,6 +45,33 @@
       "url": "https://www.alphaevents.com/events-quantumtech/sponsors/siphotonic",
       "title": "SiPhotonIC - Quantum.Tech sponsor profile (Alpha Events)",
       "dateAccessed": "2026-05-01"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/sparrow-quantum-to-lead-dkk-79-75-million-11-4-million-usd-optic-copenhagen-photonic-quantum-test-centre/",
+      "title": "Sparrow Quantum to Lead DKK 79.75 Million OPTIC Copenhagen Photonic Quantum Test Centre — Quantum Computing Report",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/16/denmark-photonic-quantum-test-centre-copenhagen/",
+      "title": "Sparrow Quantum to Lead New Photonic Quantum Test Centre — The Quantum Insider",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://optics.org/news/sparrow-quantum-to-lead-new-danish-test-center-for-photonic-quantum-tech",
+      "title": "Sparrow Quantum to lead new Danish test center for photonic quantum tech — optics.org",
+      "dateAccessed": "2026-12-20"
+    }
+  ],
+  "news": [
+    {
+      "title": "SiPhotonIC joins Sparrow Quantum-led OPTIC Copenhagen photonic quantum test centre consortium",
+      "excerpt": "SiPhotonIC is one of four consortium members in OPTIC Copenhagen, a DKK 79.75 million photonic quantum test and integration centre led by Sparrow Quantum with DKK 38.9 million from Innovation Fund Denmark. SiPhotonIC will supply custom photonic integrated circuits for initial pilot runs, fabricated via DTU Nanolab on SOI, SiN and thin-film lithium niobate platforms; the centre is expected to open in 2029.",
+      "url": "https://quantumcomputingreport.com/sparrow-quantum-to-lead-dkk-79-75-million-11-4-million-usd-optic-copenhagen-photonic-quantum-test-centre/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-18"
     }
   ]
 }

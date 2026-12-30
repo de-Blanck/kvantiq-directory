@@ -50,6 +50,18 @@
       "url": "https://thequantuminsider.com/2026/03/09/zurich-instruments-zqcs-quantum-control-system-logical-qubits/",
       "title": "Zurich Instruments Launches the ZQCS Quantum Control System - The Quantum Insider",
       "dateAccessed": "2026-03-19"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+      "title": "IQM to Lead £14 Million UK Quantum Computing Consortium — The Quantum Insider",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed/",
+      "title": "IQM Selected to Lead £14 Million UK ProQure Consortium — Quantum Computing Report",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -59,6 +71,13 @@
       "url": "https://thequantuminsider.com/2026/03/09/zurich-instruments-zqcs-quantum-control-system-logical-qubits/",
       "source": "The Quantum Insider",
       "date": "2026-03-09"
+    },
+    {
+      "title": "Zurich Instruments to provide control electronics for IQM-led FabriQ 150-qubit ProQure testbed",
+      "excerpt": "Zurich Instruments is a member of FabriQ, the nine-member consortium led by IQM that was awarded about £14 million (incl. VAT) under Phase 1 of the UK ProQure programme. It will provide control electronics and support their integration for a programmable 150-qubit superconducting testbed to be hosted at EPCC and evaluated by the NQCC.",
+      "url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-15"
     }
   ]
 }

@@ -52,6 +52,18 @@
       "url": "https://thequantuminsider.com/2026/05/05/eleqtron-secures-e57-million-in-series-a-funding-round/",
       "title": "eleQtron Secures €57 Million in Series A Funding Round - The Quantum Insider",
       "dateAccessed": "2026-05-06"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/16/eleqtron-appoints-three-experts-scientific-advisory-board/",
+      "title": "eleQtron establishes Scientific Advisory Board to Advance Scalable Quantum Computing (The Quantum Insider)",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/whos-news-strategic-appointments-at-equal1-nvision-eleqtron-ubc-blusson-qmi-qusecure-and-zapata-quantum/",
+      "title": "Who's News: Strategic Appointments at Equal1, NVision, eleQtron, UBC Blusson QMI, QuSecure, and Zapata Quantum (Quantum Computing Report)",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -82,6 +94,13 @@
       "url": "https://www.eu-startups.com/2026/05/germanys-eleqtron-raises-e57-million-series-a-to-scale-quantum-computing-systems-for-industrial-applications/",
       "source": "EU-Startups",
       "date": "2026-05-05"
+    },
+    {
+      "title": "eleQtron forms Scientific Advisory Board with DiVincenzo, Hempel and Kliesch",
+      "excerpt": "eleQtron set up its first Scientific Advisory Board with David DiVincenzo (Forschungszentrum Jülich/RWTH Aachen), Cornelius Hempel (Paul Scherrer Institute) and Martin Kliesch (Hamburg University of Technology). The board will advise on system architecture, qubit control, hardware characterisation and quantum error correction.",
+      "url": "https://thequantuminsider.com/2026/12/16/eleqtron-appoints-three-experts-scientific-advisory-board/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-16"
     }
   ]
 }

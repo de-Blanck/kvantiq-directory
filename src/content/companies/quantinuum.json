@@ -192,6 +192,24 @@
       "url": "https://www.hpcwire.com/off-the-wire/nvidia-expands-open-source-cuda-q-platform-for-fault-tolerant-quantum-computing/",
       "title": "NVIDIA Expands Open Source CUDA-Q Platform for Fault-Tolerant Quantum Computing — HPCwire",
       "dateAccessed": "2026-09-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/",
+      "title": "Quantinuum Invests $40 Million in Monarch Quantum — The Quantum Insider",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/monarch-quantum-secures-40-million-convertible-note-investment-from-quantinuum-to-scale-u-s-quantum-photonics-manufacturing/",
+      "title": "Monarch Quantum Secures $40 Million Convertible Note Investment from Quantinuum — Quantum Computing Report",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://www.riken.jp/pr/news/2026/20261218_2/index.html",
+      "title": "RIKEN press release: Reimei upgraded to 56 qubits (2026-12-18)",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -341,6 +359,20 @@
       "url": "https://thequantuminsider.com/2026/08/12/quantinuum-and-oracle-partner-to-accelerate-hybrid-quantum-compute-adoption-on-oracle-cloud-infrastructure/",
       "source": "The Quantum Insider",
       "date": "2026-08-11"
+    },
+    {
+      "title": "Quantinuum invests $40M in Monarch Quantum via senior secured convertible notes",
+      "excerpt": "Quantinuum agreed to a $40 million senior secured convertible note financing in San Diego-based photonics supplier Monarch Quantum, with an option for a further $20 million. The funds are to scale production of Monarch's Quantum Light Engine laser and photonics subsystems used in Quantinuum's trapped-ion systems.",
+      "url": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "RIKEN upgrades Quantinuum-built Reimei trapped-ion computer from 20 to 56 qubits",
+      "excerpt": "RIKEN reported that its Reimei system, integrated with the Fugaku supercomputer, was upgraded from 20 to 56 qubits by installing Quantinuum's System Model H2; the upgrade was marked at a ceremony on 10 November 2026. RIKEN, Quantinuum and SoftBank Corp. also signed an MoU to explore a 'quantum AI data center'.",
+      "url": "https://www.riken.jp/pr/news/2026/20261218_2/index.html",
+      "source": "RIKEN",
+      "date": "2026-12-18"
     }
   ]
 }

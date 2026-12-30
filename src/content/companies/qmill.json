@@ -45,6 +45,18 @@
       "type": "url",
       "url": "https://lumi-supercomputer.eu/qmill-devlops-quantum-algorithms/",
       "title": "QMill develops quantum algorithms for the near future on the LUMI supercomputer"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/15/qmill-joins-uk-quantum-consortium-fabriq/",
+      "title": "QMill Joins UK Quantum Computing Consortium FabriQ",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/qmill-establishes-uk-subsidiary-and-joins-iqm-led-fabriq-consortium-to-build-150-qubit-proqure-testbed/",
+      "title": "QMill Establishes UK Subsidiary and Joins IQM-Led FabriQ Consortium to Build 150-Qubit ProQure Testbed",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -61,6 +73,13 @@
       "url": "https://qmill.com",
       "source": "qmill.com",
       "date": "2026-06-09"
+    },
+    {
+      "title": "QMill sets up UK subsidiary and joins IQM-led FabriQ ProQure consortium",
+      "excerpt": "QMill has set up a UK entity and joined FabriQ, the IQM-led consortium in Phase 1 of the UK ProQure programme. FabriQ will deliver a programmable 150-qubit superconducting testbed hosted at EPCC for independent evaluation by the NQCC. QMill will contribute quantum-safe security applications (quantum-assisted key exchange, verifiable random number generation) and optimisation algorithms.",
+      "url": "https://thequantuminsider.com/2026/12/15/qmill-joins-uk-quantum-consortium-fabriq/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-15"
     }
   ]
 }

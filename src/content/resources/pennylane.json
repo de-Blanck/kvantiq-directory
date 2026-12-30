@@ -46,6 +46,24 @@
       "url": "https://pypi.org/project/pennylane/",
       "title": "PennyLane - Python Package Index (PyPI)",
       "dateAccessed": "2026-05-17"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/",
+      "title": "Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://pypi.org/project/pennylane2/2.0.0b1/",
+      "title": "pennylane2 2.0.0b1 on PyPI",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "website",
+      "url": "https://docs.pennylane.ai/en/v2.0.0b1/introduction/coming_from_classic.html",
+      "title": "PennyLane 2.0.0b1 documentation: Coming from PennyLane Classic",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -55,6 +73,13 @@
       "url": "https://pennylane.ai/blog/2026/05/pennylane-release-0.45",
       "source": "PennyLane Blog",
       "date": "2026-05-13"
+    },
+    {
+      "title": "Xanadu releases PennyLane 2.0 in open beta for fault-tolerant program compilation and resource estimation",
+      "excerpt": "Xanadu released PennyLane 2.0 (2.0.0b1) as an opt-in open beta on 16 December 2026. It is distributed as a separate pennylane2 package that requires Python 3.12 or later. It compiles programs through Catalyst and integrates Backline so that compiled programs can call classical decoders on GPUs or FPGAs. PennyLane v0.45.1 remains supported during the beta.",
+      "url": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-16"
     }
   ]
 }

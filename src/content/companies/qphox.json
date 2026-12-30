@@ -16,7 +16,7 @@
   "featured": false,
   "headquarters": "Delft, Netherlands",
   "employees": "35+",
-  "funding": "EUR 18M+",
+  "funding": "EUR 25M Series A (December 2026); EUR 18M+ in earlier rounds",
   "accessModel": "Hardware sales",
   "products": [
     {
@@ -46,6 +46,18 @@
       "type": "press-release",
       "url": "https://thequantuminsider.com/2025/02/11/qphox-rigetti-and-qblox-demonstrate-optical-readout-for-superconducting-qubits/",
       "title": "QphoX, Rigetti, and Qblox Demonstrate Optical Readout Technique for Superconducting Qubits"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+      "title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/qphox-raises-e25-million-25m-usd-series-a-for-optical-quantum-interconnects/",
+      "title": "QphoX Raises €25 Million Series A for Optical Quantum Interconnects",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -69,6 +81,13 @@
       "url": "https://qphox.eu",
       "source": "QphoX",
       "date": "2026-03-16"
+    },
+    {
+      "title": "QphoX raises €25 million Series A for optical quantum interconnects",
+      "excerpt": "Delft-based QphoX raised a €25 million Series A co-led by Wind Capital and Santander Climate Fund, with imec.xpand and Waves Capital joining as new investors alongside existing backers including Ground State Ventures, the EIC Fund, Quantonation, High-Tech Gründerfonds, Speedinvest, Paeonia Capital and QAI Ventures. The capital is earmarked for R&D, production capacity and industry partnerships. Multi-channel optical control applications are expected in early 2027.",
+      "url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-16"
     }
   ]
 }

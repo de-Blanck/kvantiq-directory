@@ -142,6 +142,18 @@
       "url": "https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing/",
       "title": "Pasqal Leads European Defence Fund Project on Fault-Tolerant Quantum Computing",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/17/pasqal-humain-mou-quantum-computing-integration-humain-cloud/",
+      "title": "Pasqal and HUMAIN Plan Quantum Computing Integration into HUMAIN Cloud",
+      "dateAccessed": "2026-12-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumzeitgeist.com/pasqal-quantum-processing-unit-joins-humain/",
+      "title": "Pasqal's quantum processing unit joins AI firm HUMAIN Cloud's HPC and AI services",
+      "dateAccessed": "2026-12-20"
     }
   ],
   "news": [
@@ -312,6 +324,13 @@
       "url": "https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing/",
       "source": "The Quantum Insider",
       "date": "2026-11-24"
+    },
+    {
+      "title": "Pasqal and HUMAIN sign MoU to integrate Pasqal's quantum computing into HUMAIN Cloud",
+      "excerpt": "Pasqal and HUMAIN, a PIF company, signed a memorandum of understanding to make Pasqal's SA1 neutral-atom QPU, already operating in Saudi Arabia, available alongside HUMAIN Cloud's HPC and AI services. They also plan to integrate HUMAIN ONE into Pasqal's software stack. Initial target sectors are financial services, oil and gas, and supply chain. No financial terms or timeline were disclosed.",
+      "url": "https://thequantuminsider.com/2026/12/17/pasqal-humain-mou-quantum-computing-integration-humain-cloud/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-17"
     }
   ]
 }
