@@ -27,6 +27,29 @@
       "url": "https://arxiv.org/abs/2108.09014",
       "title": "Bermudan option pricing by quantum amplitude estimation and Chebyshev interpolation",
       "dateAccessed": "2026-03-19"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/classiq-generalizes-integration-amplitude-loading-as-a-reusable-primitive-for-quantum-monte-carlo-in-finance/",
+      "title": "Classiq Generalizes Integration Amplitude Loading as a Reusable Primitive for Quantum Monte Carlo in Finance - Quantum Computing Report",
+      "datePublished": "2026-12-12",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2611.39896",
+      "title": "Integration Amplitude Loading as a General Primitive for Quantum Monte Carlo Integration in Finance",
+      "datePublished": "2026-11-29",
+      "dateAccessed": "2026-12-13"
+    }
+  ],
+  "news": [
+    {
+      "title": "Classiq Generalises Integration Amplitude Loading for Quantum Monte Carlo in Finance",
+      "excerpt": "Classiq described a generalised integration amplitude loading method, originally developed with Intesa Sanpaolo for rainbow and autocallable option pricing, as a reusable primitive for quantum amplitude estimation. It reports about a 50x reduction in payoff T-depth versus quantum signal processing baselines; the work was presented at the QAI4Fin 2026 workshop at ICAIF 2026.",
+      "url": "https://quantumcomputingreport.com/classiq-generalizes-integration-amplitude-loading-as-a-reusable-primitive-for-quantum-monte-carlo-in-finance/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-12"
     }
   ]
 }

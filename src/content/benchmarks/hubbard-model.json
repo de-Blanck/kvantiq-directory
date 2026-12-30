@@ -49,6 +49,14 @@
       "type": "url",
       "url": "https://research.ibm.com/publications/variational-quantum-simulation-of-the-fermi-hubbard-model",
       "title": "Variational quantum simulation of the Fermi-Hubbard model"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.00460",
+      "title": "Benchmarking sample-based Krylov quantum diagonalization for Hubbard models on near-term superconducting quantum computers (arXiv:2612.00460)",
+      "authors": "Matthew Bruenning, Amarnath Chakraborty, Pontus Laurell",
+      "datePublished": "2026-11-30",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -58,6 +66,13 @@
       "url": "https://quantum-journal.org/papers/q-2025-05-20-1748/",
       "source": "Quantum journal",
       "date": "2025-05-20"
+    },
+    {
+      "title": "Benchmarking sample-based Krylov quantum diagonalization for Hubbard models on near-term superconducting quantum computers",
+      "excerpt": "Bruenning, Chakraborty and Laurell benchmark sample-based Krylov quantum diagonalization on the half-filled 1D Fermi-Hubbard model on IBM devices up to 20 qubits. For an 8-site chain, a subspace half the size of the Hilbert space recovers 97% of the ground-state energy in state-vector simulation but 83% on hardware, a gap that widens with system size.",
+      "url": "https://arxiv.org/abs/2612.00460",
+      "source": "arXiv",
+      "date": "2026-11-30"
     }
   ]
 }

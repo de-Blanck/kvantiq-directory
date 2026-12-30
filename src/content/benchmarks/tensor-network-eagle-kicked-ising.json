@@ -52,6 +52,14 @@
       "url": "https://thequantuminsider.com/2026/07/30/ibm-qedma-error-mitigated-quantum-simulation-classical-benchmarks/",
       "title": "IBM and Qedma Demonstrate Quantum Advantage for Floquet Ising Simulation - The Quantum Insider",
       "dateAccessed": "2026-08-02"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.04039",
+      "title": "Classical reproduction of quantum advantage experiments on thermalizing many-body dynamics (arXiv:2612.04039)",
+      "authors": "Youkang Wang, Xiao-Yong Wei, Qing Li",
+      "datePublished": "2026-12-02",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -61,6 +69,13 @@
       "url": "https://www.hpcwire.com/off-the-wire/qedma-and-ibm-report-error-mitigation-software-extends-quantum-computing-beyond-classical-simulation/",
       "source": "HPCwire",
       "date": "2026-07-30"
+    },
+    {
+      "title": "Classical reproduction of quantum advantage experiments on thermalizing many-body dynamics",
+      "excerpt": "Wang, Wei and Li present a classical method based on the prethermal (Gibbs-state) regime that reproduces the magnetization of IBM's 51- and 74-qubit Floquet Ising experiment to within 0.016 and two correlators to within 0.008, running in under one hour on a single GPU. The authors conclude that a quantum advantage is not established for those observables.",
+      "url": "https://arxiv.org/abs/2612.04039",
+      "source": "arXiv",
+      "date": "2026-12-02"
     }
   ]
 }

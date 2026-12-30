@@ -46,6 +46,12 @@
       "url": "https://www.thefastmode.com/technology-solutions/47271-erste-group-pilots-quantum-secure-banking-in-vienna-with-zerothird-and-a1",
       "title": "Erste Group Pilots Quantum-Secure Banking in Vienna with zerothird and A1 — The Fast Mode",
       "dateAccessed": "2026-05-18"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/nine-european-qkd-developers-issue-joint-statement-urging-hybrid-qkd-and-pqc-deployment-for-digital-sovereignty/",
+      "title": "Nine European QKD Developers Issue Joint Statement Urging Hybrid QKD and PQC Deployment for Digital Sovereignty — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -55,6 +61,13 @@
       "url": "https://www.erstegroup.com/en/news-media/press-releases/2026/02/23/erste-group-sets-new-standards-in-quantum-encryption",
       "source": "Erste Group",
       "date": "2026-02-23"
+    },
+    {
+      "title": "zerothird among nine European QKD developers urging hybrid QKD and PQC deployment",
+      "excerpt": "zerothird co-signed a joint statement with eight other European QKD companies calling on public authorities and critical infrastructure operators to deploy quantum key distribution alongside post-quantum cryptography. The statement also asks for faster European Common Criteria certification of QKD hardware and long-term public procurement.",
+      "url": "https://quantumcomputingreport.com/nine-european-qkd-developers-issue-joint-statement-urging-hybrid-qkd-and-pqc-deployment-for-digital-sovereignty/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-07"
     }
   ]
 }

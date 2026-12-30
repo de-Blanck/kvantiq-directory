@@ -137,6 +137,18 @@
       "title": "Shor's algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days (IACR ePrint 2026/2665)",
       "datePublished": "2026-10-29",
       "dateAccessed": "2026-11-22"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/",
+      "title": "Alice & Bob Selected for Phase 2 of France's PROQCIMA Programme",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-proqcima-sovereign-quantum-computing-programme/",
+      "title": "Alice & Bob, Quandela, and Quobly Advance to Phase 2 of France's PROQCIMA Sovereign Quantum Computing Programme",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -258,6 +270,13 @@
       "url": "https://thequantuminsider.com/2026/08/12/alice-bob-partners-europe-first-doctoral-network-quantum-error-correction/",
       "source": "The Quantum Insider",
       "date": "2026-08-12"
+    },
+    {
+      "title": "Alice & Bob selected for Phase 2 of France's PROQCIMA programme",
+      "excerpt": "Alice & Bob is one of three companies, alongside Quandela and Quobly, advancing to Phase 2 of PROQCIMA, the French Ministry of Armed Forces' programme for sovereign fault-tolerant quantum computers targeting two 1,000-logical-qubit prototypes by 2032. In Phase 1 the company operated three demonstrators (two 6-qubit chips and one 12-qubit chip); Phase 2 focuses on error correction and algorithmic building blocks on logical qubits.",
+      "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-11"
     }
   ]
 }

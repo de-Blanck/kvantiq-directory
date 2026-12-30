@@ -46,6 +46,12 @@
       "url": "https://bii.dk/community/start-ups-projects/celare-quantum-communications/",
       "title": "Celare Quantum Communications - BioInnovation Institute",
       "dateAccessed": "2026-05-01"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/nine-european-qkd-developers-issue-joint-statement-urging-hybrid-qkd-and-pqc-deployment-for-digital-sovereignty/",
+      "title": "Nine European QKD Developers Issue Joint Statement Urging Hybrid QKD and PQC Deployment for Digital Sovereignty",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -62,6 +68,13 @@
       "url": "https://www.dtu.dk/english/newsarchive/2025/07/danish-quantum-research-strengthens-its-leading-position",
       "source": "DTU",
       "date": "2025-07-04"
+    },
+    {
+      "title": "Celare Quantum co-signs joint statement by nine European QKD developers",
+      "excerpt": "Celare Quantum Communications was one of nine European quantum key distribution companies, alongside Falqon Systems, KEEQuant, KETS, Luxquanta, QTI, qtlabs, ThinkQuantum and zerothird, to issue a joint statement urging deployment of hybrid QKD and post-quantum cryptography for European digital sovereignty.",
+      "url": "https://quantumcomputingreport.com/nine-european-qkd-developers-issue-joint-statement-urging-hybrid-qkd-and-pqc-deployment-for-digital-sovereignty/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-07"
     }
   ]
 }

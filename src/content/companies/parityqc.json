@@ -115,6 +115,18 @@
       "url": "https://quantumcomputingreport.com/university-of-innsbruck-parityqc-and-quera-turn-rydberg-array-embeddings-into-intrinsic-error-correcting-codes/",
       "title": "University of Innsbruck, ParityQC, and QuEra Turn Rydberg Array Embeddings into Intrinsic Error-Correcting Codes",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/10/classiq-parityqc-connectivity-aware-quantum-compilation/",
+      "title": "Classiq and ParityQC Complete First Phase of EUREKA Project on Connectivity-Aware Compilation — The Quantum Insider",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/classiq-and-parityqc-cut-quantum-fourier-transform-circuit-depth-by-62-in-connectivity-aware-compilation-benchmark/",
+      "title": "Classiq and ParityQC Cut Quantum Fourier Transform Circuit Depth by 62% in Connectivity-Aware Compilation Benchmark — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -194,6 +206,13 @@
       "url": "https://quantumcomputingreport.com/university-of-innsbruck-parityqc-and-quera-turn-rydberg-array-embeddings-into-intrinsic-error-correcting-codes/",
       "source": "Quantum Computing Report",
       "date": "2026-11-21"
+    },
+    {
+      "title": "Classiq and ParityQC complete first phase of EUREKA project on connectivity-aware compilation",
+      "excerpt": "Classiq and ParityQC completed the first phase of a Germany-Israel EUREKA project, with the University of Hamburg and Bar-Ilan University, integrating ParityQC's Parity Twine QFT into Classiq's synthesis engine. On an eight-qubit QFT mapped to a 3×3 nearest-neighbour grid, circuit depth fell from 94 to 36 layers (62%) and two-qubit gate count from 76 to 63.",
+      "url": "https://thequantuminsider.com/2026/12/10/classiq-parityqc-connectivity-aware-quantum-compilation/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-10"
     }
   ]
 }

@@ -65,6 +65,27 @@
       "url": "https://quantumcomputingreport.com/qutac-and-vdma-release-practical-guide-on-post-quantum-cryptography-for-industrial-systems/",
       "title": "QUTAC and VDMA Release Practical Guide on Post-Quantum Cryptography for Industrial Systems",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_11_2026_ikt-risiken_aus_quantencomputing_in_finanzunternehmen_ba.html",
+      "title": "Aufsichtsmitteilung 11/2026 (BA): IKT-Risiken aus Quantencomputing in Finanzunternehmen - BaFin",
+      "datePublished": "2026-12-07",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://www.it-finanzmagazin.de/bafin-post-quanten-kryptografie-frist-2027-255513/",
+      "title": "BaFin setzt die erste Frist für Post-Quanten-Kryptografie auf Juni 2027 - IT Finanzmagazin",
+      "datePublished": "2026-12-08",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html",
+      "title": "Bank resilience in the age of AI and emerging risks to cryptography - Speech by Frank Elderson, ECB Banking Supervision",
+      "datePublished": "2026-12-09",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -88,6 +109,20 @@
       "url": "https://quantumcomputingreport.com/qutac-and-vdma-release-practical-guide-on-post-quantum-cryptography-for-industrial-systems/",
       "source": "Quantum Computing Report",
       "date": "2026-11-27"
+    },
+    {
+      "title": "BaFin Sets Post-Quantum Cryptography Migration Deadlines for German Financial Institutions",
+      "excerpt": "BaFin published Supervisory Notice 11/2026 on ICT risks in the transition to post-quantum cryptography for DORA-regulated firms. It expects a board-approved transition roadmap by 30 June 2027, a full cryptographic inventory by end-2028, migration of critical systems by end-2030 and of all remaining affected systems by end-2035.",
+      "url": "https://www.it-finanzmagazin.de/bafin-post-quanten-kryptografie-frist-2027-255513/",
+      "source": "IT Finanzmagazin",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "ECB Supervision Begins Assessing Banks' Preparedness for Post-Quantum Cryptography",
+      "excerpt": "In a speech on bank resilience and emerging risks to cryptography, ECB Supervisory Board Vice-Chair Frank Elderson said the ECB has started interacting with banks to assess their level of preparedness and that banks should already be mapping cryptographic dependencies and drafting transition roadmaps.",
+      "url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html",
+      "source": "ECB Banking Supervision",
+      "date": "2026-12-09"
     }
   ]
 }

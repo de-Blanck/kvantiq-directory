@@ -62,6 +62,42 @@
       "title": "Fully integrated continuous-variable quantum key distribution with composable security over 100 km",
       "datePublished": "2026-08-29",
       "dateAccessed": "2026-11-22"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/creotech-quantum-signs-pln-11-million-2-67-million-usd-contract-with-polish-agency-for-enterprise-development-for-hybrid-qkd-pqc-system/",
+      "title": "Creotech Quantum Signs PLN 11 Million ($2.67 Million USD) Contract with Polish Agency for Enterprise Development for Hybrid QKD-PQC System - Quantum Computing Report",
+      "datePublished": "2026-12-05",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/nine-european-qkd-developers-issue-joint-statement-urging-hybrid-qkd-and-pqc-deployment-for-digital-sovereignty/",
+      "title": "Nine European QKD Developers Issue Joint Statement Urging Hybrid QKD and PQC Deployment for Digital Sovereignty - Quantum Computing Report",
+      "datePublished": "2026-12-07",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "press-release",
+      "url": "https://www.falqonsystems.com/resources/securing-europes-digital-sovereignty-a-joint-statement-from-european-qkd-companies/",
+      "title": "Securing Europe's Digital Sovereignty: A Joint Statement from European QKD Companies - Falqon Systems",
+      "dateAccessed": "2026-12-13"
+    }
+  ],
+  "news": [
+    {
+      "title": "Creotech Quantum Signs PLN 11 Million PARP Contract to Develop Hybrid QKD-PQC System",
+      "excerpt": "Creotech Quantum signed a 24-month R&D contract worth about PLN 11 million with the Polish Agency for Enterprise Development to develop a hybrid system combining QKD and post-quantum cryptography, including low-cost single-photon detectors and an architecture multiplexing quantum, synchronisation and classical channels over a single fibre.",
+      "url": "https://quantumcomputingreport.com/creotech-quantum-signs-pln-11-million-2-67-million-usd-contract-with-polish-agency-for-enterprise-development-for-hybrid-qkd-pqc-system/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Nine European QKD Companies Issue Joint Statement Calling for Hybrid QKD and PQC Deployment",
+      "excerpt": "Nine European QKD developers, including KEEQuant, Falqon Systems, KETS Quantum Security, Luxquanta and ThinkQuantum, published a joint statement responding to the European Commission's Quantum Act proposal. It calls on public authorities and critical-infrastructure operators to deploy QKD alongside post-quantum cryptography and to move from research grants to long-term public procurement.",
+      "url": "https://quantumcomputingreport.com/nine-european-qkd-developers-issue-joint-statement-urging-hybrid-qkd-and-pqc-deployment-for-digital-sovereignty/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-07"
     }
   ]
 }

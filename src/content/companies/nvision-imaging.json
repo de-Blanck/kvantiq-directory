@@ -58,6 +58,24 @@
       "url": "https://quantumcomputingreport.com/nvision-secures-55m-series-b-to-pivot-from-quantum-sensing-to-computing/",
       "title": "NVision Secures $55M Series B to Pivot from Quantum Sensing to Computing — Quantum Computing Report; $120M total raised, POLARIS 10,000x signal gain, PIQC architecture",
       "dateAccessed": "2026-09-03"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+      "title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing — The Quantum Insider",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/08/nvision-appoints-harvard-professor-marko-loncar-advisory-board/",
+      "title": "NVision Appoints Harvard Professor Marko Lončar to Scientific Advisory Board — The Quantum Insider",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/10/nvision-polaris-mri-platform-university-sydney/",
+      "title": "NVision Deploys POLARIS at the University of Sydney to Advance Cardiometabolic Research — The Quantum Insider",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -81,6 +99,27 @@
       "url": "https://www.globenewswire.com/news-release/2026/05/13/3293782/0/en/nvision-expands-from-quantum-sensing-to-quantum-computing-to-accelerate-discovery-and-validation-of-new-therapies.html",
       "source": "GlobeNewswire",
       "date": "2026-05-13"
+    },
+    {
+      "title": "NVision's QOSMOS project selected for Phase 1 of the EuroHPC Quantum Grand Challenge",
+      "excerpt": "NVision Imaging Technologies GmbH's QOSMOS project, focused on molecular spin qubits for molecular simulation and drug discovery, is one of 16 European startup projects selected for Phase 1 of the EuroHPC Joint Undertaking's Quantum Grand Challenge. Each company may receive up to €300,000 over four months under the Horizon Europe-funded programme.",
+      "url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "NVision appoints Harvard professor Marko Lončar to its Scientific Advisory Board",
+      "excerpt": "NVision appointed Marko Lončar, Tiantsai Lin Professor of Electrical Engineering at Harvard University and co-founder of HyperLight, to its Scientific Advisory Board. He will advise on integrating NVision's molecular qubits with photonic integrated circuits for its PIQC architecture.",
+      "url": "https://thequantuminsider.com/2026/12/08/nvision-appoints-harvard-professor-marko-loncar-advisory-board/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "NVision deploys POLARIS at the University of Sydney",
+      "excerpt": "NVision installed its POLARIS parahydrogen-based hyperpolarization platform at Sydney Imaging, the University of Sydney's core research facility, its first deployment in Australia; access will be offered nationally through the National Imaging Facility. Initial studies will focus on cardiometabolic disease, including a preclinical heart-failure study.",
+      "url": "https://thequantuminsider.com/2026/12/10/nvision-polaris-mri-platform-university-sydney/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-10"
     }
   ]
 }

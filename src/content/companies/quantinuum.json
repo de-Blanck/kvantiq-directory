@@ -192,6 +192,24 @@
       "url": "https://www.hpcwire.com/off-the-wire/nvidia-expands-open-source-cuda-q-platform-for-fault-tolerant-quantum-computing/",
       "title": "NVIDIA Expands Open Source CUDA-Q Platform for Fault-Tolerant Quantum Computing — HPCwire",
       "dateAccessed": "2026-09-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/08/wellcome-leap-launches-40-million-quantum-computing-program-to-help-design-safer-and-more-effective-drugs/",
+      "title": "Wellcome Leap Launches $40 Million Quantum Computing Program To Help Design Safer and More Effective Drugs — The Quantum Insider",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://wellcomeleap.org/news/q4bio2_announcement/",
+      "title": "Wellcome Leap Launches $40 Million Quantum Computing Program To Help Design Safer and More Effective Drugs — Wellcome Leap",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/wellcome-leap-launches-40-million-quantum-for-bio-2-0-program-with-ibm-quantinuum-quera-astrazeneca-and-novartis/",
+      "title": "Wellcome Leap Launches $40 Million Quantum for Bio 2.0 Program With IBM, Quantinuum, QuEra, AstraZeneca, and Novartis — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -341,6 +359,13 @@
       "url": "https://thequantuminsider.com/2026/08/12/quantinuum-and-oracle-partner-to-accelerate-hybrid-quantum-compute-adoption-on-oracle-cloud-infrastructure/",
       "source": "The Quantum Insider",
       "date": "2026-08-11"
+    },
+    {
+      "title": "Quantinuum named hardware partner in Wellcome Leap's $40M Quantum for Bio 2.0 programme",
+      "excerpt": "Wellcome Leap launched the $40 million Quantum for Bio 2.0 (Q4Bio 2.0) programme for drug design, with Quantinuum, IBM and QuEra Computing as quantum computing partners providing research teams with hardware access and technical expertise.",
+      "url": "https://thequantuminsider.com/2026/12/08/wellcome-leap-launches-40-million-quantum-computing-program-to-help-design-safer-and-more-effective-drugs/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-08"
     }
   ]
 }

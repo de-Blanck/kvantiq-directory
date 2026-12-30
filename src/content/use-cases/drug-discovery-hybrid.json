@@ -60,6 +60,22 @@
       "title": "Qubit Pharmaceuticals, Sorbonne Université, and Q-CTRL Demonstrate 3D Protein Hydration-Site Prediction on IBM Heron Processors",
       "datePublished": "2026-11-21",
       "dateAccessed": "2026-11-22"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/08/wellcome-leap-launches-40-million-quantum-computing-program-to-help-design-safer-and-more-effective-drugs/",
+      "title": "Wellcome Leap Launches $40 Million Quantum Computing Program To Help Design Safer and More Effective Drugs - The Quantum Insider",
+      "datePublished": "2026-12-08",
+      "dateAccessed": "2026-12-13"
+    }
+  ],
+  "news": [
+    {
+      "title": "Wellcome Leap Launches $40 Million Quantum for Bio 2.0 Programme Focused on Drug Metabolism",
+      "excerpt": "Wellcome Leap launched Q4Bio 2.0, a three-year, $40 million programme to build and validate a hybrid quantum-classical tool predicting where enzymes act on drug molecules and which metabolites form, targeting a 1,000-fold reduction in quantum resources for key benchmark calculations. IBM, Quantinuum and QuEra provide hardware access, with AstraZeneca and Novartis experts defining requirements; abstract submissions open in January 2027.",
+      "url": "https://thequantuminsider.com/2026/12/08/wellcome-leap-launches-40-million-quantum-computing-program-to-help-design-safer-and-more-effective-drugs/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-08"
     }
   ]
 }

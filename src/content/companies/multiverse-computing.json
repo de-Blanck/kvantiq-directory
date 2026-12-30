@@ -83,6 +83,12 @@
       "url": "https://arxiv.org/abs/2611.15250",
       "title": "Multi-head Quantum Neural Networks: Replacing Transformer Blocks with NISQ Modules inside a 30-Billion-Parameter LLM",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://thenextweb.com/news/multiverse-computing-ash-compact-robot-model-edge-pi05",
+      "title": "Multiverse shrinks a leading robot AI model to run on an 8GB board — The Next Web",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -141,6 +147,13 @@
       "url": "https://thequantuminsider.com/2026/11/24/researchers-fit-quantum-circuits-into-a-30-billion-parameter-ai-model/",
       "source": "The Quantum Insider",
       "date": "2026-11-24"
+    },
+    {
+      "title": "Multiverse Computing releases Ash, compressed robot-control models derived from π0.5",
+      "excerpt": "Multiverse Computing released Ash-Droid (1.51 billion parameters) and Ash-Libero (1.46 billion), compressed with its CompactifAI tensor-network method from Physical Intelligence's 3.62-billion-parameter π0.5 vision-language-action model. The models run on an 8 GB NVIDIA Jetson Orin Nano Super; benchmark results are company-reported and simulation-only.",
+      "url": "https://thenextweb.com/news/multiverse-computing-ash-compact-robot-model-edge-pi05",
+      "source": "The Next Web",
+      "date": "2026-12-04"
     }
   ]
 }

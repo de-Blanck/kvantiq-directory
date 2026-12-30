@@ -14,7 +14,7 @@
   "website": "https://www.quobly.io",
   "featured": false,
   "headquarters": "Grenoble, France",
-  "funding": "EUR 134M+ (seed EUR 19M; Series A EUR 115M, June 2026)",
+  "funding": "EUR 159M+ (seed EUR 19M; Series A EUR 140M: EUR 115M June 2026 + EUR 25M extension December 2026)",
   "accessModel": "Hardware development + licensing",
   "products": [
     {
@@ -86,6 +86,24 @@
       "url": "https://quantumcomputingreport.com/quobly-and-cea-leti-strengthen-collaboration-via-fames-pilot-line-to-scale-300-mm-silicon-spin-qubit-platform/",
       "title": "Quobly and CEA-Leti Strengthen Collaboration via FAMES Pilot Line to Scale 300 mm Silicon Spin-Qubit Platform - Quantum Computing Report",
       "dateAccessed": "2026-10-04"
+    },
+    {
+      "type": "url",
+      "url": "https://tech.eu/2026/12/08/quobly-brings-series-a-to-eur140m-to-scale-its-silicon-based-quantum-computers/",
+      "title": "Quobly brings Series A to €140M to scale its silicon-based quantum computers — Tech.eu",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/quobly-expands-series-a-financing-to-e140-million-152-million-usd-ahead-of-q1-2027-cloud-launch-of-alloy-system/",
+      "title": "Quobly Expands Series A Financing to €140 Million ($152 Million USD) Ahead of Q1 2027 Cloud Launch of Alloy System — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-proqcima-sovereign-quantum-computing-programme/",
+      "title": "Alice & Bob, Quandela, and Quobly Advance to Phase 2 of France's PROQCIMA Sovereign Quantum Computing Programme — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -116,6 +134,20 @@
       "url": "https://www.hpcwire.com/off-the-wire/sealsq-and-quobly-sign-5m-deal-to-secure-silicon-quantum-computing-platforms/",
       "source": "HPCwire",
       "date": "2026-07-10"
+    },
+    {
+      "title": "Quobly extends Series A to €140M ahead of Alloy Pioneer cloud launch",
+      "excerpt": "Quobly added €25 million to its Series A, bringing the round to €140 million, with ISALT, ALC Capital and the French Defense Innovation Fund joining. The company said its Alloy Pioneer system would enter testing on OVHcloud's Quantum Platform in late December 2026, with public availability planned for Q1 2027.",
+      "url": "https://tech.eu/2026/12/08/quobly-brings-series-a-to-eur140m-to-scale-its-silicon-based-quantum-computers/",
+      "source": "Tech.eu",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Quobly advances to Phase 2 of France's PROQCIMA programme",
+      "excerpt": "Quobly was one of three companies, with Alice & Bob and Quandela, selected for Phase 2 of PROQCIMA, the French Ministry of Armed Forces' programme to develop fault-tolerant quantum computer prototypes. Phase 2 covers scaled proof-of-concept demonstrations toward a 2032 target of 1,024 logical qubits across two final prototypes.",
+      "url": "https://quantumcomputingreport.com/alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-proqcima-sovereign-quantum-computing-programme/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-11"
     }
   ]
 }

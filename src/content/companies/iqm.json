@@ -181,6 +181,36 @@
       "url": "https://thequantuminsider.com/2026/11/25/iqm-deploy-54-qubit-quantum-computer-south-korea-data-centre/",
       "title": "IQM to Deploy 54-Qubit Quantum Computer at South Korean Data Centre — The Quantum Insider",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/08/iqm-82-5-million-first-nasdaq-helsinki-share-offering/",
+      "title": "IQM Raises EUR 82.5 Million in First Nasdaq Helsinki Share Offering — The Quantum Insider",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/iqm-quantum-computers-raises-eur-82-5-million-89-6-million-usd-in-first-share-offering-on-nasdaq-helsinki/",
+      "title": "IQM Quantum Computers Raises EUR 82.5 Million ($89.6 Million USD) in First Share Offering on Nasdaq Helsinki — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/iqm-and-amd-demonstrate-hybrid-quantum-selected-configuration-interaction-workflow-linking-garnet-qpu-and-instinct-mi300x-gpu/",
+      "title": "IQM and AMD Demonstrate Hybrid Quantum-Selected Configuration Interaction Workflow Linking Garnet QPU and Instinct MI300X GPU — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed/",
+      "title": "IQM Selected to Lead £14 Million ($18.2 Million USD) UK ProQure Consortium for Superconducting Quantum Testbed — Quantum Computing Report",
+      "dateAccessed": "2026-12-13"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+      "title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing — The Quantum Insider",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -372,6 +402,34 @@
       "url": "https://thequantuminsider.com/2026/11/25/iqm-deploy-54-qubit-quantum-computer-south-korea-data-centre/",
       "source": "The Quantum Insider",
       "date": "2026-11-25"
+    },
+    {
+      "title": "IQM raises EUR 82.5 million in first share offering on Nasdaq Helsinki",
+      "excerpt": "IQM raised EUR 82.5 million in gross proceeds by placing 10.5 million new shares (about 5.5% of outstanding shares) with institutional investors through an accelerated bookbuilding, its first equity raise since its July 2026 dual listing; existing shareholder Ilmarinen subscribed EUR 55 million. IQM said proceeds will fund R&D, commercial operations and expansion of processor fabrication in Espoo.",
+      "url": "https://thequantuminsider.com/2026/12/08/iqm-82-5-million-first-nasdaq-helsinki-share-offering/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "IQM and AMD demonstrate hybrid QSCI chemistry workflow linking IQM Garnet and an AMD Instinct MI300X GPU",
+      "excerpt": "IQM and AMD demonstrated a cloud-connected quantum-selected configuration interaction (QSCI) workflow in which the 20-qubit IQM Garnet processor samples electronic configurations and a single AMD Instinct MI300X GPU diagonalizes the resulting subspace Hamiltonian. The workflow was validated on stretched H2 and benchmarked on a 20-qubit, 10-atom hydrogen chain.",
+      "url": "https://quantumcomputingreport.com/iqm-and-amd-demonstrate-hybrid-quantum-selected-configuration-interaction-workflow-linking-garnet-qpu-and-instinct-mi300x-gpu/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "IQM to lead FabriQ consortium under UK ProQure Phase 1",
+      "excerpt": "IQM was selected to lead FabriQ, a nine-member consortium awarded a two-year contract of about £14 million (including VAT) by Innovate UK under Phase 1 of the UK ProQure programme. The consortium will build a programmable superconducting quantum computing testbed in the UK based on IQM's processor architecture and error-correction code concepts.",
+      "url": "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "IQM's QC-Stride project among 16 selected for Phase 1 of the EuroHPC Quantum Grand Challenge",
+      "excerpt": "IQM's QC-Stride project is one of 16 European startup projects selected for Phase 1 of the EuroHPC Joint Undertaking's Quantum Grand Challenge, funded through Horizon Europe with a total budget of about €4 million. Each company may receive up to €300,000 over four months to develop technical, benchmarking and financing roadmaps.",
+      "url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-01"
     }
   ]
 }

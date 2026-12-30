@@ -142,6 +142,12 @@
       "url": "https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing/",
       "title": "Pasqal Leads European Defence Fund Project on Fault-Tolerant Quantum Computing",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://thequantuminsider.com/2026/12/07/pasqal-quantum-processors-qbraid-platform-integration/",
+      "title": "Pasqal Integrates Quantum Processors into qBraid Platform — The Quantum Insider",
+      "dateAccessed": "2026-12-13"
     }
   ],
   "news": [
@@ -312,6 +318,13 @@
       "url": "https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing/",
       "source": "The Quantum Insider",
       "date": "2026-11-24"
+    },
+    {
+      "title": "Pasqal makes its neutral-atom QPU available on the qBraid platform",
+      "excerpt": "Pasqal's Orion Beta (FC1) neutral-atom processor and its emulators are now accessible through qBraid's cloud platform using existing qBraid accounts and credits. The integration extends a collaboration that began in 2022, when Pasqal's Pulser SDK was made available on qBraid for design and simulation only.",
+      "url": "https://thequantuminsider.com/2026/12/07/pasqal-quantum-processors-qbraid-platform-integration/",
+      "source": "The Quantum Insider",
+      "date": "2026-12-07"
     }
   ]
 }

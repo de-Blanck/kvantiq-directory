@@ -38,6 +38,21 @@
       "type": "website",
       "url": "https://www.eurohpc-ju.europa.eu/quantum-technologies/quantum-technologies-flagship_en",
       "title": "The Quantum Technologies Flagship - European High Performance Computing Joint Undertaking"
+    },
+    {
+      "type": "website",
+      "url": "https://qt.eu/news/2026/quantum-europe-SRIA-2035-is-out.php",
+      "title": "Quantum Europe 2035: The SRIA for quantum technologies is out! — Quantum Flagship",
+      "dateAccessed": "2026-12-13"
+    }
+  ],
+  "news": [
+    {
+      "title": "Quantum Flagship publishes Strategic Research and Industry Agenda (SRIA) 2035",
+      "excerpt": "The Quantum Flagship released its updated Strategic Research and Industry Agenda, extending the 2024 SRIA 2030 to 2035, and delivered it to the European Commission at EQTC 2026 in Dublin. It contains six technology roadmaps and six transversal chapters, with 2035 targets including 1,000 logical qubits and quantum-secure networks with secret key rates above 10 Mbps.",
+      "url": "https://qt.eu/news/2026/quantum-europe-SRIA-2035-is-out.php",
+      "source": "Quantum Flagship",
+      "date": "2026-12-01"
     }
   ]
 }
