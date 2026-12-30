@@ -54,6 +54,20 @@
       "url": "https://quantumcomputingreport.com/orca-computing-launches-pt-3-photonic-quantum-system-in-london-for-hybrid-ai-and-industrial-optimization/",
       "title": "ORCA Computing Launches PT-3 Photonic Quantum System in London for Hybrid AI and Industrial Optimization - Quantum Computing Report",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+      "title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation — GOV.UK",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
+      "title": "UK Government Awards Over £140 Million ($181.8 Million USD) Across 11 Quantum Computing Firms Under ProQure Phase 1 — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
     }
   ],
   "news": [
@@ -63,6 +77,13 @@
       "url": "https://thequantuminsider.com/2025/06/11/orca-computing-delivers-first-photonic-quantum-computing-system-to-uks-national-quantum-computing-centre/",
       "source": "The Quantum Insider",
       "date": "2025-06-11"
+    },
+    {
+      "title": "ORCA Computing selected for UK ProQure Phase 1 to build a photonic quantum testbed",
+      "excerpt": "ORCA Computing is one of 11 UK-based companies contracted under Phase 1 of the UK government's ProQure programme, which shares £140 million and is delivered by UKRI with the National Quantum Computing Centre and the National Physical Laboratory. With UK partners, ORCA will develop a photonic quantum computing testbed based on a deterministic gate approach, connected to the UK's supercomputer network.",
+      "url": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-05"
     }
   ]
 }

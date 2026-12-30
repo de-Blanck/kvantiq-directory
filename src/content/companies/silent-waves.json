@@ -17,7 +17,7 @@
   "featured": false,
   "headquarters": "Grenoble, France",
   "employees": "11-25",
-  "funding": "EIC Transition grant (~€2.5M); partner in SUPREME EU consortium (€25M, 23 members)",
+  "funding": "€8M first external equity round (Dec 2026, led by Pléiade Venture and French Tech Seed/Bpifrance); EIC Transition grant (~€2.5M); partner in SUPREME EU consortium (€25M, 23 members)",
   "accessModel": "Hardware sales (cryogenic amplifiers)",
   "products": [
     {
@@ -52,6 +52,20 @@
       "url": "https://qt.eu/news/2025/2025-03-18_quantum-tech-companies-chosen-in-latest-EIC-round",
       "title": "Quantum tech companies chosen in latest EIC Transition round (EU Quantum Flagship, March 2025)",
       "dateAccessed": "2026-03-21"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/silent-waves-raises-e8-million-8-65-million-usd-to-expand-cryogenic-quantum-amplifier-production-capacity-by-5x/",
+      "title": "Silent Waves Raises €8 Million ($8.65 Million USD) to Expand Cryogenic Quantum Amplifier Production Capacity by 5× — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-03"
+    },
+    {
+      "type": "press-release",
+      "url": "https://thequantuminsider.com/2026/12/03/silent-waves-secures-e8-million-to-expand-production-capacity/",
+      "title": "Silent Waves Secures €8 Million to Expand Production Capacity — The Quantum Insider (press release)",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-03"
     }
   ],
   "news": [
@@ -68,6 +82,13 @@
       "url": "https://www.silent-waves.com",
       "source": "silent-waves.com",
       "date": "2026-03-13"
+    },
+    {
+      "title": "Silent Waves raises €8 million to build L'Arsenal cleanroom and expand TWPA production fivefold",
+      "excerpt": "Silent Waves closed an €8 million round led by Pléiade Venture and the French Tech Seed fund (managed by Bpifrance), with BNP Paribas Développement, the Avenir Industrie Auvergne-Rhône-Alpes fund and C2AD participating. It is the company's first outside investment. The money funds L'Arsenal, a cleanroom near Grenoble due for completion in 2027 that is to increase its travelling-wave parametric amplifier production capacity fivefold.",
+      "url": "https://quantumcomputingreport.com/silent-waves-raises-e8-million-8-65-million-usd-to-expand-cryogenic-quantum-amplifier-production-capacity-by-5x/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-03"
     }
   ]
 }

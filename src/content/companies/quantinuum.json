@@ -192,6 +192,41 @@
       "url": "https://www.hpcwire.com/off-the-wire/nvidia-expands-open-source-cuda-q-platform-for-fault-tolerant-quantum-computing/",
       "title": "NVIDIA Expands Open Source CUDA-Q Platform for Fault-Tolerant Quantum Computing — HPCwire",
       "dateAccessed": "2026-09-20"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/",
+      "title": "Quantinuum Demonstrates Real-Time GPU-Decoded Universal Fault-Tolerant Computation on 98-Qubit Helios Processor — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-02"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.02257",
+      "title": "Real-time decoding of quantum kirigami for fast computation with a high-rate code — arXiv:2612.02257",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-01"
+    },
+    {
+      "type": "press-release",
+      "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+      "title": "Quantinuum demonstrates first fault-tolerant quantum computation enabled by real-time GPU decoding — Quantinuum",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-02"
+    },
+    {
+      "type": "website",
+      "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+      "title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation — GOV.UK (DBIST)",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane/",
+      "title": "Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
     }
   ],
   "news": [
@@ -341,6 +376,20 @@
       "url": "https://thequantuminsider.com/2026/08/12/quantinuum-and-oracle-partner-to-accelerate-hybrid-quantum-compute-adoption-on-oracle-cloud-infrastructure/",
       "source": "The Quantum Insider",
       "date": "2026-08-11"
+    },
+    {
+      "title": "Quantinuum demonstrates universal fault-tolerant logical computation guided by real-time GPU decoding on Helios",
+      "excerpt": "Quantinuum ran a universal fault-tolerant logical computation on its 98-qubit Helios processor with real-time decoding on an NVIDIA Grace Hopper GPU connected via NVQLink. The experiment used Bring's [[30,8,3]] code, which encodes eight logical qubits in 30 physical qubits. In a logical benchmarking experiment, GPU decoding reduced the effective logical error rate per layer from 10.79% to 0.719%.",
+      "url": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Quantinuum awarded UK ProQure contract for trapped-ion testbed with Nu Quantum and Riverlane",
+      "excerpt": "Quantinuum was selected under Phase 1 of the UK government's ProQure programme to build and operate a trapped-ion development testbed based on the QCCD architecture used in Helios, with Nu Quantum (networking) and Riverlane (error correction). The company said it intends to expand its UK R&D, where it employs more than 200 people across London, Cambridge and Oxford.",
+      "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+      "source": "GOV.UK",
+      "date": "2026-12-05"
     }
   ]
 }

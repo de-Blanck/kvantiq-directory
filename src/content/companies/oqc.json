@@ -83,6 +83,27 @@
       "url": "https://quantumcomputingreport.com/altera-oqc-and-nvidia-demonstrate-direct-rf-fpga-quantum-system-controller-reference-design-at-sc26/",
       "title": "Altera, OQC, and NVIDIA Demonstrate Direct-RF FPGA Quantum System Controller Reference Design at SC26 - Quantum Computing Report",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "website",
+      "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+      "title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation — GOV.UK (DBIST)",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/oxford-quantum-circuits-selected-for-uk-proqure-program-to-deploy-dual-rail-superconducting-testbed-at-nqcc/",
+      "title": "Oxford Quantum Circuits Selected for UK ProQure Program to Deploy Dual-Rail Superconducting Testbed at NQCC — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
+    },
+    {
+      "type": "press-release",
+      "url": "https://oqc.tech/company/newsroom/procure-contract-win",
+      "title": "OQC ProQure contract win — OQC newsroom",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
     }
   ],
   "news": [
@@ -127,6 +148,13 @@
       "url": "https://sifted.eu/articles/oxford-quantum-circuits-series-c",
       "source": "Sifted",
       "date": "2026-06-03"
+    },
+    {
+      "title": "OQC wins UK ProQure contract to deploy dual-rail superconducting testbed at NQCC with Riverlane and Phasecraft",
+      "excerpt": "OQC was awarded a Phase 1 contract under the UK government's ProQure programme to deploy its dual-rail qubit testbed at the National Quantum Computing Centre. Delivered with Riverlane and Phasecraft, the project is designed to demonstrate quantum error correction and validate early fault-tolerant applications, including Phasecraft materials-modelling algorithms.",
+      "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+      "source": "GOV.UK",
+      "date": "2026-12-05"
     }
   ]
 }

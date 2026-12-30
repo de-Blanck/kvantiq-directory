@@ -55,6 +55,27 @@
       "title": "QuTech Spinout Q*Bird Rebrands to Falqon Systems to Commercialize Quantum Secure Networks",
       "datePublished": "2026-09-16",
       "dateAccessed": "2026-11-22"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/falqon-systems-leads-e7-45-million-8-05-million-usd-eu-funded-empress-q-consortium-to-industrialize-qkd-for-telecom-networks/",
+      "title": "Falqon Systems Leads €7.45 Million ($8.05 Million USD) EU-Funded EMPRESS-Q Consortium to Industrialize QKD for Telecom Networks — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-03"
+    },
+    {
+      "type": "url",
+      "url": "https://www.ait.ac.at/en/news-events/single-view/detail/10071?cHash=3e93c20686d87be43755050aa1bea4f5",
+      "title": "EMPRESS-Q: AIT advances the integration of quantum-secure technologies into European telecommunications networks — AIT Austrian Institute of Technology",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-02"
+    },
+    {
+      "type": "press-release",
+      "url": "https://www.falqonsystems.com/resources/falqon-systems-to-lead-the-7-5-million-empress-q-project-to-accelerate-qkd-integration-into-european-telecom-networks/",
+      "title": "Falqon Systems to lead the €7.5 Million EMPRESS-Q project to accelerate QKD integration into European telecom networks — Falqon Systems",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-01"
     }
   ],
   "news": [
@@ -64,6 +85,13 @@
       "url": "https://thequantuminsider.com/2026/01/12/qbird-eic-funding-mdi-qkd-europe/",
       "source": "The Quantum Insider",
       "date": "2026-01-12"
+    },
+    {
+      "title": "Falqon Systems (formerly Q*Bird) coordinates €7.5M EU EMPRESS-Q QKD project",
+      "excerpt": "Falqon Systems, formerly Q*Bird, coordinates EMPRESS-Q, a three-year EU-funded project running from October 2026 to September 2029 with a budget of about €7.5 million. The five-partner consortium from the Netherlands, Austria and Malta (Falqon Systems, Demcon, AIT, XBC-Digital and Merqury Cybersecurity) aims to develop market-ready QKD systems for existing telecom and data-centre networks.",
+      "url": "https://quantumcomputingreport.com/falqon-systems-leads-e7-45-million-8-05-million-usd-eu-funded-empress-q-consortium-to-industrialize-qkd-for-telecom-networks/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-01"
     }
   ]
 }

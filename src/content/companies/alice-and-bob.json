@@ -137,6 +137,41 @@
       "title": "Shor's algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days (IACR ePrint 2026/2665)",
       "datePublished": "2026-10-29",
       "dateAccessed": "2026-11-22"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/alice-bob-achieves-sub-microsecond-continuous-stream-gpu-decoding-for-cat-qubits-over-nvidia-nvqlink/",
+      "title": "Alice & Bob Achieves Sub-Microsecond Continuous-Stream GPU Decoding for Cat Qubits Over NVIDIA NVQLink — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-01"
+    },
+    {
+      "type": "website",
+      "url": "https://alice-bob.com/blog/gpu-decoding-ldpc-cat-codes-nvidia-nvqlink/",
+      "title": "GPU decoding of LDPC-cat codes over NVIDIA NVQLink — Alice & Bob blog",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-01"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/alice-bob-collaborates-with-hpe-on-cray-supercomputer-integration-and-joins-quantum-scaling-alliance/",
+      "title": "Alice & Bob Collaborates with HPE on Cray Supercomputer Integration and Joins Quantum Scaling Alliance — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-03"
+    },
+    {
+      "type": "press-release",
+      "url": "https://alice-bob.com/newsroom/alice-bob-announces-strategic-collaboration-with-hpe-and-joins-quantum-scaling/",
+      "title": "Alice & Bob Announces Strategic Collaboration with HPE and Joins Quantum Scaling Alliance — Alice & Bob",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-03"
+    },
+    {
+      "type": "press-release",
+      "url": "https://thequantuminsider.com/2026/12/03/alice-and-bob-joins-hpe-quantum-scaling-alliance/",
+      "title": "Alice & Bob Joins HPE-Led Quantum Scaling Alliance — The Quantum Insider (press release)",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-03"
     }
   ],
   "news": [
@@ -258,6 +293,20 @@
       "url": "https://thequantuminsider.com/2026/08/12/alice-bob-partners-europe-first-doctoral-network-quantum-error-correction/",
       "source": "The Quantum Insider",
       "date": "2026-08-12"
+    },
+    {
+      "title": "Alice & Bob demonstrates sub-microsecond continuous-stream GPU decoding over NVIDIA NVQLink",
+      "excerpt": "Alice & Bob reported real-time, continuous-stream decoding of LDPC-cat error-correction codes on an NVIDIA RTX 4000 Ada GPU linked to a Quantum Machines OPX1000 controller over NVIDIA NVQLink. In streams of about 1,000 rounds with simulated errors, codes protecting up to 26 logical qubits were decoded in 0.38 µs to 0.96 µs per round, including the controller-to-GPU link, at a physical error rate of 1×10⁻³.",
+      "url": "https://quantumcomputingreport.com/alice-bob-achieves-sub-microsecond-continuous-stream-gpu-decoding-for-cat-qubits-over-nvidia-nvqlink/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Alice & Bob joins HPE-led Quantum Scaling Alliance and starts HPC integration collaboration with HPE",
+      "excerpt": "Alice & Bob joined the Quantum Scaling Alliance, a coalition launched by HPE in 2025. The company will also work with HPE on integrating its cat-qubit systems with HPE's HPC, AI, networking and storage infrastructure, including interfaces for compilation, error decoding, calibration and runtime control.",
+      "url": "https://quantumcomputingreport.com/alice-bob-collaborates-with-hpe-on-cray-supercomputer-integration-and-joins-quantum-scaling-alliance/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-03"
     }
   ]
 }

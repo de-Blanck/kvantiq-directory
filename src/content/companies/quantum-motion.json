@@ -84,6 +84,27 @@
       "url": "https://quantumcomputingreport.com/quantum-motion-and-nvidia-integrate-cuda-q-backend-into-quiche-for-end-to-end-quantum-chemistry-workflows/",
       "title": "Quantum Motion and NVIDIA Integrate CUDA-Q Backend into QUICHE - Quantum Computing Report",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/quantum-motion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-deploy-next-generation-silicon-spin-quantum-computer-at-nqcc/",
+      "title": "Quantum Motion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Deploy Next-Generation Silicon Spin Quantum Computer at NQCC — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
+    },
+    {
+      "type": "website",
+      "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+      "title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation — GOV.UK (DBIST)",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
+    },
+    {
+      "type": "press-release",
+      "url": "https://quantummotion.com/quantum-motion-wins-14-million-contract-by-innovate-uk-to-deliver-worlds-most-advanced-quantum-computer-based-on-silicon-transistor-technology/",
+      "title": "Quantum Motion wins £14 million contract by Innovate UK — Quantum Motion",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-05"
     }
   ],
   "news": [
@@ -135,6 +156,13 @@
       "url": "https://quantumcomputingreport.com/quantum-motion-and-nvidia-integrate-cuda-q-backend-into-quiche-for-end-to-end-quantum-chemistry-workflows/",
       "source": "Quantum Computing Report",
       "date": "2026-11-20"
+    },
+    {
+      "title": "Quantum Motion wins £14 million UK ProQure contract for second silicon spin quantum computer at NQCC",
+      "excerpt": "Quantum Motion was awarded a £14 million contract by Innovate UK under Phase 1 of the UK government's ProQure programme to deliver a second silicon spin quantum computer to the National Quantum Computing Centre. The system will be manufactured with industrial silicon processes, and work with partners including Phasecraft, Johnson Matthey and QinetiQ will focus on materials, battery and chemistry benchmarks.",
+      "url": "https://quantumcomputingreport.com/quantum-motion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-deploy-next-generation-silicon-spin-quantum-computer-at-nqcc/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-05"
     }
   ]
 }

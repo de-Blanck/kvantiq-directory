@@ -90,6 +90,41 @@
       "url": "https://thequantuminsider.com/2026/09/29/xanadu-bluefors-cryogenic-infrastructure-utility-scale-quantum/",
       "title": "Xanadu and Bluefors Develop Cryogenic Infrastructure for Utility-Scale Quantum Computing - The Quantum Insider",
       "dateAccessed": "2026-11-20"
+    },
+    {
+      "type": "url",
+      "url": "https://thenextweb.com/news/devco-bluefors-1-1bn-continuation-fund",
+      "title": "DevCo raises €1.1bn fund to grow Finnish quantum cooling firm Bluefors — The Next Web",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-03"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/devco-partners-raises-e1-1-billion-1-19-billion-usd-continuation-fund-to-back-bluefors-expansion/",
+      "title": "DevCo Partners Raises €1.1 Billion (1.19 Billion USD) Continuation Fund to Back Bluefors Expansion — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-03"
+    },
+    {
+      "type": "press-release",
+      "url": "https://bluefors.com/news/devco-raises-1-1-billion-to-back-bluefors-next-chapter-in-quantum-future/",
+      "title": "DevCo Raises €1.1 Billion to Back Bluefors' Next Chapter — Bluefors",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-03"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/bluefors-integrates-yquantum-12-channel-cryogenic-filter-arrays-into-quantum-i-o-wiring/",
+      "title": "Bluefors Integrates YQuantum 12-Channel Cryogenic Filter Arrays into Quantum I/O Wiring — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-03"
+    },
+    {
+      "type": "press-release",
+      "url": "https://bluefors.com/news/yquantum-high-density-filtering-solutions-now-available-through-bluefors/",
+      "title": "YQuantum High-Density Filtering Solutions Now Available Through Bluefors — Bluefors",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-03"
     }
   ],
   "news": [
@@ -120,6 +155,20 @@
       "url": "https://www.hpcwire.com/off-the-wire/bluefors-joins-chicago-quantum-exchange-to-support-quantum-infrastructure-and-workforce-development/",
       "source": "HPCwire",
       "date": "2026-05-07"
+    },
+    {
+      "title": "DevCo Partners raises €1.1 billion continuation fund to remain majority owner of Bluefors",
+      "excerpt": "DevCo Partners raised €1.1 billion in a single-asset continuation fund, led by Blackstone Strategic Partners and Coller EQT, through which it remains majority owner of Bluefors; founders Rob Blaauwgeers and Pieter Vorselman keep significant stakes. Bluefors' annual revenue has roughly tripled since 2021 to about €240 million, and its installed base is close to 2,000 systems.",
+      "url": "https://thenextweb.com/news/devco-bluefors-1-1bn-continuation-fund",
+      "source": "The Next Web",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Bluefors adds YQuantum 12-channel filter arrays to its Quantum I/O wiring portfolio",
+      "excerpt": "Bluefors now offers Swiss supplier YQuantum's HD Filter Array, which integrates 12 low-pass and infrared filter channels in one package, as part of its Quantum I/O offering for high-density flux-control wiring in Bluefors side-loading systems.",
+      "url": "https://quantumcomputingreport.com/bluefors-integrates-yquantum-12-channel-cryogenic-filter-arrays-into-quantum-i-o-wiring/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-03"
     }
   ]
 }

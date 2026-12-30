@@ -63,6 +63,29 @@
       "url": "https://www.hpcwire.com/off-the-wire/ionq-and-partners-report-ai-method-for-scaling-hybrid-quantum-optimization/",
       "title": "IonQ and Partners Report AI Method for Scaling Hybrid Quantum Optimization",
       "dateAccessed": "2026-09-20"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.04502",
+      "title": "Combinatorial optimization with Majorana fermions (Gince, Zubair, Awan, Kourtis) — arXiv",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-02"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/universite-de-sherbrooke-researchers-scale-free-fermion-quantum-surrogates-to-100000-qubits-for-optimization-and-machine-learning-benchmarks/",
+      "title": "Université de Sherbrooke Researchers Scale Free-Fermion Quantum Surrogates to 100,000 Qubits for Optimization and Machine Learning Benchmarks — Quantum Computing Report",
+      "dateAccessed": "2026-12-06",
+      "datePublished": "2026-12-04"
+    }
+  ],
+  "news": [
+    {
+      "title": "Université de Sherbrooke Benchmarks Majorana-Fermion QAOA Surrogates on MaxCut up to 100,000 Vertices",
+      "excerpt": "Researchers at Université de Sherbrooke and collaborators introduced Majorana QAOA (γQAOA), which represents the QAOA state as a bounded superposition of fermionic Gaussian states to give a polynomial-time classical surrogate, and a Majorana mean-field (γMF) solver, benchmarking both against QAOA, the Goemans-Williamson (GW) algorithm and ADAPT-Clifford on MaxCut. γMF scaled to graphs with 10^5 vertices and outperformed GW on dense graphs, while GW led after local-search post-processing and was always better on sparse graphs.",
+      "url": "https://quantumcomputingreport.com/universite-de-sherbrooke-researchers-scale-free-fermion-quantum-surrogates-to-100000-qubits-for-optimization-and-machine-learning-benchmarks/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-04"
     }
   ]
 }
