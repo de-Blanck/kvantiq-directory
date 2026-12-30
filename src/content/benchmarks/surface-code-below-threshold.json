@@ -100,6 +100,20 @@
       "url": "https://quantumcomputingreport.com/usc-and-quantum-elements-demonstrate-surface-code-scaling-on-ibm-heavy-hex-processors/",
       "title": "USC and Quantum Elements Demonstrate Surface Code Scaling on IBM Heavy-Hex Processors",
       "dateAccessed": "2026-09-20"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.31343",
+      "title": "Flexible quantum error correction in silicon (arXiv, 2026-12-18)",
+      "datePublished": "2026-12-18",
+      "dateAccessed": "2026-12-27"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor/",
+      "title": "IBM Silicon Spin Qubit Team Demonstrates Multi-Code QEC and Sub-ppm Repetition Codes on 18-Qubit Processor (Quantum Computing Report, 2026-12-21)",
+      "datePublished": "2026-12-21",
+      "dateAccessed": "2026-12-27"
     }
   ],
   "news": [
@@ -116,6 +130,13 @@
       "url": "https://arxiv.org/abs/2607.25941",
       "source": "arXiv",
       "date": "2026-07-30"
+    },
+    {
+      "title": "IBM silicon spin-qubit team runs multi-round surface, color and Shor-code QEC on an 18-qubit exchange-only processor",
+      "excerpt": "IBM's silicon spin-qubit team reported repeated error correction with surface, color and concatenated (Shor) codes on a 54-dot Si/SiGe chip hosting up to 18 qubits. The distance-3 surface code reached about 1.67% logical error per round, and projections to larger surface codes on the same layout give Lambda of 0.89-0.97, i.e. still above threshold, while a distance-9 repetition code fell below one logical error per million rounds.",
+      "url": "https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-21"
     }
   ]
 }

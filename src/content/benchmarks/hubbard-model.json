@@ -49,6 +49,13 @@
       "type": "url",
       "url": "https://research.ibm.com/publications/variational-quantum-simulation-of-the-fermi-hubbard-model",
       "title": "Variational quantum simulation of the Fermi-Hubbard model"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.37285",
+      "title": "Sample-Based Quantum Diagonalization of Similarity-Transformed Hamiltonians for Strongly Correlated Systems (arXiv, 2026-12-22)",
+      "datePublished": "2026-12-22",
+      "dateAccessed": "2026-12-27"
     }
   ],
   "news": [
@@ -58,6 +65,13 @@
       "url": "https://quantum-journal.org/papers/q-2025-05-20-1748/",
       "source": "Quantum journal",
       "date": "2025-05-20"
+    },
+    {
+      "title": "Transcorrelated SQD cuts Hubbard-model energy errors by 1-3 orders of magnitude on IBM hardware",
+      "excerpt": "Ricci and Dobrautz combine the transcorrelated similarity transformation of the Hubbard Hamiltonian with sample-based quantum diagonalization, extending SQD to non-Hermitian Hamiltonians. On IBM processors with up to 44 qubits, TC-SQD lowered the error of standard SQD by one to three orders of magnitude for Hubbard rings up to 22 sites and 2D clusters up to 18 sites, without extra quantum resources.",
+      "url": "https://arxiv.org/abs/2612.37285",
+      "source": "arXiv",
+      "date": "2026-12-22"
     }
   ]
 }

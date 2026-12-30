@@ -15,7 +15,7 @@
   "free": true,
   "language": "Python",
   "provider": "Pasqal",
-  "lastUpdated": "2026",
+  "lastUpdated": "2026-12-21",
   "maturity": "stable",
   "communitySize": "~200 GitHub stars",
   "sources": [
@@ -40,6 +40,22 @@
       "type": "doi",
       "url": "https://quantum-journal.org/papers/q-2022-01-24-629/",
       "title": "Pulser: An open-source package for the design of pulse sequences in programmable neutral-atom arrays"
+    },
+    {
+      "type": "url",
+      "url": "https://pypi.org/project/pulser/1.10.3/",
+      "title": "pulser 1.10.3 (PyPI, 2026-12-21)",
+      "datePublished": "2026-12-21",
+      "dateAccessed": "2026-12-27"
+    }
+  ],
+  "news": [
+    {
+      "title": "Pulser 1.10.3 released",
+      "excerpt": "Pasqal released Pulser 1.10.3 on 21 December 2026, a fix-only release. It makes DetuningMap hashing consistent with integer behaviour and corrects an erroneous register error message in the noise table.",
+      "url": "https://github.com/pasqal-io/Pulser/releases/tag/v1.10.3",
+      "source": "GitHub (Pasqal)",
+      "date": "2026-12-21"
     }
   ]
 }

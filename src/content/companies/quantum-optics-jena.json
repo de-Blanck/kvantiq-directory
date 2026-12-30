@@ -46,6 +46,13 @@
       "type": "press-release",
       "url": "https://www.iof.fraunhofer.de/en/pressrelease/2021/quantum-optics-jena.html",
       "title": "Quantum Optics Jena: Fraunhofer IOF technology start-up"
+    },
+    {
+      "type": "url",
+      "url": "https://divqsec.de/2026/12/08/divqsec-veroffentlicht-positionspapier-zum-hybriden-einsatz-von-pqc-und-qkd/",
+      "title": "DIVQSec veröffentlicht Positionspapier zum hybriden Einsatz von PQC und QKD (DIVQSec, 2026-12-08)",
+      "datePublished": "2026-12-08",
+      "dateAccessed": "2026-12-27"
     }
   ],
   "news": [
@@ -62,6 +69,13 @@
       "url": "https://www.bm-t.de/en/2024-en/quantum-optics-jena-secures-e8-5-million-in-series-a-funding-to-revolutionize-secure-communications/",
       "source": "bm|t",
       "date": "2024-09-12"
+    },
+    {
+      "title": "Quantum Optics Jena co-authors DIVQSec position paper on phased hybrid PQC and QKD deployment",
+      "excerpt": "German industry association DIVQSec published a position paper recommending phased, hybrid deployment of post-quantum cryptography and quantum key distribution. Quantum Optics Jena is one of 11 contributing organisations, alongside Adva Network Security, Bundesdruckerei, KEEQuant, OHB System, Rohde & Schwarz and TÜV Informationstechnik.",
+      "url": "https://quantumcomputingreport.com/german-industry-association-divqsec-publishes-position-paper-advocating-phased-hybrid-pqc-and-qkd-deployment/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-19"
     }
   ]
 }

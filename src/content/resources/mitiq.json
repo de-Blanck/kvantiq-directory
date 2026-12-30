@@ -15,7 +15,7 @@
   "free": true,
   "language": "Python",
   "provider": "Unitary Foundation",
-  "lastUpdated": "2026",
+  "lastUpdated": "2026-12-21",
   "maturity": "stable",
   "communitySize": "~350 GitHub stars",
   "sources": [
@@ -35,6 +35,22 @@
       "type": "doi",
       "url": "https://quantum-journal.org/papers/q-2022-08-11-774/",
       "title": "Mitiq: A software package for error mitigation on noisy quantum computers"
+    },
+    {
+      "type": "url",
+      "url": "https://pypi.org/project/mitiq/1.2.0/",
+      "title": "mitiq 1.2.0 (PyPI, 2026-12-21)",
+      "datePublished": "2026-12-21",
+      "dateAccessed": "2026-12-27"
+    }
+  ],
+  "news": [
+    {
+      "title": "Mitiq 1.2.0 released with faster LRE coefficients and Qiskit bitstring-order change",
+      "excerpt": "Unitary Foundation released Mitiq 1.2.0 on 21 December 2026, comprising 90 merged pull requests from 23 contributors. Qiskit sample_bitstrings now returns columns in increasing qubit order by default, layerwise Richardson extrapolation coefficients are computed faster, and PEC accepts Qiskit circuits and OpenQASM 2.0 strings for amplitude-damping representations.",
+      "url": "https://github.com/unitaryfoundation/mitiq/releases/tag/v1.2.0",
+      "source": "GitHub (Unitary Foundation)",
+      "date": "2026-12-21"
     }
   ]
 }

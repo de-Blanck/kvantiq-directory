@@ -82,6 +82,13 @@
       "url": "https://thequantuminsider.com/2026/07/31/ibm-university-of-chicago-verified-logical-quantum-computation/",
       "title": "IBM and University of Chicago Demonstrate Verified Logical Quantum Computation - The Quantum Insider",
       "dateAccessed": "2026-08-02"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.34989",
+      "title": "On the complexity of random circuit sampling under general single-qubit noise (arXiv, 2026-12-21)",
+      "datePublished": "2026-12-21",
+      "dateAccessed": "2026-12-27"
     }
   ],
   "news": [
@@ -105,6 +112,13 @@
       "url": "https://arxiv.org/abs/2607.25941",
       "source": "arXiv",
       "date": "2026-07-30"
+    },
+    {
+      "title": "Complexity transition for noisy random circuit sampling extended to general (nonunital) single-qubit noise",
+      "excerpt": "Go, Jeong, Oh and Lim give polynomial-time classical samplers for noisy random circuits under general single-qubit noise characterized by dissipation and bias, on 1D chains, 2D grids and random matchings. Under complexity assumptions they place the transition to classical tractability at dissipation of order 1/(nd), matching the depolarizing-noise scale that underlies RCS phase-transition analyses.",
+      "url": "https://arxiv.org/abs/2612.34989",
+      "source": "arXiv",
+      "date": "2026-12-21"
     }
   ]
 }

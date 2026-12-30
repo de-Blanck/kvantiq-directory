@@ -60,6 +60,36 @@
       "title": "Qubit Pharmaceuticals, Sorbonne Université, and Q-CTRL Demonstrate 3D Protein Hydration-Site Prediction on IBM Heron Processors",
       "datePublished": "2026-11-21",
       "dateAccessed": "2026-11-22"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2610.23108",
+      "title": "Multiscale Quantum-Classical Simulation of Protein Autoproteolysis in a Million-Atom Membrane Environment (arXiv:2610.23108, 2026-10-16)",
+      "datePublished": "2026-10-16",
+      "dateAccessed": "2026-12-27"
+    },
+    {
+      "type": "press-release",
+      "url": "https://iqm.tech/blog/52-qubits-one-million-atoms/",
+      "title": "52 qubits, one million atoms — IQM blog on ADGRG1 hybrid simulation at LRZ (IQM, 2026-12-22)",
+      "datePublished": "2026-12-22",
+      "dateAccessed": "2026-12-27"
+    },
+    {
+      "type": "url",
+      "url": "https://quantumcomputingreport.com/iqm-qmatter-ucl-lrz-and-nvidia-run-52-qubit-iterative-qsci-inside-million-atom-drug-target-simulation/",
+      "title": "IQM, QMatter, UCL, LRZ, and NVIDIA Run 52-Qubit Iterative QSCI Inside Million-Atom Drug-Target Simulation (Quantum Computing Report, 2026-12-22)",
+      "datePublished": "2026-12-22",
+      "dateAccessed": "2026-12-27"
+    }
+  ],
+  "news": [
+    {
+      "title": "IQM, UCL, LRZ, QMatter and NVIDIA Run 52-Qubit Iterative QSCI Within Million-Atom Simulation of Drug-Target Receptor ADGRG1",
+      "excerpt": "A team from UCL, TUM, LRZ, LMU, QMatter, NVIDIA, Evotec, the University of Toronto and IQM modelled the self-cleavage reaction of the adhesion GPCR ADGRG1 in a 1.17-million-atom membrane system, treating a 175-atom reactive region with iterative quantum-selected configuration interaction on 52 qubits of IQM's 54-qubit Euro-Q-Exa at LRZ. Error mitigation cut total-energy error about tenfold to 3.0–4.2 kcal/mol, and reaction barriers matched classical heat-bath CI to within about 1 kcal/mol; the authors do not claim quantum advantage.",
+      "url": "https://quantumcomputingreport.com/iqm-qmatter-ucl-lrz-and-nvidia-run-52-qubit-iterative-qsci-inside-million-atom-drug-target-simulation/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-22"
     }
   ]
 }

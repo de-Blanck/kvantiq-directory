@@ -63,6 +63,22 @@
       "url": "https://www.hpcwire.com/off-the-wire/ionq-and-partners-report-ai-method-for-scaling-hybrid-quantum-optimization/",
       "title": "IonQ and Partners Report AI Method for Scaling Hybrid Quantum Optimization",
       "dateAccessed": "2026-09-20"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.34260",
+      "title": "Adding and removing a third QAOA layer for MaxCut on cubic graphs (arXiv, 2026-12-21)",
+      "datePublished": "2026-12-21",
+      "dateAccessed": "2026-12-27"
+    }
+  ],
+  "news": [
+    {
+      "title": "Worst-case gain from a third QAOA layer on cubic-graph MaxCut quantified; fixed-angle conjecture proved at depth three",
+      "excerpt": "Comparing p=2 and p=3 QAOA for MaxCut on connected cubic graphs, the authors find a unique 14-vertex graph with the smallest gain in optimal expected cut fraction, about 2.44 percentage points, and show that at girth eight or more appending a layer to an optimal two-layer circuit cannot reach 78%. They also prove the fixed-angle conjecture for cubic graphs at depth three.",
+      "url": "https://arxiv.org/abs/2612.34260",
+      "source": "arXiv",
+      "date": "2026-12-21"
     }
   ]
 }

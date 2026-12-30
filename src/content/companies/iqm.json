@@ -181,6 +181,20 @@
       "url": "https://thequantuminsider.com/2026/11/25/iqm-deploy-54-qubit-quantum-computer-south-korea-data-centre/",
       "title": "IQM to Deploy 54-Qubit Quantum Computer at South Korean Data Centre — The Quantum Insider",
       "dateAccessed": "2026-11-29"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2610.23108",
+      "title": "Multiscale Quantum-Classical Simulation of Protein Autoproteolysis in a Million-Atom Membrane Environment (arXiv, 2026-10-16)",
+      "datePublished": "2026-10-16",
+      "dateAccessed": "2026-12-27"
+    },
+    {
+      "type": "press-release",
+      "url": "https://iqm.tech/blog/52-qubits-one-million-atoms/",
+      "title": "52 qubits, one million atoms (IQM blog, 2026-12-22)",
+      "datePublished": "2026-12-22",
+      "dateAccessed": "2026-12-27"
     }
   ],
   "news": [
@@ -372,6 +386,13 @@
       "url": "https://thequantuminsider.com/2026/11/25/iqm-deploy-54-qubit-quantum-computer-south-korea-data-centre/",
       "source": "The Quantum Insider",
       "date": "2026-11-25"
+    },
+    {
+      "title": "IQM, UCL, LRZ, QMatter and NVIDIA run 52-qubit iterative QSCI inside a million-atom receptor simulation",
+      "excerpt": "A UCL-led team including IQM used 52 of the 54 qubits on the Euro-Q-Exa system at LRZ (a CAS(26,26) active space) inside a 1.17-million-atom multiscale simulation of autoproteolysis in the ADGRG1 receptor, orchestrated with CUDA-Q and post-processed on up to 1,200 NVIDIA H100 GPUs. Error mitigation cut total-energy errors about tenfold to 3.0–4.2 kcal/mol, and reaction barriers matched classical heat-bath CI to within about 1 kcal/mol; the authors do not claim quantum advantage. The results are described in arXiv:2610.23108.",
+      "url": "https://quantumcomputingreport.com/iqm-qmatter-ucl-lrz-and-nvidia-run-52-qubit-iterative-qsci-inside-million-atom-drug-target-simulation/",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-22"
     }
   ]
 }

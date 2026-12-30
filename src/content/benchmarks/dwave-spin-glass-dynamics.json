@@ -56,6 +56,13 @@
       "url": "https://arxiv.org/abs/2503.05693",
       "title": "Dynamics of disordered quantum systems with two- and three-dimensional tensor networks (Science 2025) — classical simulation of the D-Wave annealing experiment",
       "dateAccessed": "2026-09-03"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.39709",
+      "title": "Classical Simulation of Quantum Annealing via Coherent Cores (arXiv, 2026-12-23)",
+      "datePublished": "2026-12-23",
+      "dateAccessed": "2026-12-27"
     }
   ],
   "news": [
@@ -65,6 +72,13 @@
       "url": "https://arxiv.org/abs/2403.00910",
       "source": "arXiv",
       "date": "2025-10-14"
+    },
+    {
+      "title": "Laptop-scale coherent-core simulation reproduces D-Wave Advantage2 spin-glass annealing dynamics more accurately than the hardware",
+      "excerpt": "Pérez, Bermejo and Cerezo apply coherent-core simulation to disordered Ising dynamics run on D-Wave's Advantage2. For a 64-spin lattice at 2 and 7 ns anneals they report mean relative errors below 0.43% against high-bond-dimension MPS references, and 1.05-1.67% at longer times, with laptop runtimes up to 36 minutes and up to 184-fold estimated speedup over earlier tensor-network methods; across all five benchmarks their predictions were closer to the references than the Advantage2 measurements.",
+      "url": "https://arxiv.org/abs/2612.39709",
+      "source": "arXiv",
+      "date": "2026-12-23"
     }
   ]
 }

@@ -52,6 +52,22 @@
       "type": "arxiv",
       "url": "https://arxiv.org/abs/1410.2338",
       "title": "Quantifying the quantum gate fidelity of single-atom spin qubits in silicon by randomized benchmarking"
+    },
+    {
+      "type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.30554",
+      "title": "Randomized Benchmarking as Environmental Memory Spectroscopy (arXiv, 2026-12-18)",
+      "datePublished": "2026-12-18",
+      "dateAccessed": "2026-12-27"
+    }
+  ],
+  "news": [
+    {
+      "title": "Randomized-benchmarking decay oscillations turned into lower bounds on environmental memory",
+      "excerpt": "Kam, Roy, Srivastava, Gilchrist and Modi prove that Clifford averaging classicalizes gate-independent noise, but show that reproducing RB decays from a single environmental qubit can require arbitrarily many classical memory states. Fitting the frequency and damping of RB oscillations yields model-free memory lower bounds; in spectator-spin simulations a 1.4% oscillation gave bounds near 30 classical states despite SPAM and gate-dependent errors.",
+      "url": "https://arxiv.org/abs/2612.30554",
+      "source": "arXiv",
+      "date": "2026-12-18"
     }
   ]
 }
